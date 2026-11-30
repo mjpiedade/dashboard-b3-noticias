@@ -1,14 +1,290 @@
 {
-  "atualizado_em": "2026-11-30T15:12",
-  "total_feed": 230,
+  "atualizado_em": "2026-11-30T15:05",
+  "total_feed": 308,
   "temas": [
     {
-      "titulo": "Inflação alemã abranda para 2,6% em novembro e Lagarde mantém a cautela do BCE",
+      "titulo": "Wall Street fecha novembro em alta com a tecnologia à frente, mas S&P 500 trava nas resistências e Dallas Fed desilude",
+      "sinal": "risk_on",
+      "resumo": "As ações de tecnologia dos EUA sobem no último dia de um mês de forte volatilidade no trade de IA, depois da melhor semana de Ação de Graças desde 2008; o Chicago PMI saiu em 57,4 (esperado 55), mas o índice industrial do Dallas Fed caiu para 6,8 (esperado 10,5; anterior 13,4), com novas encomendas negativas. O S&P 500 parou à frente de duas médias móveis e o Fear & Greed está em 32 (medo); o Morgan Stanley escolheu a Broadcom como top pick.",
+      "impacto": "Apetite global por risco sustenta o fluxo estrangeiro para a B3 e o Ibovespa; correlação com o Nasdaq pesa em WEGE3 e no beta do índice.",
+      "especulacao": "Mike Wilson (Morgan Stanley) diz que a próxima fase do mercado em alta está para começar; um analista da Seaport vê os chips 'presos no limbo' por algum tempo e a MarketWatch descreve como o boom da IA pode acabar mal — leituras opostas, não dados. O WSJ relata que Musk está perto de juntar Tesla e SpaceX num negócio de US$ 3,4 trilhões, sem anúncio oficial.",
+      "n_noticias": 33,
+      "noticias": [
+        {
+          "id": "be90cc25db75",
+          "titulo": "US Chicago PMI Actual 57.4 (Forecast 55, Previous 55.3)",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:45",
+          "link": "https://www.financialjuice.com/News/9872937/US-Chicago-PMI-Actual-574-Forecast-55-Previous-553.aspx?xy=rss"
+        },
+        {
+          "id": "aebef7a118b0",
+          "titulo": "US tech stocks rise at end of bruising month",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "14:38",
+          "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
+        },
+        {
+          "id": "c8618661a42b",
+          "titulo": "MOO Imbalance",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:30",
+          "link": "https://www.financialjuice.com/News/9872905/MOO-Imbalance.aspx?xy=rss"
+        },
+        {
+          "id": "316f73e93b02",
+          "titulo": "How copper cables became a multibillion-dollar battleground for the future of AI",
+          "fonte": "MarketWatch",
+          "data": "2026-11-30",
+          "hora": "14:26",
+          "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories"
+        },
+        {
+          "id": "b8188042de07",
+          "titulo": "USD And Equities Bid At Month-End",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "14:25",
+          "link": "https://seekingalpha.com/article/4973103-usd-equities-bid-at-month-end?source=feed_all_articles"
+        },
+        {
+          "id": "f6906c9298fa",
+          "titulo": "Goldman Sachs: Q3 Earnings Point to Solid Growth, Persistent Cost Pressures and Limited Quantified AI Productivity Gains - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:24",
+          "link": "https://www.financialjuice.com/News/9872899/Goldman-Sachs-Q3-Earnings-Point-to-Solid-Growth-Persistent-Cost-Pressures-and-Limited-Quantified-AI-Productivity-Gains---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "932231ac2aa3",
+          "titulo": "Lattice Semiconductor: A Strong Buy As AI Inference Drives FPGA Content Growth",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "14:23",
+          "link": "https://seekingalpha.com/article/4973163-lattice-semiconductor-a-strong-buy-as-ai-inference-drives-fpga-content-growth?source=feed_all_articles"
+        },
+        {
+          "id": "881f3ff63cfc",
+          "titulo": "Nomura: AI Sentiment Remains Weak, but Near-Term Short Covering Risk Is Rising  - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:15",
+          "link": "https://www.financialjuice.com/News/9872883/Nomura-AI-Sentiment-Remains-Weak-but-Near-Term-Short-Covering-Risk-Is-Rising----FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "8549b716c37c",
+          "titulo": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
+          "fonte": "MarketWatch",
+          "data": "2026-11-30",
+          "hora": "14:11",
+          "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories"
+        },
+        {
+          "id": "de5a5707e338",
+          "titulo": "US Sentiment: Narrow AI Gains Leave NVDA Behind, Equities Positive, But They're on a Tightrope - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:10",
+          "link": "https://www.financialjuice.com/News/9872877/US-Sentiment-Narrow-AI-Gains-Leave-NVDA-Behind-Equities-Positive-But-Theyre-on-a-Tightrope---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "242da9283488",
+          "titulo": "S&P 500: The Bounce Is Hitting Resistance, With More Volatility Expected (Downgrade)",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "14:10",
+          "link": "https://seekingalpha.com/article/4973076-sp500-bounce-is-hitting-resistance-with-more-volatility-expected-downgrade?source=feed_all_articles"
+        },
+        {
+          "id": "81ce9a7aa556",
+          "titulo": "AI Capex Sustainability Concerns Widen ASE's Performance-Valuation Gap",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "14:09",
+          "link": "https://seekingalpha.com/article/4973158-ai-capex-sustainability-concerns-widen-ases-performance-valuation-gap?source=feed_all_articles"
+        },
+        {
+          "id": "757f2505a2d4",
+          "titulo": "These were the worst-performing stocks during a November marked by market mood swings",
+          "fonte": "MarketWatch",
+          "data": "2026-11-30",
+          "hora": "14:00",
+          "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories"
+        },
+        {
+          "id": "60e96e8df5e5",
+          "titulo": "Amazon Connect to add agentic customer service features. $AMZN",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:54",
+          "link": "https://www.financialjuice.com/News/9873146/Amazon-Connect-to-add-agentic-customer-service-features-AMZN.aspx?xy=rss"
+        },
+        {
+          "id": "57c2ddbe4f8d",
+          "titulo": "This is how the AI boom could end badly",
+          "fonte": "MarketWatch",
+          "data": "2026-11-30",
+          "hora": "13:44",
+          "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories"
+        },
+        {
+          "id": "623e2e4c8366",
+          "titulo": "Applied Materials: AI Selloff Has Created Great Buying Opportunity",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "13:35",
+          "link": "https://seekingalpha.com/article/4973144-applied-materials-stock-ai-selloff-has-created-great-buying-opportunity?source=feed_all_articles"
+        },
+        {
+          "id": "79cafb310592",
+          "titulo": "Morning Kickstart: AI rally lifts stock futures as the dollar rises ahead of jobs week",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "13:30",
+          "link": "https://investinglive.com/technical-analysis/morning-kickstart-ai-rally-lifts-stock-futures-as-the-dollar-rises-ahead-of-jobs-week/"
+        },
+        {
+          "id": "bc5c2ace354a",
+          "titulo": "Google: Can keep history on, opt out of training generative AI. $GOOGL",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:07",
+          "link": "https://www.financialjuice.com/News/9873081/Google-Can-keep-history-on-opt-out-of-training-generative-AI-GOOGL.aspx?xy=rss"
+        },
+        {
+          "id": "e41e4896fd18",
+          "titulo": "Google introduces search setting to give more control over data. $GOOGL",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:06",
+          "link": "https://www.financialjuice.com/News/9873080/Google-introduces-search-setting-to-give-more-control-over-data-GOOGL.aspx?xy=rss"
+        },
+        {
+          "id": "79b28678bba3",
+          "titulo": "Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
+          "fonte": "MarketWatch",
+          "data": "2026-11-30",
+          "hora": "12:48",
+          "link": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories"
+        },
+        {
+          "id": "42b633b2f4fe",
+          "titulo": "Dallas Fed November manufacturing index 6.8 vs 13.4 prior",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "12:40",
+          "link": "https://investinglive.com/news/dallas-fed-november-manufacturing-index-6-8-vs-13-4-prior/"
+        },
+        {
+          "id": "160bbacc5488",
+          "titulo": "Before buying cheap tech stocks, consider this warning sign",
+          "fonte": "MarketWatch",
+          "data": "2026-11-30",
+          "hora": "12:39",
+          "link": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories"
+        },
+        {
+          "id": "91b22ab94dd6",
+          "titulo": "Dallas Fed Mfg. Bus. Index Actual 6.80 (Forecast 10.5, Previous 13.40)",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:30",
+          "link": "https://www.financialjuice.com/News/9873031/Dallas-Fed-Mfg-Bus-Index-Actual-680-Forecast-105-Previous-1340.aspx?xy=rss"
+        },
+        {
+          "id": "26da6e84b8cf",
+          "titulo": "The broader indices are higher on the day but they run into key topside targets.",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "12:29",
+          "link": "https://investinglive.com/stocks/the-broader-indices-are-higher-on-the-day-but-they-run-into-key-topside-targets/"
+        },
+        {
+          "id": "efcda7ffef79",
+          "titulo": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+          "fonte": "MarketWatch",
+          "data": "2026-11-30",
+          "hora": "12:26",
+          "link": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories"
+        },
+        {
+          "id": "3877245ae024",
+          "titulo": "Fear & Greed Index: 32/100 - Fear",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:18",
+          "link": "https://www.financialjuice.com/News/9873028/Fear--Greed-Index-32100---Fear.aspx?xy=rss"
+        },
+        {
+          "id": "c6d4b02631a3",
+          "titulo": "Broadcom named Top Pick by Morgan Stanley. $AVGO",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:18",
+          "link": "https://www.financialjuice.com/News/9873029/Broadcom-named-Top-Pick-by-Morgan-Stanley-AVGO.aspx?xy=rss"
+        },
+        {
+          "id": "03b0b9fc74d7",
+          "titulo": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
+          "fonte": "MarketWatch",
+          "data": "2026-11-30",
+          "hora": "11:51",
+          "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories"
+        },
+        {
+          "id": "d19b69903a42",
+          "titulo": "Musk está perto de juntar Tesla e SpaceX em negócio de US$ 3,4 trilhões, diz o WSJ",
+          "fonte": "Exame",
+          "data": "2026-11-30",
+          "hora": "11:31",
+          "link": "https://exame.com/invest/mercados/musk-esta-perto-de-juntar-tesla-e-spacex-em-negocio-de-us-34-trilhoes-diz-o-wsj/"
+        },
+        {
+          "id": "1436f1c6989c",
+          "titulo": "US tech stocks set to rise at end of bruising month",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "08:41",
+          "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
+        },
+        {
+          "id": "494173d17d20",
+          "titulo": "European stock market open: Dip buyers keep the good times rolling, look to end November on a high",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "08:16",
+          "link": "https://investinglive.com/stocks/european-stock-market-open-dip-buyers-keep-the-good-times-rolling-look-to-end-november-on-a-high/"
+        },
+        {
+          "id": "5e731c9cbd87",
+          "titulo": "US futures push higher but dip buyers still have a point to prove",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "07:45",
+          "link": "https://investinglive.com/stocks/us-futures-push-higher-but-dip-buyers-still-have-a-point-to-prove/"
+        },
+        {
+          "id": "9dcff39de099",
+          "titulo": "Nasdaq futures are finding their feet again. Is this more than a relief rally?",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "07:28",
+          "link": "https://investinglive.com/stocks/nasdaq-futures-are-finding-their-feet-again-is-this-more-than-a-relief-rally/"
+        }
+      ],
+      "criado_em": "2026-11-30T15:12",
+      "atualizado_em": "2026-11-30T15:05"
+    },
+    {
+      "titulo": "Bolsas europeias fecham novembro em baixa com a inflação alemã a abrandar e Lagarde a alargar as linhas de swap",
       "sinal": "neutro",
-      "resumo": "A inflação preliminar da Alemanha desceu para 2,6% em novembro (esperado 2,7%), com alívio da energia, depois de os preços de importação terem subido 12,2% em outubro. Lagarde disse que o crescimento de 2026 deve superar a previsão de setembro, que os custos de financiamento devem pesar nos próximos meses e que uma abordagem cautelosa continua adequada.",
+      "resumo": "A inflação preliminar da Alemanha desceu para 2,6% em novembro (esperado 2,7%), com alívio da energia; o DAX liderou as quedas no fecho de novembro e o euro prolongou as perdas. Lagarde disse que uma abordagem comedida continua adequada, que o BCE está a trabalhar para alargar o regime de linhas de swap e que, se preciso, pode criar novos instrumentos para cumprir o mandato.",
       "impacto": "Menos pressão de energia na Europa ajuda o tom global de juros; para a carteira o canal é indireto, via dólar e apetite por emergentes.",
       "especulacao": "",
-      "n_noticias": 22,
+      "n_noticias": 27,
       "noticias": [
         {
           "id": "6b5a75f25cca",
@@ -17,6 +293,14 @@
           "data": "2026-11-30",
           "hora": "15:05",
           "link": "https://www.financialjuice.com/News/9872987/ECBs-President-Lagarde-Long-term-yields-are-driven-in-part-by-global-factors.aspx?xy=rss"
+        },
+        {
+          "id": "26dc2f1351fe",
+          "titulo": "European stocks close mostly lower as German inflation cools and the euro extends losses",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "14:52",
+          "link": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/"
         },
         {
           "id": "96748bed5697",
@@ -115,6 +399,38 @@
           "link": "https://investinglive.com/news/germany-november-preliminary-cpi-2-6-vs-2-7-y-y-expected/"
         },
         {
+          "id": "05e144bc59a1",
+          "titulo": "ECB's President Lagarde: Those tools will be only used in accordance with conditions set by Governing Council",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:39",
+          "link": "https://www.financialjuice.com/News/9873039/ECBs-President-Lagarde-Those-tools-will-be-only-used-in-accordance-with-conditions-set-by-Governing-Council.aspx?xy=rss"
+        },
+        {
+          "id": "edeb7e683138",
+          "titulo": "ECB's President Lagarde: If needed, we can create new tools to deliver on our mandate.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:38",
+          "link": "https://www.financialjuice.com/News/9873038/ECBs-President-Lagarde-If-needed-we-can-create-new-tools-to-deliver-on-our-mandate.aspx?xy=rss"
+        },
+        {
+          "id": "9b450d6778a7",
+          "titulo": "ECB's President Lagarde: The ECB is working on broadening the swap line regime.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:14",
+          "link": "https://www.financialjuice.com/News/9872990/ECBs-President-Lagarde-The-ECB-is-working-on-broadening-the-swap-line-regime.aspx?xy=rss"
+        },
+        {
+          "id": "cb32535fff47",
+          "titulo": "ECB's Lagarde: A measured approach to policy decisions remains appropriate",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "11:46",
+          "link": "https://investinglive.com/central-banks/ecb-s-lagarde-a-measured-approach-to-policy-decisions-remains-appropriate/"
+        },
+        {
           "id": "68868761f728",
           "titulo": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
           "fonte": "BBC Business",
@@ -188,7 +504,7 @@
         }
       ],
       "criado_em": "2026-11-30T15:12",
-      "atualizado_em": "2026-11-30T15:12"
+      "atualizado_em": "2026-11-30T15:05"
     },
     {
       "titulo": "Anthropic adia pré-treino do próximo modelo para janeiro e Reino Unido cria comité de governo para a IA",
@@ -196,8 +512,16 @@
       "resumo": "Dario Amodei anunciou que a Anthropic adiou em pelo menos seis semanas o pré-treino do próximo modelo para reforçar segurança e alinhamento, podendo prolongar o adiamento, e propôs princípios para legislação de IA de fronteira. O primeiro-ministro britânico Burnham confirmou um comité do governo para a IA e vai publicar uma carta do AI Security Institute que alerta para capacidades a avançar mais depressa do que o controlo.",
       "impacto": "Mais regulação e travões voluntários na fronteira da IA alimentam a dúvida sobre o ritmo do capex em IA, que tem ditado a volatilidade global e o humor da B3.",
       "especulacao": "",
-      "n_noticias": 20,
+      "n_noticias": 26,
       "noticias": [
+        {
+          "id": "efbd2eaa41f1",
+          "titulo": "Anthropic cria regra para impedir que sua IA se desenvolva muito rápido",
+          "fonte": "G1 Economia",
+          "data": "2026-11-30",
+          "hora": "15:03",
+          "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/anthropic-impoe-espera-de-14-dias-para-evitar-que-ia-acelere-o-proprio-desenvolvimento.ghtml"
+        },
         {
           "id": "5e938697b893",
           "titulo": "UK's PM Burnham: UK is in a position to convene between the US and China on AI.",
@@ -271,12 +595,28 @@
           "link": "https://www.financialjuice.com/News/9872928/UKs-PM-Burnham-Got-letter-from-AI-Security-Institute-will-make-it-public.aspx?xy=rss"
         },
         {
+          "id": "8d116f9d8af1",
+          "titulo": "Por que esse estado na Austrália disse não para um data center da Anthropic",
+          "fonte": "Exame",
+          "data": "2026-11-30",
+          "hora": "14:10",
+          "link": "https://exame.com/inteligencia-artificial/anthropic-data-center-australia-queensland/"
+        },
+        {
           "id": "c28b100eb9e8",
           "titulo": "Anthropic launches Mythos 5.2, Opus 5.5 in AWS GovCloud US. $ANT",
           "fonte": "FinancialJuice",
           "data": "2026-11-30",
           "hora": "14:06",
           "link": "https://www.financialjuice.com/News/9872875/Anthropic-launches-Mythos-52-Opus-55-in-AWS-GovCloud-US-ANT.aspx?xy=rss"
+        },
+        {
+          "id": "8057213b973a",
+          "titulo": "The US financial system needs updating for the AI revolution",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "14:04",
+          "link": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2"
         },
         {
           "id": "4a5474d238d3",
@@ -309,6 +649,14 @@
           "data": "2026-11-30",
           "hora": "13:45",
           "link": "https://www.financialjuice.com/News/9872833/Anthropic-CEO-Amodei-early-outline-of-frontier-AI-legislation-aims-to-prevent-full-recursive-self-improvement-and-pace-the-frontier-of-AI-ANT.aspx?xy=rss"
+        },
+        {
+          "id": "14f40272f769",
+          "titulo": "Japan to extend autonomous vehicle recalls to AI developers - Nikkei",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:45",
+          "link": "https://www.financialjuice.com/News/9873118/Japan-to-extend-autonomous-vehicle-recalls-to-AI-developers---Nikkei.aspx?xy=rss"
         },
         {
           "id": "9d27eacc31ec",
@@ -351,6 +699,22 @@
           "link": "https://www.financialjuice.com/News/9872820/Anthropic-CEO-Amodei-We-have-delayed-pretraining-of-our-next-model-by-at-least-six-weeks-to-improve-its-security-and-alignment-ANT.aspx?xy=rss"
         },
         {
+          "id": "708593f2404c",
+          "titulo": "UK's PM Burnham ends speaking to senior MPs committee",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:03",
+          "link": "https://www.financialjuice.com/News/9873078/UKs-PM-Burnham-ends-speaking-to-senior-MPs-committee.aspx?xy=rss"
+        },
+        {
+          "id": "0ad708dc485a",
+          "titulo": "UK's PM Burnham is going to speak to OpenAI's Altman in the coming days - Government.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:10",
+          "link": "https://www.financialjuice.com/News/9872988/UKs-PM-Burnham-is-going-to-speak-to-OpenAIs-Altman-in-the-coming-days---Government.aspx?xy=rss"
+        },
+        {
           "id": "6d3119afb097",
           "titulo": "Dona do Claude adia treinamento da próxima geração de IA para reforçar segurança",
           "fonte": "Exame",
@@ -360,7 +724,383 @@
         }
       ],
       "criado_em": "2026-11-30T15:12",
-      "atualizado_em": "2026-11-30T15:12"
+      "atualizado_em": "2026-11-30T15:05"
+    },
+    {
+      "titulo": "Nvidia cria diretor de compliance e aperta controlos de exportação; Huang depõe esta semana no Congresso",
+      "sinal": "neutro",
+      "resumo": "A Nvidia anunciou um cargo de chief compliance officer, a aplicação mundial das regras de acesso remoto do Departamento de Comércio e verificações pós-envio. O presidente da Comissão de Assuntos Externos da Câmara, Brian Mast, acusou Jensen Huang de contornar os controlos; segundo o Politico, Huang continua a depor perante os líderes das comissões, mas a Comissão de Informações saiu da audiência. Israel anunciou a instalação de 200 mil chips Nvidia em data centers até 2030.",
+      "impacto": "Risco regulatório no maior nome da IA mexe com o beta de tecnologia global e, por correlação, com o apetite pelo Ibovespa; sem efeito direto na carteira.",
+      "especulacao": "A Semafor relata, sem confirmação da empresa, que a Nvidia pondera mudanças profundas no conselho, incluindo substituir membros atuais, e que Huang não deverá participar nos eventos da GTC DC.",
+      "n_noticias": 22,
+      "noticias": [
+        {
+          "id": "d0c9a2ddea50",
+          "titulo": "Nvidia reforça controle sobre chips de IA após preocupação com desvio para a China",
+          "fonte": "InfoMoney",
+          "data": "2026-11-30",
+          "hora": "15:04",
+          "link": "https://www.infomoney.com.br/business/nvidia-reforca-controle-sobre-chips-de-ia-apos-preocupacao-com-desvio-para-a-china/"
+        },
+        {
+          "id": "6e224f2b060a",
+          "titulo": "Nvidia Stock: The Selloff Is Overdone - Above-Average Gains Ahead",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "14:46",
+          "link": "https://seekingalpha.com/article/4973087-nvidia-stock-the-selloff-is-overdone-above-average-gains-ahead?source=feed_all_articles"
+        },
+        {
+          "id": "2f82b3be5411",
+          "titulo": "House Foreign Affairs Committee Chair Rep. Mast: Jensen has done everything to get around export controls. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:42",
+          "link": "https://www.financialjuice.com/News/9872932/House-Foreign-Affairs-Committee-Chair-Rep-Mast-Jensen-has-done-everything-to-get-around-export-controls-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "17ccdc486df6",
+          "titulo": "US House Foreign Affairs Committee Chair Rep. Mast: There will be many questions for Huang this week. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:42",
+          "link": "https://www.financialjuice.com/News/9872933/US-House-Foreign-Affairs-Committee-Chair-Rep-Mast-There-will-be-many-questions-for-Huang-this-week-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "29762f409df4",
+          "titulo": "Rep. Mast: Jensen Huang likely had support within Commerce Dept. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:42",
+          "link": "https://www.financialjuice.com/News/9872934/Rep-Mast-Jensen-Huang-likely-had-support-within-Commerce-Dept-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "494f7da9fd5e",
+          "titulo": "Nvidia's CEO Huang to still testify to the leaders of the House Committees - Politico. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:24",
+          "link": "https://www.financialjuice.com/News/9873189/Nvidias-CEO-Huang-to-still-testify-to-the-leaders-of-the-House-Committees---Politico-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "145ba135eaf8",
+          "titulo": "The US House Intel Committee has been dropped from the Jensen Huang hearing - Politico. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:21",
+          "link": "https://www.financialjuice.com/News/9873188/The-US-House-Intel-Committee-has-been-dropped-from-the-Jensen-Huang-hearing---Politico-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "0a8f566fcf83",
+          "titulo": "Nvidia: The Central Bank Of AI In The Crosshairs",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "14:20",
+          "link": "https://seekingalpha.com/article/4973162-nvidia-the-central-bank-of-ai-in-the-crosshairs?source=feed_all_articles"
+        },
+        {
+          "id": "31a5b177b26b",
+          "titulo": "Nvidia: Working with administration to establish appropriate limits, including which chips can be exported to countries of concern and in what quantities. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:06",
+          "link": "https://www.financialjuice.com/News/9872874/Nvidia-Working-with-administration-to-establish-appropriate-limits-including-which-chips-can-be-exported-to-countries-of-concern-and-in-what-quantities-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "c89822935245",
+          "titulo": "Nvidia: Will work with Congress to combat smuggling. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:03",
+          "link": "https://www.financialjuice.com/News/9872872/Nvidia-Will-work-with-Congress-to-combat-smuggling-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "20125c981f3a",
+          "titulo": "Nvidia will continue conducting post-shipment verifications. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:03",
+          "link": "https://www.financialjuice.com/News/9872871/Nvidia-will-continue-conducting-post-shipment-verifications-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "567b95a71e94",
+          "titulo": "Nvidia creates chief compliance officer role reporting to CEO and board; evaluating external candidates. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:02",
+          "link": "https://www.financialjuice.com/News/9872852/Nvidia-creates-chief-compliance-officer-role-reporting-to-CEO-and-board-evaluating-external-candidates-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "6a94cab3de30",
+          "titulo": "Nvidia expands national security & export controls, implements US Commerce remote access rules worldwide; to require fleet intelligence for non-US neoclouds. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:01",
+          "link": "https://www.financialjuice.com/News/9872849/Nvidia-expands-national-security--export-controls-implements-US-Commerce-remote-access-rules-worldwide-to-require-fleet-intelligence-for-non-US-neoclouds-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "7d73be6213c9",
+          "titulo": "Israel to install 200,000 NVIDIA chips in data centers by 2030. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:00",
+          "link": "https://www.financialjuice.com/News/9873147/Israel-to-install-200000-NVIDIA-chips-in-data-centers-by-2030-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "83b99d7aa11f",
+          "titulo": "Nvidia mulls expanding board - Semafor. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:02",
+          "link": "https://www.financialjuice.com/News/9873063/Nvidia-mulls-expanding-board---Semafor-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "1c0643405ba3",
+          "titulo": "NVIDIA mulls replacing current board members - Semafor. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:02",
+          "link": "https://www.financialjuice.com/News/9873060/NVIDIA-mulls-replacing-current-board-members---Semafor-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "625bd4102667",
+          "titulo": "Nvidia weighing sweeping changes to board - Semafor. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:02",
+          "link": "https://www.financialjuice.com/News/9873059/Nvidia-weighing-sweeping-changes-to-board---Semafor-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "a023f699cd23",
+          "titulo": "Huang is not expected to participate in the GTC DC events - Semafor. $NVDA",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:13",
+          "link": "https://www.financialjuice.com/News/9872989/Huang-is-not-expected-to-participate-in-the-GTC-DC-events---Semafor-NVDA.aspx?xy=rss"
+        },
+        {
+          "id": "393a6b5843c9",
+          "titulo": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "fonte": "BBC Business",
+          "data": "2026-11-30",
+          "hora": "10:17",
+          "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "ca3798255518",
+          "titulo": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer",
+          "fonte": "BBC Business",
+          "data": "2026-11-30",
+          "hora": "09:38",
+          "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "25b6d89fab6a",
+          "titulo": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "02:59",
+          "link": "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated/"
+        },
+        {
+          "id": "78bb7a1e39e6",
+          "titulo": "Nvidia stock is dancing around $150. What should investors make of it?",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "02:27",
+          "link": "https://investinglive.com/stocks/nvidia-stock-is-dancing-around-150-what-should-investors-make-of-it/"
+        }
+      ],
+      "criado_em": "2026-11-30T15:12",
+      "atualizado_em": "2026-11-30T15:05"
+    },
+    {
+      "titulo": "EUA abatem drone naval iraniano em Ormuz após ataque a petroleiro; Iraque nega saída da Opep",
+      "sinal": "neutro",
+      "resumo": "Os EUA disseram ter atingido um drone naval iraniano no Estreito de Ormuz no domingo, depois de a UKMTO ter registado a explosão de um petroleiro perto de Khasab (Omã), atingido por um projétil a 27/11; o rial caiu para mínimo recorde e o braço britânico do Bank Sepah colapsou após sanções. O Ministério do Petróleo do Iraque negou que esteja a caminho de suspender ou abandonar a Opep e o ministro saudita da Energia disse que a coesão do grupo é essencial; as exportações do CPC no Mar Negro devem ficar 30% abaixo do plano de novembro por causa de tempestades.",
+      "impacto": "Prémio de risco no Brent e oferta do CPC mais curta sustentam PETR4 e PRIO3; a coesão da Opep afasta, por agora, uma guerra de quotas que derrubaria o preço. Diesel caro continua a complicar a política de preços da Petrobras.",
+      "especulacao": "",
+      "n_noticias": 22,
+      "noticias": [
+        {
+          "id": "3bbaf5361061",
+          "titulo": "Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "14:51",
+          "link": "https://seekingalpha.com/article/4973167-chevron-t-bills-out-yield-this-dividend-and-they-dont-need-90-oil?source=feed_all_articles"
+        },
+        {
+          "id": "8503751cc0b2",
+          "titulo": "UKMTO: Explosion of an oil tanker near Al Khasab port in Oman",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:34",
+          "link": "https://www.financialjuice.com/News/9872924/UKMTO-Explosion-of-an-oil-tanker-near-Al-Khasab-port-in-Oman.aspx?xy=rss"
+        },
+        {
+          "id": "6e81749d2332",
+          "titulo": "Venture Global: The Market Is Fearful But Will Likely Regret It",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "14:34",
+          "link": "https://seekingalpha.com/article/4973084-venture-global-the-market-is-fearful-but-will-likely-regret-it?source=feed_all_articles"
+        },
+        {
+          "id": "f1daab50a931",
+          "titulo": "Eni to build world’s largest floating LNG project in race to diversify supplies",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "14:06",
+          "link": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1"
+        },
+        {
+          "id": "5c4b5dcce7e8",
+          "titulo": "UKMTO gets report of Nov. 27 incident near Khasab, Oman; tanker hit by projectile while transiting Hormuz on Nov. 27.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "14:01",
+          "link": "https://www.financialjuice.com/News/9872850/UKMTO-gets-report-of-Nov-27-incident-near-Khasab-Oman-tanker-hit-by-projectile-while-transiting-Hormuz-on-Nov-27.aspx?xy=rss"
+        },
+        {
+          "id": "61fdd54f3c7a",
+          "titulo": "UKMTO gets report of Nov. 27 incident near Khasab, Oman",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:59",
+          "link": "https://www.financialjuice.com/News/9872846/UKMTO-gets-report-of-Nov-27-incident-near-Khasab-Oman.aspx?xy=rss"
+        },
+        {
+          "id": "5319e7d8026b",
+          "titulo": "Saudi Energy Minister on OPEC: Still merit in working together, our cohesiveness is essential & important to bring stability to the market- CNBC",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:46",
+          "link": "https://www.financialjuice.com/News/9873130/Saudi-Energy-Minister-on-OPEC-Still-merit-in-working-together-our-cohesiveness-is-essential--important-to-bring-stability-to-the-market--CNBC.aspx?xy=rss"
+        },
+        {
+          "id": "3b95e2bad65d",
+          "titulo": "Chevron: Profit Levels Are Likely Peaking Despite Strong Production Numbers (Downgrade)",
+          "fonte": "Seeking Alpha",
+          "data": "2026-11-30",
+          "hora": "13:45",
+          "link": "https://seekingalpha.com/article/4973073-chevron-profit-levels-likely-peaking-despite-strong-production-numbers?source=feed_all_articles"
+        },
+        {
+          "id": "513ef9ff873d",
+          "titulo": "Saudi Energy Minister insists that OPEC is not breaking up - CNBC interview.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:42",
+          "link": "https://www.financialjuice.com/News/9873117/Saudi-Energy-Minister-insists-that-OPEC-is-not-breaking-up---CNBC-interview.aspx?xy=rss"
+        },
+        {
+          "id": "59a30219e97e",
+          "titulo": "Iraq's Oil Ministry: No pressure has been exerted on Iraq by any country to suspend or withdraw its OPEC membership.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:33",
+          "link": "https://www.financialjuice.com/News/9873116/Iraqs-Oil-Ministry-No-pressure-has-been-exerted-on-Iraq-by-any-country-to-suspend-or-withdraw-its-OPEC-membership.aspx?xy=rss"
+        },
+        {
+          "id": "8b67888b6b64",
+          "titulo": "Iraq's Oil Ministry: Position on production capacity assessment is purely technical and does not constitute a disagreement with Saudi Arabia",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:33",
+          "link": "https://www.financialjuice.com/News/9873115/Iraqs-Oil-Ministry-Position-on-production-capacity-assessment-is-purely-technical-and-does-not-constitute-a-disagreement-with-Saudi-Arabia.aspx?xy=rss"
+        },
+        {
+          "id": "0ea99851045a",
+          "titulo": "Iraq's Oil Ministry: Recent ministerial discussions at OPEC meetings were highly positive and constructive.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:32",
+          "link": "https://www.financialjuice.com/News/9873112/Iraqs-Oil-Ministry-Recent-ministerial-discussions-at-OPEC-meetings-were-highly-positive-and-constructive.aspx?xy=rss"
+        },
+        {
+          "id": "fb23d9bfc8ba",
+          "titulo": "US: Struck Iranian sea drone in Hormuz yesterday",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:24",
+          "link": "https://www.financialjuice.com/News/9873100/US-Struck-Iranian-sea-drone-in-Hormuz-yesterday.aspx?xy=rss"
+        },
+        {
+          "id": "80c436f33e8e",
+          "titulo": "Iraq's Oil Ministry denies moving towards suspension of OPEC membership or withdrawal from the group - Iraqi State News Agency",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:21",
+          "link": "https://www.financialjuice.com/News/9873099/Iraqs-Oil-Ministry-denies-moving-towards-suspension-of-OPEC-membership-or-withdrawal-from-the-group---Iraqi-State-News-Agency.aspx?xy=rss"
+        },
+        {
+          "id": "bb81a395a54a",
+          "titulo": "Iran’s currency falls to record low",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "13:19",
+          "link": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1"
+        },
+        {
+          "id": "f0743cd77ce3",
+          "titulo": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "12:14",
+          "link": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1"
+        },
+        {
+          "id": "49066564f51f",
+          "titulo": "Black Sea CPC blend oil exports set to fall 30% below initial loading plan in November due to storms - Traders and Data.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:14",
+          "link": "https://www.financialjuice.com/News/9872991/Black-Sea-CPC-blend-oil-exports-set-to-fall-30-below-initial-loading-plan-in-November-due-to-storms---Traders-and-Data.aspx?xy=rss"
+        },
+        {
+          "id": "86bfb3a36c29",
+          "titulo": "Crude oil remains supported by Middle East tensions as growth concerns ease. What's next?",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "10:22",
+          "link": "https://investinglive.com/commodities/crude-oil-remains-supported-by-middle-east-tensions-as-growth-concerns-ease-what-s-next/"
+        },
+        {
+          "id": "41ff516e35a0",
+          "titulo": "Iraq's Deputy PM for Energy Affairs: Talks with OPEC are ongoing to raise Iraq's oil production quota to 5.9 million barrels per day.",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "06:58",
+          "link": "https://www.financialjuice.com/News/9872326/Iraqs-Deputy-PM-for-Energy-Affairs-Talks-with-OPEC-are-ongoing-to-raise-Iraqs-oil-production-quota-to-59-million-barrels-per-day.aspx?xy=rss"
+        },
+        {
+          "id": "84582539bd00",
+          "titulo": "European petrol prices near Iran war lows as refineries crank up production",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1"
+        },
+        {
+          "id": "78b0708d90bc",
+          "titulo": "‘We drilled all the easy wells’: Is America’s fracking boom over?",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/68be9c58-2789-4f90-aecc-6ff3f2374353?syn-25a6b1a6=1"
+        },
+        {
+          "id": "ef9707161b8e",
+          "titulo": "Opep+ defende estabilidade do petróleo: ‘No Brasil será complicado segurar o preço do diesel’",
+          "fonte": "Exame",
+          "data": "2026-11-29",
+          "hora": "16:32",
+          "link": "https://exame.com/mundo/opep-reafirma-compromisso-com-estabilidade-do-mercado-de-petroleo-em-meio-a-tensoes-geopoliticas/"
+        }
+      ],
+      "criado_em": "2026-11-30T15:12",
+      "atualizado_em": "2026-11-30T15:05"
     },
     {
       "titulo": "Ueda mantém vigilância sobre preços e diz que não sinalizou subida de juros em dezembro",
@@ -519,384 +1259,12 @@
       "atualizado_em": "2026-11-30T15:12"
     },
     {
-      "titulo": "Wall Street fecha novembro em recuperação com a tecnologia à frente e Chicago PMI acima do esperado",
-      "sinal": "risk_on",
-      "resumo": "As ações de tecnologia dos EUA sobem no último dia de um mês de forte volatilidade no trade de IA, depois da melhor semana de Ação de Graças desde 2008; o Chicago PMI saiu em 57,4 (esperado 55). O Goldman nota resultados do 3T sólidos mas ganhos de produtividade da IA ainda pouco quantificados, e a Nomura diz que o sentimento sobre IA continua fraco nas opções.",
-      "impacto": "Apetite global por risco sustenta o fluxo estrangeiro para a B3 e o Ibovespa; correlação com o Nasdaq pesa em WEGE3 e no beta do índice.",
-      "especulacao": "Mike Wilson (Morgan Stanley) diz que a próxima fase do mercado em alta está para começar; outro analista rebaixa o S&P 500 por a recuperação estar a bater em resistência — apostas opostas sobre a direção.",
-      "n_noticias": 15,
-      "noticias": [
-        {
-          "id": "be90cc25db75",
-          "titulo": "US Chicago PMI Actual 57.4 (Forecast 55, Previous 55.3)",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:45",
-          "link": "https://www.financialjuice.com/News/9872937/US-Chicago-PMI-Actual-574-Forecast-55-Previous-553.aspx?xy=rss"
-        },
-        {
-          "id": "aebef7a118b0",
-          "titulo": "US tech stocks rise at end of bruising month",
-          "fonte": "FT Markets",
-          "data": "2026-11-30",
-          "hora": "14:38",
-          "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
-        },
-        {
-          "id": "c8618661a42b",
-          "titulo": "MOO Imbalance",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:30",
-          "link": "https://www.financialjuice.com/News/9872905/MOO-Imbalance.aspx?xy=rss"
-        },
-        {
-          "id": "b8188042de07",
-          "titulo": "USD And Equities Bid At Month-End",
-          "fonte": "Seeking Alpha",
-          "data": "2026-11-30",
-          "hora": "14:25",
-          "link": "https://seekingalpha.com/article/4973103-usd-equities-bid-at-month-end?source=feed_all_articles"
-        },
-        {
-          "id": "f6906c9298fa",
-          "titulo": "Goldman Sachs: Q3 Earnings Point to Solid Growth, Persistent Cost Pressures and Limited Quantified AI Productivity Gains - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:24",
-          "link": "https://www.financialjuice.com/News/9872899/Goldman-Sachs-Q3-Earnings-Point-to-Solid-Growth-Persistent-Cost-Pressures-and-Limited-Quantified-AI-Productivity-Gains---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "881f3ff63cfc",
-          "titulo": "Nomura: AI Sentiment Remains Weak, but Near-Term Short Covering Risk Is Rising  - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:15",
-          "link": "https://www.financialjuice.com/News/9872883/Nomura-AI-Sentiment-Remains-Weak-but-Near-Term-Short-Covering-Risk-Is-Rising----FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "de5a5707e338",
-          "titulo": "US Sentiment: Narrow AI Gains Leave NVDA Behind, Equities Positive, But They're on a Tightrope - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:10",
-          "link": "https://www.financialjuice.com/News/9872877/US-Sentiment-Narrow-AI-Gains-Leave-NVDA-Behind-Equities-Positive-But-Theyre-on-a-Tightrope---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "242da9283488",
-          "titulo": "S&P 500: The Bounce Is Hitting Resistance, With More Volatility Expected (Downgrade)",
-          "fonte": "Seeking Alpha",
-          "data": "2026-11-30",
-          "hora": "14:10",
-          "link": "https://seekingalpha.com/article/4973076-sp500-bounce-is-hitting-resistance-with-more-volatility-expected-downgrade?source=feed_all_articles"
-        },
-        {
-          "id": "79cafb310592",
-          "titulo": "Morning Kickstart: AI rally lifts stock futures as the dollar rises ahead of jobs week",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "13:30",
-          "link": "https://investinglive.com/technical-analysis/morning-kickstart-ai-rally-lifts-stock-futures-as-the-dollar-rises-ahead-of-jobs-week/"
-        },
-        {
-          "id": "efcda7ffef79",
-          "titulo": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
-          "fonte": "MarketWatch",
-          "data": "2026-11-30",
-          "hora": "12:26",
-          "link": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories"
-        },
-        {
-          "id": "03b0b9fc74d7",
-          "titulo": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
-          "fonte": "MarketWatch",
-          "data": "2026-11-30",
-          "hora": "11:51",
-          "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories"
-        },
-        {
-          "id": "1436f1c6989c",
-          "titulo": "US tech stocks set to rise at end of bruising month",
-          "fonte": "FT Markets",
-          "data": "2026-11-30",
-          "hora": "08:41",
-          "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
-        },
-        {
-          "id": "494173d17d20",
-          "titulo": "European stock market open: Dip buyers keep the good times rolling, look to end November on a high",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "08:16",
-          "link": "https://investinglive.com/stocks/european-stock-market-open-dip-buyers-keep-the-good-times-rolling-look-to-end-november-on-a-high/"
-        },
-        {
-          "id": "5e731c9cbd87",
-          "titulo": "US futures push higher but dip buyers still have a point to prove",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "07:45",
-          "link": "https://investinglive.com/stocks/us-futures-push-higher-but-dip-buyers-still-have-a-point-to-prove/"
-        },
-        {
-          "id": "9dcff39de099",
-          "titulo": "Nasdaq futures are finding their feet again. Is this more than a relief rally?",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "07:28",
-          "link": "https://investinglive.com/stocks/nasdaq-futures-are-finding-their-feet-again-is-this-more-than-a-relief-rally/"
-        }
-      ],
-      "criado_em": "2026-11-30T15:12",
-      "atualizado_em": "2026-11-30T15:12"
-    },
-    {
-      "titulo": "Nvidia cria diretor de compliance e aperta controlos de exportação antes de Huang depor no Congresso",
+      "titulo": "Ibovespa e dólar sobem à espera de Brasília com Trabuco a caminho da Fazenda; Lula reúne-se com o presidente do BB",
       "sinal": "neutro",
-      "resumo": "A Nvidia anunciou um cargo de chief compliance officer, a aplicação mundial das regras de acesso remoto do Departamento de Comércio e verificações pós-envio, e diz trabalhar com a administração sobre que chips podem ir para países de preocupação. O presidente da Comissão de Assuntos Externos da Câmara, Brian Mast, acusou Jensen Huang de contornar os controlos e prometeu muitas perguntas esta semana; a ação ronda os US$ 150.",
-      "impacto": "Risco regulatório no maior nome da IA mexe com o beta de tecnologia global e, por correlação, com o apetite pelo Ibovespa; sem efeito direto na carteira.",
-      "especulacao": "",
-      "n_noticias": 14,
-      "noticias": [
-        {
-          "id": "d0c9a2ddea50",
-          "titulo": "Nvidia reforça controle sobre chips de IA após preocupação com desvio para a China",
-          "fonte": "InfoMoney",
-          "data": "2026-11-30",
-          "hora": "15:04",
-          "link": "https://www.infomoney.com.br/business/nvidia-reforca-controle-sobre-chips-de-ia-apos-preocupacao-com-desvio-para-a-china/"
-        },
-        {
-          "id": "6e224f2b060a",
-          "titulo": "Nvidia Stock: The Selloff Is Overdone - Above-Average Gains Ahead",
-          "fonte": "Seeking Alpha",
-          "data": "2026-11-30",
-          "hora": "14:46",
-          "link": "https://seekingalpha.com/article/4973087-nvidia-stock-the-selloff-is-overdone-above-average-gains-ahead?source=feed_all_articles"
-        },
-        {
-          "id": "2f82b3be5411",
-          "titulo": "House Foreign Affairs Committee Chair Rep. Mast: Jensen has done everything to get around export controls. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:42",
-          "link": "https://www.financialjuice.com/News/9872932/House-Foreign-Affairs-Committee-Chair-Rep-Mast-Jensen-has-done-everything-to-get-around-export-controls-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "17ccdc486df6",
-          "titulo": "US House Foreign Affairs Committee Chair Rep. Mast: There will be many questions for Huang this week. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:42",
-          "link": "https://www.financialjuice.com/News/9872933/US-House-Foreign-Affairs-Committee-Chair-Rep-Mast-There-will-be-many-questions-for-Huang-this-week-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "29762f409df4",
-          "titulo": "Rep. Mast: Jensen Huang likely had support within Commerce Dept. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:42",
-          "link": "https://www.financialjuice.com/News/9872934/Rep-Mast-Jensen-Huang-likely-had-support-within-Commerce-Dept-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "31a5b177b26b",
-          "titulo": "Nvidia: Working with administration to establish appropriate limits, including which chips can be exported to countries of concern and in what quantities. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:06",
-          "link": "https://www.financialjuice.com/News/9872874/Nvidia-Working-with-administration-to-establish-appropriate-limits-including-which-chips-can-be-exported-to-countries-of-concern-and-in-what-quantities-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "c89822935245",
-          "titulo": "Nvidia: Will work with Congress to combat smuggling. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:03",
-          "link": "https://www.financialjuice.com/News/9872872/Nvidia-Will-work-with-Congress-to-combat-smuggling-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "20125c981f3a",
-          "titulo": "Nvidia will continue conducting post-shipment verifications. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:03",
-          "link": "https://www.financialjuice.com/News/9872871/Nvidia-will-continue-conducting-post-shipment-verifications-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "567b95a71e94",
-          "titulo": "Nvidia creates chief compliance officer role reporting to CEO and board; evaluating external candidates. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:02",
-          "link": "https://www.financialjuice.com/News/9872852/Nvidia-creates-chief-compliance-officer-role-reporting-to-CEO-and-board-evaluating-external-candidates-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "6a94cab3de30",
-          "titulo": "Nvidia expands national security & export controls, implements US Commerce remote access rules worldwide; to require fleet intelligence for non-US neoclouds. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:01",
-          "link": "https://www.financialjuice.com/News/9872849/Nvidia-expands-national-security--export-controls-implements-US-Commerce-remote-access-rules-worldwide-to-require-fleet-intelligence-for-non-US-neoclouds-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "393a6b5843c9",
-          "titulo": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-          "fonte": "BBC Business",
-          "data": "2026-11-30",
-          "hora": "10:17",
-          "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "ca3798255518",
-          "titulo": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer",
-          "fonte": "BBC Business",
-          "data": "2026-11-30",
-          "hora": "09:38",
-          "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "25b6d89fab6a",
-          "titulo": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "02:59",
-          "link": "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated/"
-        },
-        {
-          "id": "78bb7a1e39e6",
-          "titulo": "Nvidia stock is dancing around $150. What should investors make of it?",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "02:27",
-          "link": "https://investinglive.com/stocks/nvidia-stock-is-dancing-around-150-what-should-investors-make-of-it/"
-        }
-      ],
-      "criado_em": "2026-11-30T15:12",
-      "atualizado_em": "2026-11-30T15:12"
-    },
-    {
-      "titulo": "Petroleiro atingido perto de Ormuz e rial iraniano em mínimo recorde; Iraque pede quota maior à Opep",
-      "sinal": "neutro",
-      "resumo": "A UKMTO registou a explosão de um petroleiro perto de Khasab (Omã), atingido por um projétil a 27/11 ao atravessar Ormuz; o rial caiu para lá de 3 milhões por dólar com o bloqueio dos EUA e o braço britânico do Bank Sepah colapsou após sanções. O Iraque negoceia subir a quota para 5,9 milhões de barris/dia e a gasolina na Europa está perto dos mínimos desde a guerra com o Irão.",
-      "impacto": "Prémio de risco no Brent sustenta PETR4 e PRIO3, mas a oferta extra do Iraque e as refinarias a produzir mais travam a subida; diesel caro complica a política de preços da Petrobras.",
-      "especulacao": "",
-      "n_noticias": 13,
-      "noticias": [
-        {
-          "id": "8503751cc0b2",
-          "titulo": "UKMTO: Explosion of an oil tanker near Al Khasab port in Oman",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:34",
-          "link": "https://www.financialjuice.com/News/9872924/UKMTO-Explosion-of-an-oil-tanker-near-Al-Khasab-port-in-Oman.aspx?xy=rss"
-        },
-        {
-          "id": "6e81749d2332",
-          "titulo": "Venture Global: The Market Is Fearful But Will Likely Regret It",
-          "fonte": "Seeking Alpha",
-          "data": "2026-11-30",
-          "hora": "14:34",
-          "link": "https://seekingalpha.com/article/4973084-venture-global-the-market-is-fearful-but-will-likely-regret-it?source=feed_all_articles"
-        },
-        {
-          "id": "f1daab50a931",
-          "titulo": "Eni to build world’s largest floating LNG project in race to diversify supplies",
-          "fonte": "FT Markets",
-          "data": "2026-11-30",
-          "hora": "14:06",
-          "link": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1"
-        },
-        {
-          "id": "5c4b5dcce7e8",
-          "titulo": "UKMTO gets report of Nov. 27 incident near Khasab, Oman; tanker hit by projectile while transiting Hormuz on Nov. 27.",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "14:01",
-          "link": "https://www.financialjuice.com/News/9872850/UKMTO-gets-report-of-Nov-27-incident-near-Khasab-Oman-tanker-hit-by-projectile-while-transiting-Hormuz-on-Nov-27.aspx?xy=rss"
-        },
-        {
-          "id": "61fdd54f3c7a",
-          "titulo": "UKMTO gets report of Nov. 27 incident near Khasab, Oman",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "13:59",
-          "link": "https://www.financialjuice.com/News/9872846/UKMTO-gets-report-of-Nov-27-incident-near-Khasab-Oman.aspx?xy=rss"
-        },
-        {
-          "id": "3b95e2bad65d",
-          "titulo": "Chevron: Profit Levels Are Likely Peaking Despite Strong Production Numbers (Downgrade)",
-          "fonte": "Seeking Alpha",
-          "data": "2026-11-30",
-          "hora": "13:45",
-          "link": "https://seekingalpha.com/article/4973073-chevron-profit-levels-likely-peaking-despite-strong-production-numbers?source=feed_all_articles"
-        },
-        {
-          "id": "bb81a395a54a",
-          "titulo": "Iran’s currency falls to record low",
-          "fonte": "FT Markets",
-          "data": "2026-11-30",
-          "hora": "13:19",
-          "link": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1"
-        },
-        {
-          "id": "f0743cd77ce3",
-          "titulo": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
-          "fonte": "FT Markets",
-          "data": "2026-11-30",
-          "hora": "12:14",
-          "link": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1"
-        },
-        {
-          "id": "86bfb3a36c29",
-          "titulo": "Crude oil remains supported by Middle East tensions as growth concerns ease. What's next?",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "10:22",
-          "link": "https://investinglive.com/commodities/crude-oil-remains-supported-by-middle-east-tensions-as-growth-concerns-ease-what-s-next/"
-        },
-        {
-          "id": "41ff516e35a0",
-          "titulo": "Iraq's Deputy PM for Energy Affairs: Talks with OPEC are ongoing to raise Iraq's oil production quota to 5.9 million barrels per day.",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "06:58",
-          "link": "https://www.financialjuice.com/News/9872326/Iraqs-Deputy-PM-for-Energy-Affairs-Talks-with-OPEC-are-ongoing-to-raise-Iraqs-oil-production-quota-to-59-million-barrels-per-day.aspx?xy=rss"
-        },
-        {
-          "id": "84582539bd00",
-          "titulo": "European petrol prices near Iran war lows as refineries crank up production",
-          "fonte": "FT Markets",
-          "data": "2026-11-30",
-          "hora": "05:00",
-          "link": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1"
-        },
-        {
-          "id": "78b0708d90bc",
-          "titulo": "‘We drilled all the easy wells’: Is America’s fracking boom over?",
-          "fonte": "FT Markets",
-          "data": "2026-11-30",
-          "hora": "05:00",
-          "link": "https://www.ft.com/content/68be9c58-2789-4f90-aecc-6ff3f2374353?syn-25a6b1a6=1"
-        },
-        {
-          "id": "ef9707161b8e",
-          "titulo": "Opep+ defende estabilidade do petróleo: ‘No Brasil será complicado segurar o preço do diesel’",
-          "fonte": "Exame",
-          "data": "2026-11-29",
-          "hora": "16:32",
-          "link": "https://exame.com/mundo/opep-reafirma-compromisso-com-estabilidade-do-mercado-de-petroleo-em-meio-a-tensoes-geopoliticas/"
-        }
-      ],
-      "criado_em": "2026-11-30T15:12",
-      "atualizado_em": "2026-11-30T15:12"
-    },
-    {
-      "titulo": "Ibovespa sobe à espera de Brasília com Trabuco a caminho da Fazenda; dívida bruta chega a 83,7% do PIB",
-      "sinal": "neutro",
-      "resumo": "Depois da euforia com a escolha de Luiz Carlos Trabuco, que diz que enfrentar o juro alto é central para reduzir o Custo Brasil, o Ibovespa sobe com a Embraer como suporte e o dólar também avança no dia da Ptax de fim de mês. A dívida bruta subiu 0,8 p.p. em outubro para 83,7% do PIB, o nível mais alto desde março de 2021, e o BC vendeu US$ 1,5 bilhão em dois leilões de linha.",
-      "impacto": "Curva de juros e câmbio mandam nos bancos (ITUB4, BBAS3, BBDC4, BPAC11) e nas construtoras (CYRE3, MRVE3); a dívida em máximo de 5 anos limita o espaço para o prémio fiscal continuar a fechar.",
-      "especulacao": "A Armor vê o dólar com piso em R$ 5,40 e espera um Trabuco 'negociador'; economistas citados pela Exame dizem que Lula estaria disposto a 'sacrificar vacas sagradas' — leituras de casas e analistas, sem medidas anunciadas.",
-      "n_noticias": 12,
+      "resumo": "Depois da euforia com a escolha de Luiz Carlos Trabuco, que diz que enfrentar o juro alto é central para reduzir o Custo Brasil, o Ibovespa sobe com a Embraer como suporte e o dólar também avança no dia da Ptax de fim de mês; o BC vendeu US$ 1,5 bilhão em dois leilões de linha. Valdemar Costa Neto (PL) elogiou Trabuco e Alckmin, e Lula reuniu-se com o presidente do Banco do Brasil num momento de expectativa sobre troca de comando.",
+      "impacto": "Curva de juros e câmbio mandam nos bancos (ITUB4, BBAS3, BBDC4, BPAC11) e nas construtoras (CYRE3, MRVE3); uma eventual troca no comando do BB é risco de governança específico para BBAS3.",
+      "especulacao": "A Armor vê o dólar com piso em R$ 5,40 e espera um Trabuco 'negociador'; um economista da Polo Capital lista condições para o dólar abaixo de R$ 4; a troca de comando no BB é expectativa da imprensa, sem decisão anunciada.",
+      "n_noticias": 17,
       "noticias": [
         {
           "id": "8241967f43bf",
@@ -913,6 +1281,38 @@
           "data": "2026-11-30",
           "hora": "15:06",
           "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/"
+        },
+        {
+          "id": "de3ce2e86140",
+          "titulo": "Novas altas da Bolsa expõem uma oportunidade para quem ainda está de fora",
+          "fonte": "InfoMoney",
+          "data": "2026-11-30",
+          "hora": "15:00",
+          "link": "https://www.infomoney.com.br/onde-investir/novas-altas-da-bolsa-expoem-uma-oportunidade-para-quem-ainda-esta-de-fora/"
+        },
+        {
+          "id": "e9f8fc501f0d",
+          "titulo": "Petrobras (PETR4): ações estão ficando para trás na preferência do mercado?",
+          "fonte": "InfoMoney",
+          "data": "2026-11-30",
+          "hora": "15:00",
+          "link": "https://www.infomoney.com.br/mercados/petrobras-petr3-petr4-acoes-estao-ficando-para-tras-na-preferencia-do-mercado/"
+        },
+        {
+          "id": "58069e77c197",
+          "titulo": "Valdemar elogia Trabuco e Alckmin e diz que conversará com Lula sobre indulto a presos do 8/1",
+          "fonte": "Exame",
+          "data": "2026-11-30",
+          "hora": "14:59",
+          "link": "https://exame.com/brasil/valdemar-elogia-trabuco-e-alckmin-e-diz-que-conversara-com-lula-sobre-indulto-a-presos-do-8-1/"
+        },
+        {
+          "id": "cdadece4de7b",
+          "titulo": "Lula se reúne com presidente do BB em momento de expectativa sobre troca de comando",
+          "fonte": "InfoMoney",
+          "data": "2026-11-30",
+          "hora": "14:48",
+          "link": "https://www.infomoney.com.br/politica/lula-se-reune-com-presidente-do-bb-em-momento-de-expectativa-sobre-troca-de-comando/"
         },
         {
           "id": "27efdced4d21",
@@ -937,6 +1337,14 @@
           "data": "2026-11-30",
           "hora": "14:14",
           "link": "https://www.infomoney.com.br/mercados/banco-central-vende-total-de-us15-bilhao-em-dois-leiloes-de-linha/"
+        },
+        {
+          "id": "d783bcb3477e",
+          "titulo": "5 condições para o dólar ficar abaixo de R$ 4, segundo economista da Polo Capital",
+          "fonte": "Exame",
+          "data": "2026-11-30",
+          "hora": "13:58",
+          "link": "https://exame.com/invest/mercados/5-condicoes-para-o-dolar-ficar-abaixo-de-r-4-segundo-economista-da-polo-capital/"
         },
         {
           "id": "569eabdfed8e",
@@ -996,15 +1404,15 @@
         }
       ],
       "criado_em": "2026-11-30T09:44",
-      "atualizado_em": "2026-11-30T15:12"
+      "atualizado_em": "2026-11-30T15:05"
     },
     {
       "titulo": "Dólar firme na semana do payroll e do FOMC, com spreads de crédito dos EUA no máximo do ano",
       "sinal": "risk_off",
-      "resumo": "O dólar abre a semana como a moeda mais forte do G10 antes do payroll de sexta e da decisão do FOMC; a Fed Funds efetiva está em 3,88%. O índice de risco de crédito da app está em 78,3 ('Tenso'), com HY, IG e CCC OAS no percentil 100 do ano (HY OAS 3,77 p.p., +0,54 p.p. em 30 dias; CCC 14,17 p.p.; dados D+1), embora tenha recuado 1,9 pontos em 7 dias.",
+      "resumo": "O dólar abre a semana como a moeda mais forte do G10 antes do payroll de sexta e da decisão do FOMC; a Fed Funds efetiva está em 3,88% e os leilões de T-bills de 3 e 6 meses saíram a 4,22% e 4,37%. O índice de risco de crédito da app está em 78 ('Tenso'), com HY, IG e CCC OAS no percentil 100 do ano (HY OAS 3,77 p.p., +0,54 p.p. em 30 dias; CCC 14,17 p.p.; dados de 26/11), embora tenha recuado 2,2 pontos em 7 dias.",
       "impacto": "Dólar forte e Fed sem cortes pressionam USD/BRL e o DI longo; spreads largos pesam no fluxo para emergentes e nos bancos (ITUB4, BPAC11).",
       "especulacao": "O ING escreve que o mercado mantém o preço de uma subida do Fed e que o dólar deve continuar firme — é a leitura de uma casa, não uma decisão.",
-      "n_noticias": 10,
+      "n_noticias": 16,
       "noticias": [
         {
           "id": "b2992827f1fd",
@@ -1029,6 +1437,54 @@
           "data": "2026-11-30",
           "hora": "13:59",
           "link": "https://www.financialjuice.com/News/9872847/Effective-Fed-Funds-Rate-388-Nov-27-vs-388-Nov-25.aspx?xy=rss"
+        },
+        {
+          "id": "66bdc599d5a3",
+          "titulo": "USDCHF leads the majors as the 200-hour moving average turns into support",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "13:53",
+          "link": "https://investinglive.com/technical-analysis/usdchf-leads-the-majors-as-the-200-hour-moving-average-turns-into-support/"
+        },
+        {
+          "id": "9abf714a9813",
+          "titulo": "USDCAD caught between hourly moving averages ahead of Friday’s jobs reports",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "13:40",
+          "link": "https://investinglive.com/technical-analysis/usdcad-caught-between-hourly-moving-averages-ahead-of-friday-s-jobs-reports/"
+        },
+        {
+          "id": "b3969685f3a4",
+          "titulo": "US 6-Month Bill Auction",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:32",
+          "link": "https://www.financialjuice.com/News/9873113/US-6-Month-Bill-Auction.aspx?xy=rss"
+        },
+        {
+          "id": "1d1f2f05257d",
+          "titulo": "US 3-Month Bill Auction",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:32",
+          "link": "https://www.financialjuice.com/News/9873111/US-3-Month-Bill-Auction.aspx?xy=rss"
+        },
+        {
+          "id": "d612a4ad029e",
+          "titulo": "US 6-Month Bill High Yield Actual 4.37% (Forecast -, Previous 4.340%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:31",
+          "link": "https://www.financialjuice.com/News/9873107/US-6-Month-Bill-High-Yield-Actual-437-Forecast---Previous-4340.aspx?xy=rss"
+        },
+        {
+          "id": "15172cc0fb4f",
+          "titulo": "US 3-Month Bill High Yield Actual 4.22% (Forecast -, Previous 4.180%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "13:31",
+          "link": "https://www.financialjuice.com/News/9873103/US-3-Month-Bill-High-Yield-Actual-422-Forecast---Previous-4180.aspx?xy=rss"
         },
         {
           "id": "403728b45e1a",
@@ -1088,7 +1544,175 @@
         }
       ],
       "criado_em": "2026-11-30T09:44",
-      "atualizado_em": "2026-11-30T15:12"
+      "atualizado_em": "2026-11-30T15:05"
+    },
+    {
+      "titulo": "Bitcoin abaixo de US$ 60 mil, token da família Trump em mínimo e Alemanha investiga se a criptografia dos bancos foi comprometida",
+      "sinal": "risk_off",
+      "resumo": "O bitcoin negociou entre US$ 58.720 e US$ 60.566 hoje, perto dos mínimos do ano, e o Crypto Fear & Greed está em 19 (medo extremo); o token WLFI da World Liberty Financial caiu 69% numa semana para mínimo recorde. A agência federal de cibersegurança alemã investiga se a criptografia usada pelos bancos foi comprometida, depois de relatos de avanços matemáticos contra esquemas de cifra.",
+      "impacto": "Pressão direta sobre BTC-USD e ETH-USD da carteira cripto; um risco real à criptografia atingiria também a segurança dos bancos (ITUB4, BBAS3, BBDC4, BPAC11); ZEC-USD pode diferenciar-se pelo tema quântico.",
+      "especulacao": "A ForexLive escreve que 'os rumores sobre a criptografia parecem verdadeiros', sem confirmação oficial do alcance; Arthur Hayes diz que a IA levará à recessão e que isso será bom para o bitcoin — opinião, não dado.",
+      "n_noticias": 10,
+      "noticias": [
+        {
+          "id": "5191763ff133",
+          "titulo": "Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
+          "fonte": "G1 Economia",
+          "data": "2026-11-30",
+          "hora": "15:03",
+          "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml"
+        },
+        {
+          "id": "4428cf048f5f",
+          "titulo": "It looks like the rumors about encryption were true",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "12:29",
+          "link": "https://investinglive.com/stocks/it-looks-like-the-rumors-about-encryption-were-true/"
+        },
+        {
+          "id": "1686b3b3e47c",
+          "titulo": "Crypto Fear & Greed Index: 19/100 - Extreme Fear",
+          "fonte": "FinancialJuice",
+          "data": "2026-11-30",
+          "hora": "12:17",
+          "link": "https://www.financialjuice.com/News/9873027/Crypto-Fear--Greed-Index-19100---Extreme-Fear.aspx?xy=rss"
+        },
+        {
+          "id": "d2bedd54f8ee",
+          "titulo": "IA vai levar o mundo à recessão, mas isso será bom para o bitcoin, diz Arthur Hayes",
+          "fonte": "Exame",
+          "data": "2026-11-30",
+          "hora": "12:00",
+          "link": "https://exame.com/future-of-money/ia-vai-levar-o-mundo-a-recessao-mas-isso-sera-bom-para-o-bitcoin-diz-arthur-hayes/"
+        },
+        {
+          "id": "68c932b337ab",
+          "titulo": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+          "fonte": "FT Markets",
+          "data": "2026-11-30",
+          "hora": "11:53",
+          "link": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1"
+        },
+        {
+          "id": "d2071159b5c0",
+          "titulo": "Bitcoin sellers have the edge below $60,000. Can they break support?",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "11:44",
+          "link": "https://investinglive.com/cryptocurrency/bitcoin-sellers-have-the-edge-below-60-000-can-they-break-support/"
+        },
+        {
+          "id": "443a87c29b99",
+          "titulo": "Could quantum computing threaten Bitcoin and Zcash?",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "11:09",
+          "link": "https://investinglive.com/education/could-quantum-computing-threaten-bitcoin-and-zcash/"
+        },
+        {
+          "id": "817b8a996a0f",
+          "titulo": "Quantum-resistant technology gives Zcash long-term support, but macro headwinds dominate the price action",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "10:52",
+          "link": "https://investinglive.com/cryptocurrency/quantum-resistant-technology-gives-zcash-long-term-support-but-macro-headwinds-dominate-the-price-action/"
+        },
+        {
+          "id": "f563cbb171aa",
+          "titulo": "Bitcoin remains under pressure near yearly lows as the fundamental backdrop remains unfavourable",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "09:46",
+          "link": "https://investinglive.com/cryptocurrency/bitcoin-remains-under-pressure-near-yearly-lows-as-the-fundamental-backdrop-remains-unfavourable/"
+        },
+        {
+          "id": "c2e62fe9736a",
+          "titulo": "Bitcoin analysis at the start of the week showing early signs of a possible bottom",
+          "fonte": "ForexLive",
+          "data": "2026-11-30",
+          "hora": "01:40",
+          "link": "https://investinglive.com/cryptocurrency/bitcoin-analysis-at-the-start-of-the-week-showing-early-signs-of-a-possible-bottom/"
+        }
+      ],
+      "criado_em": "2026-11-30T15:12",
+      "atualizado_em": "2026-11-30T15:05"
+    },
+    {
+      "titulo": "Caged cria só 3.271 vagas em outubro, o pior mês desde 2020, e dívida bruta sobe para 83,7% do PIB",
+      "sinal": "neutro",
+      "resumo": "O Caged registou 3.271 vagas formais em outubro, muito abaixo das cerca de 70 mil esperadas e o pior resultado mensal desde 2020. A dívida bruta subiu para 83,7% do PIB, o nível mais alto desde 2021, apesar de um superávit primário de R$ 49,1 bilhões no mês; o IBGE vai mudar a cesta do IPCA a partir de 2027 e o setor de saneamento pede o adiamento da CBS para 2028.",
+      "impacto": "Mercado de trabalho a arrefecer dá argumento para cortes da Selic, positivo para a curva, bancos e construtoras (CYRE3, MRVE3); a dívida em máximo de cinco anos limita o fecho do prémio fiscal e pesa no câmbio.",
+      "especulacao": "",
+      "n_noticias": 8,
+      "noticias": [
+        {
+          "id": "efa22fa6d703",
+          "titulo": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
+          "fonte": "G1 Economia",
+          "data": "2026-11-30",
+          "hora": "15:03",
+          "link": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml"
+        },
+        {
+          "id": "98fd93b27c24",
+          "titulo": "Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos",
+          "fonte": "G1 Economia",
+          "data": "2026-11-30",
+          "hora": "15:03",
+          "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml"
+        },
+        {
+          "id": "c0bd8faa069a",
+          "titulo": "Cálculo da inflação vai incluir tablets, motos usadas e energéticos e dar mais peso a aplicativos e streaming",
+          "fonte": "G1 Economia",
+          "data": "2026-11-30",
+          "hora": "15:03",
+          "link": "https://g1.globo.com/economia/noticia/2026/11/30/ipca-calculo-cesta-2027.ghtml"
+        },
+        {
+          "id": "1e2e44f83b27",
+          "titulo": "Brasil cria 3.271 vagas de trabalho em outubro, pior resultado mensal desde 2020, aponta Caged",
+          "fonte": "Exame",
+          "data": "2026-11-30",
+          "hora": "14:45",
+          "link": "https://exame.com/economia/brasil-cria-3-271-vagas-de-trabalho-em-outubro-pior-resultado-mensal-desde-2020-aponta-caged/"
+        },
+        {
+          "id": "31e18406234c",
+          "titulo": "Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP",
+          "fonte": "InfoMoney",
+          "data": "2026-11-30",
+          "hora": "14:38",
+          "link": "https://www.infomoney.com.br/economia/deficits-primarios-persistentes-e-juros-elevados-pressionam-a-divida-publica-diz-xp/"
+        },
+        {
+          "id": "cc30c207756f",
+          "titulo": "Dívida pública chega a 83,7% do PIB em outubro, maior nível desde 2021",
+          "fonte": "Exame",
+          "data": "2026-11-30",
+          "hora": "14:35",
+          "link": "https://exame.com/brasil/divida-publica-chega-a-837-do-pib-em-outubro-maior-nivel-desde-2021/"
+        },
+        {
+          "id": "8461614ea2a1",
+          "titulo": "Reforma tributária: cashback na conta de água corre risco de atrasar, diz setor",
+          "fonte": "Exame",
+          "data": "2026-11-30",
+          "hora": "13:25",
+          "link": "https://exame.com/brasil/infraestrutura/reforma-tributaria-cashback-na-conta-de-agua-corre-risco-de-atrasar-diz-setor/"
+        },
+        {
+          "id": "4a6c7751fb08",
+          "titulo": "Caged, Focus, dívida pública e outros destaques desta segunda-feira",
+          "fonte": "InfoMoney",
+          "data": "2026-11-30",
+          "hora": "09:06",
+          "link": "https://www.infomoney.com.br/mercados/caged-focus-divida-publica-agenda-30112026/"
+        }
+      ],
+      "criado_em": "2026-11-30T15:05",
+      "atualizado_em": "2026-11-30T15:05"
     },
     {
       "titulo": "Direita vence as eleições em Espanha e PP prepara governo com o Vox",
@@ -1159,58 +1783,6 @@
       "atualizado_em": "2026-11-30T15:12"
     },
     {
-      "titulo": "Bitcoin segue perto dos mínimos do ano e computação quântica entra no debate sobre a Zcash",
-      "sinal": "risk_off",
-      "resumo": "O bitcoin continua sob pressão perto dos mínimos do ano com um enquadramento fundamental desfavorável; a ForexLive analisa o risco da computação quântica para o Bitcoin e a Zcash, cuja tecnologia resistente a quântica é vista como apoio de longo prazo.",
-      "impacto": "Pressão direta sobre BTC-USD e ETH-USD da carteira cripto; ZEC-USD pode diferenciar-se pelo tema quântico.",
-      "especulacao": "Arthur Hayes (BitMEX) diz que a IA vai levar o mundo à recessão e que isso será bom para o bitcoin; outra análise vê sinais iniciais de fundo — opiniões, não dados.",
-      "n_noticias": 5,
-      "noticias": [
-        {
-          "id": "d2bedd54f8ee",
-          "titulo": "IA vai levar o mundo à recessão, mas isso será bom para o bitcoin, diz Arthur Hayes",
-          "fonte": "Exame",
-          "data": "2026-11-30",
-          "hora": "12:00",
-          "link": "https://exame.com/future-of-money/ia-vai-levar-o-mundo-a-recessao-mas-isso-sera-bom-para-o-bitcoin-diz-arthur-hayes/"
-        },
-        {
-          "id": "443a87c29b99",
-          "titulo": "Could quantum computing threaten Bitcoin and Zcash?",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "11:09",
-          "link": "https://investinglive.com/education/could-quantum-computing-threaten-bitcoin-and-zcash/"
-        },
-        {
-          "id": "817b8a996a0f",
-          "titulo": "Quantum-resistant technology gives Zcash long-term support, but macro headwinds dominate the price action",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "10:52",
-          "link": "https://investinglive.com/cryptocurrency/quantum-resistant-technology-gives-zcash-long-term-support-but-macro-headwinds-dominate-the-price-action/"
-        },
-        {
-          "id": "f563cbb171aa",
-          "titulo": "Bitcoin remains under pressure near yearly lows as the fundamental backdrop remains unfavourable",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "09:46",
-          "link": "https://investinglive.com/cryptocurrency/bitcoin-remains-under-pressure-near-yearly-lows-as-the-fundamental-backdrop-remains-unfavourable/"
-        },
-        {
-          "id": "c2e62fe9736a",
-          "titulo": "Bitcoin analysis at the start of the week showing early signs of a possible bottom",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "01:40",
-          "link": "https://investinglive.com/cryptocurrency/bitcoin-analysis-at-the-start-of-the-week-showing-early-signs-of-a-possible-bottom/"
-        }
-      ],
-      "criado_em": "2026-11-30T15:12",
-      "atualizado_em": "2026-11-30T15:12"
-    },
-    {
       "titulo": "Rússia ataca infraestrutura ucraniana enquanto UE e NATO chegam a Kyiv para negociações de paz",
       "sinal": "neutro",
       "resumo": "A Rússia atingiu subestações em Sumy e Rivne e um navio de carga no Mar Negro; os ataques às siderúrgicas ucranianas deixam cidades em risco. O negociador ucraniano confirmou uma delegação da UE e da NATO em Kyiv para trabalhar em conversações de paz e num plano de prosperidade.",
@@ -1253,34 +1825,6 @@
       ],
       "criado_em": "2026-11-30T09:44",
       "atualizado_em": "2026-11-30T15:12"
-    },
-    {
-      "titulo": "Bancos chineses cortam taxa de depósitos interbancários de 1,4% para 1,25%",
-      "sinal": "risk_on",
-      "resumo": "Alguns grandes bancos chineses vão cortar a taxa de depósitos à ordem interbancários de 1,4% para 1,25%, segundo fontes, mais um pequeno passo de alívio monetário com o yuan estável.",
-      "impacto": "Alívio na China é marginalmente positivo para a procura de minério e aço: VALE3, GGBR4, CSNA3 e SUZB3.",
-      "especulacao": "",
-      "n_noticias": 2,
-      "noticias": [
-        {
-          "id": "30b338c8d1d6",
-          "titulo": "China takes another small step towards monetary easing as yuan holds firm",
-          "fonte": "ForexLive",
-          "data": "2026-11-30",
-          "hora": "06:12",
-          "link": "https://investinglive.com/news/china-takes-another-small-step-towards-monetary-easing-as-yuan-holds-firm/"
-        },
-        {
-          "id": "33afd1533238",
-          "titulo": "Some major Chinese banks to cut interbank demand deposit rate to 1.25% from 1.4%, sources say",
-          "fonte": "FinancialJuice",
-          "data": "2026-11-30",
-          "hora": "05:42",
-          "link": "https://www.financialjuice.com/News/9872238/Some-major-Chinese-banks-to-cut-interbank-demand-deposit-rate-to-125-from-14-sources-say.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2026-11-30T09:44",
-      "atualizado_em": "2026-11-30T09:44"
     }
   ]
 }
