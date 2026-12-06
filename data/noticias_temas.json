@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-06T10:15",
-  "total_feed": 337,
+  "atualizado_em": "2026-12-06T12:04",
+  "total_feed": 324,
   "temas": [
     {
       "titulo": "Coligação saudita abate drone dos Houthis lançado contra a região de Riade, um dia depois da ofensiva em Sanaa",
       "sinal": "risk_off",
-      "resumo": "Este domingo, a coligação liderada pela Arábia Saudita disse ter destruído um drone dos Houthis lançado contra a região de Riade. No sábado, a coligação anunciou uma 'resposta militar decisiva' e pediu a evacuação de uma estação central da petrolífera iemenita em Sanaa; os Houthis dizem ter atingido alvos na ilha de Farasan e o distrito financeiro de Riade, e ameaçaram a sede da Aramco.",
+      "resumo": "Este domingo, a coligação liderada pela Arábia Saudita disse ter destruído um drone dos Houthis lançado contra a região de Riade. Na sexta-feira, a coligação anunciou uma 'resposta militar decisiva' e pediu a evacuação de uma estação central da petrolífera iemenita em Sanaa; os Houthis dizem ter atingido alvos na ilha de Farasan e o distrito financeiro de Riade, e ameaçaram a sede da Aramco.",
       "impacto": "Risco direto sobre infraestrutura petrolífera saudita: prémio de risco no Brent favorece PETR4 e PRIO3, mas pesa no apetite por risco global e no câmbio de emergentes.",
       "especulacao": "",
       "n_noticias": 14,
@@ -127,13 +127,145 @@
       "atualizado_em": "2026-12-06T10:15"
     },
     {
-      "titulo": "Nvidia termina a semana sob pressão depois da audição de Jensen Huang no Senado e do pânico com a OpenAI",
+      "titulo": "Bitcoin cai abaixo de US$ 42 mil depois de a Anthropic e a OpenAI confirmarem falhas na criptografia da internet",
+      "sinal": "risk_off",
+      "resumo": "Na sexta-feira o bitcoin caiu 13,8% para US$ 41.399,77 e o ether 15,07% para US$ 1.275,44; segundo o G1, o mercado de cripto perdeu mais de US$ 200 bilhões num dia. A queda seguiu o comunicado conjunto da Anthropic e da OpenAI sobre vulnerabilidades na criptografia detetadas em modelos por lançar, já notificadas ao governo dos EUA; a Binance anunciou um programa de US$ 10 milhões contra ameaças da IA e o co-CEO Richard Teng diz que os ativos estão seguros.",
+      "impacto": "Atinge diretamente os tokens da carteira cripto (BTC/ETH) e o sentimento de risco em ativos especulativos; contágio limitado à B3, mas reforça a aversão ao risco no arranque da semana.",
+      "especulacao": "O ForexLive coloca o bitcoin 'a caminho dos US$ 40 mil' e pergunta se a cripto sobrevive à ameaça; é um cenário de analista, sem preço confirmado a esse nível.",
+      "n_noticias": 14,
+      "noticias": [
+        {
+          "id": "903268f82a21",
+          "titulo": "Whale's Insight: Fed Hikes And Quantum Security, What Matters For Crypto Now?",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-06",
+          "hora": "12:00",
+          "link": "https://seekingalpha.com/article/4975203-fed-hikes-quantum-security-what-matters-for-crypto-now?source=feed_all_articles"
+        },
+        {
+          "id": "0d143531e072",
+          "titulo": "Bitcoin outlook: BTC crashes towards $40k. Can crypto survive the AI cryptography threat?",
+          "fonte": "ForexLive",
+          "data": "2026-12-06",
+          "hora": "08:08",
+          "link": "https://investinglive.com/cryptocurrency/bitcoin-outlook-btc-crashes-towards-40k-can-crypto-survive-the-ai-cryptography-threat/"
+        },
+        {
+          "id": "ccbab206ee8c",
+          "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+          "fonte": "InfoMoney",
+          "data": "2026-12-05",
+          "hora": "20:51",
+          "link": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/"
+        },
+        {
+          "id": "df9555a7e7dd",
+          "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+          "fonte": "G1 Economia",
+          "data": "2026-12-05",
+          "hora": "20:30",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
+        },
+        {
+          "id": "426445497aa3",
+          "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA",
+          "fonte": "G1 Economia",
+          "data": "2026-12-05",
+          "hora": "20:30",
+          "link": "https://g1.globo.com/economia/video/mercado-de-criptomoedas-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-15311707.ghtml"
+        },
+        {
+          "id": "f129c01fa95c",
+          "titulo": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
+          "fonte": "G1 Economia",
+          "data": "2026-12-05",
+          "hora": "20:30",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml"
+        },
+        {
+          "id": "42a9f3ad719f",
+          "titulo": "Anthropic, OpenAI issue joint statement on recent progress in cryptography",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-05",
+          "hora": "17:22",
+          "link": "https://www.financialjuice.com/News/9881599/Anthropic-OpenAI-issue-joint-statement-on-recent-progress-in-cryptography.aspx"
+        },
+        {
+          "id": "da75b246bdfa",
+          "titulo": "OpenAI e Anthropic confirmam descoberta de falhas na criptografia da internet",
+          "fonte": "Exame",
+          "data": "2026-12-05",
+          "hora": "15:56",
+          "link": "https://exame.com/inteligencia-artificial/openai-e-anthropic-confirmam-descoberta-de-falhas-na-criptografia-da-internet/"
+        },
+        {
+          "id": "5d658513372c",
+          "titulo": "It's all coming undone in bitcoin as the cryptographic crash continues",
+          "fonte": "ForexLive",
+          "data": "2026-12-05",
+          "hora": "15:34",
+          "link": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/"
+        },
+        {
+          "id": "88715503fc8c",
+          "titulo": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+          "fonte": "FT Markets",
+          "data": "2026-12-05",
+          "hora": "13:51",
+          "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
+        },
+        {
+          "id": "7649d2aafe61",
+          "titulo": "Bitcoin falls 13.8% to $41,399.77; Ether declines 15.07% to $1,275.44",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-05",
+          "hora": "13:07",
+          "link": "https://www.financialjuice.com/News/9881488/Bitcoin-falls-138-to-4139977-Ether-declines-1507-to-127544.aspx"
+        },
+        {
+          "id": "8ac859d93ead",
+          "titulo": "Binance co-CEO Richard Teng: your assets are secure; no proof quantum computers can crack bitcoin, ethereum or other key networks cryptography",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-05",
+          "hora": "09:33",
+          "link": "https://www.financialjuice.com/News/9881358/Binance-co-CEO-Richard-Teng-your-assets-are-secure-no-proof-quantum-computers-can-crack-bitcoin-ethereum-or-other-key-networks-cryptography.aspx"
+        },
+        {
+          "id": "8e8a79c803ab",
+          "titulo": "Bitcoin cracks $50,000 and then promptly breaks the August 2024 low. What's next",
+          "fonte": "ForexLive",
+          "data": "2026-12-04",
+          "hora": "19:45",
+          "link": "https://investinglive.com/cryptocurrency/bitcoin-cracks-50-000-and-then-promptly-breaks-the-august-2024-low/"
+        },
+        {
+          "id": "ec752763680e",
+          "titulo": "Bitcoin slides below $50,000 on AI-driven encryption fears",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-04",
+          "hora": "18:01",
+          "link": "https://www.financialjuice.com/News/9880594/Bitcoin-slides-below-50000-on-AI-driven-encryption-fears.aspx?xy=rss"
+        }
+      ],
+      "criado_em": "2026-12-05T20:33",
+      "atualizado_em": "2026-12-06T12:04"
+    },
+    {
+      "titulo": "Nvidia fecha a semana sob pressão depois da audição de Jensen Huang no Senado e o Reino Unido rejeita travar a IA por lei",
       "sinal": "neutro",
-      "resumo": "A Nvidia caiu na sexta-feira com novas preocupações sobre IA, e as transcrições divulgadas mostram que Jensen Huang respondeu 'não me lembro' ou 'não sei' mais de 250 vezes no Senado; a BBC nota que os Democratas passam a controlar o Congresso. Elon Musk disse que a SpaceX vê os preços de aluguer de GPUs em grandes blocos a subir acentuadamente.",
+      "resumo": "A Nvidia caiu na sexta-feira com novas preocupações sobre IA, e as transcrições divulgadas mostram que Jensen Huang respondeu 'não me lembro' ou 'não sei' mais de 250 vezes no Senado. Elon Musk disse que a SpaceX vê os preços de aluguer de GPUs em grandes blocos a subir acentuadamente. Este domingo, o ministro britânico da Economia, Jonathan Reynolds, avisou contra leis que abrandem o desenvolvimento da IA, por fazerem o Reino Unido perder acesso a novos modelos.",
       "impacto": "Correção nas semis e IA pesa no Nasdaq e, por correlação, no Ibovespa; WEGE3 (data centers/energia) sente o humor do capex de IA.",
       "especulacao": "Vários autores do Seeking Alpha (Nvidia, Oracle, Credo, CoreWeave) defendem comprar a queda; é opinião, sem catalisador confirmado.",
-      "n_noticias": 12,
+      "n_noticias": 13,
       "noticias": [
+        {
+          "id": "6c78ca3c9f64",
+          "titulo": "Business secretary warns against laws to slow AI development",
+          "fonte": "BBC Business",
+          "data": "2026-12-06",
+          "hora": "11:56",
+          "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "id": "7eef8ca37585",
           "titulo": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
@@ -232,116 +364,24 @@
         }
       ],
       "criado_em": "2026-12-05T20:33",
-      "atualizado_em": "2026-12-06T10:15"
+      "atualizado_em": "2026-12-06T12:04"
     },
     {
-      "titulo": "Bitcoin cai abaixo de US$ 42 mil depois de a Anthropic e a OpenAI confirmarem falhas na criptografia da internet",
+      "titulo": "Fed decide a 9 de dezembro com os futuros a precificar alta, o BoJ avisa o governo de subida para 1,5% e o dólar recupera",
       "sinal": "risk_off",
-      "resumo": "No sábado o bitcoin caiu 13,8% para US$ 41.399,77 e o ether 15,07% para US$ 1.275,44; segundo o G1, o mercado de cripto perdeu mais de US$ 200 bilhões num dia. A queda seguiu o comunicado conjunto da Anthropic e da OpenAI sobre vulnerabilidades na criptografia detetadas em modelos por lançar; a Binance anunciou um programa de US$ 10 milhões contra ameaças da IA e o co-CEO Richard Teng diz que os ativos estão seguros.",
-      "impacto": "Atinge diretamente os tokens da carteira cripto (BTC/ETH) e o sentimento de risco em ativos especulativos; contágio limitado à B3, mas reforça a aversão ao risco no arranque da semana.",
-      "especulacao": "O ForexLive coloca o bitcoin 'a caminho dos US$ 40 mil' e pergunta se a cripto sobrevive à ameaça; é um cenário de analista, sem preço confirmado a esse nível.",
-      "n_noticias": 11,
-      "noticias": [
-        {
-          "id": "0d143531e072",
-          "titulo": "Bitcoin outlook: BTC crashes towards $40k. Can crypto survive the AI cryptography threat?",
-          "fonte": "ForexLive",
-          "data": "2026-12-06",
-          "hora": "08:08",
-          "link": "https://investinglive.com/cryptocurrency/bitcoin-outlook-btc-crashes-towards-40k-can-crypto-survive-the-ai-cryptography-threat/"
-        },
-        {
-          "id": "ccbab206ee8c",
-          "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
-          "fonte": "InfoMoney",
-          "data": "2026-12-05",
-          "hora": "20:51",
-          "link": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/"
-        },
-        {
-          "id": "df9555a7e7dd",
-          "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
-          "fonte": "G1 Economia",
-          "data": "2026-12-05",
-          "hora": "20:30",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
-        },
-        {
-          "id": "426445497aa3",
-          "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA",
-          "fonte": "G1 Economia",
-          "data": "2026-12-05",
-          "hora": "20:30",
-          "link": "https://g1.globo.com/economia/video/mercado-de-criptomoedas-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-15311707.ghtml"
-        },
-        {
-          "id": "f129c01fa95c",
-          "titulo": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
-          "fonte": "G1 Economia",
-          "data": "2026-12-05",
-          "hora": "20:30",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml"
-        },
-        {
-          "id": "5d658513372c",
-          "titulo": "It's all coming undone in bitcoin as the cryptographic crash continues",
-          "fonte": "ForexLive",
-          "data": "2026-12-05",
-          "hora": "15:34",
-          "link": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/"
-        },
-        {
-          "id": "88715503fc8c",
-          "titulo": "Bitcoin plunges below $42,000 on fears AI could crack its security",
-          "fonte": "FT Markets",
-          "data": "2026-12-05",
-          "hora": "13:51",
-          "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
-        },
-        {
-          "id": "7649d2aafe61",
-          "titulo": "Bitcoin falls 13.8% to $41,399.77; Ether declines 15.07% to $1,275.44",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-05",
-          "hora": "13:07",
-          "link": "https://www.financialjuice.com/News/9881488/Bitcoin-falls-138-to-4139977-Ether-declines-1507-to-127544.aspx"
-        },
-        {
-          "id": "8ac859d93ead",
-          "titulo": "Binance co-CEO Richard Teng: your assets are secure; no proof quantum computers can crack bitcoin, ethereum or other key networks cryptography",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-05",
-          "hora": "09:33",
-          "link": "https://www.financialjuice.com/News/9881358/Binance-co-CEO-Richard-Teng-your-assets-are-secure-no-proof-quantum-computers-can-crack-bitcoin-ethereum-or-other-key-networks-cryptography.aspx"
-        },
-        {
-          "id": "8e8a79c803ab",
-          "titulo": "Bitcoin cracks $50,000 and then promptly breaks the August 2024 low. What's next",
-          "fonte": "ForexLive",
-          "data": "2026-12-04",
-          "hora": "19:45",
-          "link": "https://investinglive.com/cryptocurrency/bitcoin-cracks-50-000-and-then-promptly-breaks-the-august-2024-low/"
-        },
-        {
-          "id": "ec752763680e",
-          "titulo": "Bitcoin slides below $50,000 on AI-driven encryption fears",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-04",
-          "hora": "18:01",
-          "link": "https://www.financialjuice.com/News/9880594/Bitcoin-slides-below-50000-on-AI-driven-encryption-fears.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2026-12-05T20:33",
-      "atualizado_em": "2026-12-06T10:15"
-    },
-    {
-      "titulo": "Fed decide a 9 de dezembro com os futuros a precificar alta e o BoJ avisa o governo de subida para 1,5%",
-      "sinal": "risk_off",
-      "resumo": "O FOMC reúne-se a 9 de dezembro com a taxa em 3,75%-4,00%, depois de o payroll de novembro ter saído em -6 mil; os futuros de Fed Funds calculados pela app implicam cerca de 43,5 p.b. de alta acumulada até à reunião de janeiro. A Kyodo relata que o BoJ notificou o governo do plano de subir a taxa de 1,25% para 1,5% na reunião de 17-18 de dezembro. O dólar está no nível mais forte desde março de 2025 contra um cabaz de pares, após uma subida de quase 10%.",
-      "impacto": "Aperto simultâneo nos EUA e no Japão pressiona o câmbio (USD/BRL) e a curva de DI, e o BoJ reabre o risco de desmontagem do carry trade em iene; negativo para bancos de crescimento e para o beta do Ibovespa. O crédito EUA está 'tenso' (índice 76,6) com HY, IG e CCC acima do percentil 94 do ano.",
+      "resumo": "O FOMC reúne-se a 9 de dezembro com a taxa em 3,75%-4,00%, depois de o payroll de novembro ter saído em -6 mil. A Kyodo relata que o BoJ notificou o governo do plano de subir a taxa de 1,25% para 1,5% na reunião de 17-18 de dezembro. O FT descreve uma forte recuperação do dólar, impulsionada pelo boom da IA e pela inversão das expectativas de juros nos EUA.",
+      "impacto": "Aperto simultâneo nos EUA e no Japão pressiona o câmbio (USD/BRL) e a curva de DI, e o BoJ reabre o risco de desmontagem do carry trade em iene; negativo para bancos de crescimento e para o beta do Ibovespa. O crédito EUA está 'tenso' (índice 76,6, +8,8 pontos em 30 dias) com HY, IG e CCC acima do percentil 94 do ano (OAS de 03/12).",
       "especulacao": "A antevisão do Seeking Alpha dá a alta do Fed como certa e espera um CPI de novembro suave, e há quem pergunte se a curva dos Treasuries está prestes a inverter; são leituras de analistas antes da decisão.",
-      "n_noticias": 8,
+      "n_noticias": 10,
       "noticias": [
+        {
+          "id": "60def9ef7de1",
+          "titulo": "Wall Street Week Ahead",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-06",
+          "hora": "11:42",
+          "link": "https://seekingalpha.com/article/4975198-wall-street-week-ahead?source=feed_all_articles"
+        },
         {
           "id": "5297d871ccd5",
           "titulo": "Week Ahead: Fed To Hike After Economy Loses Jobs And Before Soft November Headline CPI",
@@ -365,6 +405,14 @@
           "data": "2026-12-06",
           "hora": "06:20",
           "link": "https://www.financialjuice.com/News/9881856/BoJ-notifies-government-of-plan-to-raise-policy-interest-rate-to-15-from-125-at-next-meeting-on-Dec-17-18-Kyodo-reports.aspx?xy=rss"
+        },
+        {
+          "id": "705d9cbd6e66",
+          "titulo": "The mighty dollar is back",
+          "fonte": "FT Markets",
+          "data": "2026-12-06",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1"
         },
         {
           "id": "6037951405cb",
@@ -408,16 +456,24 @@
         }
       ],
       "criado_em": "2026-12-05T20:33",
-      "atualizado_em": "2026-12-06T10:15"
+      "atualizado_em": "2026-12-06T12:04"
     },
     {
       "titulo": "S&P 500 apaga os ganhos do início da semana e os bancos americanos acompanham a queda de novembro",
       "sinal": "neutro",
       "resumo": "O S&P 500 terminou a semana a apagar os ganhos dos primeiros dias, e as ações dos bancos dos EUA seguiram o mercado em queda em novembro.",
       "impacto": "Fraqueza de Wall Street e dos grandes bancos é leitura negativa para o fluxo estrangeiro na B3 e para ITUB4/BBDC4/BBAS3/BPAC11 por correlação setorial.",
-      "especulacao": "O Seeking Alpha argumenta que os indicadores de mercado justificam vender volatilidade até ao fim do ano; é uma tese de posicionamento, não um facto.",
-      "n_noticias": 7,
+      "especulacao": "O Seeking Alpha argumenta que os indicadores justificam vender volatilidade até ao fim do ano e que o rali de Natal tem condições mas ainda não tem timing; são teses de posicionamento, não factos.",
+      "n_noticias": 8,
       "noticias": [
+        {
+          "id": "4cb0d6becbaa",
+          "titulo": "Santa Rally 2026: The Setup Is There - The Timing Isn't Yet",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-06",
+          "hora": "11:00",
+          "link": "https://seekingalpha.com/article/4975192-santa-rally-2026-setup-is-there-timing-isnt-yet?source=feed_all_articles"
+        },
         {
           "id": "120ea6e17dc4",
           "titulo": "U.S. Bank Stocks Follow The Broader Market Down In November",
@@ -476,7 +532,107 @@
         }
       ],
       "criado_em": "2026-12-06T10:15",
-      "atualizado_em": "2026-12-06T10:15"
+      "atualizado_em": "2026-12-06T12:04"
+    },
+    {
+      "titulo": "Appy pede mais 6 a 9 meses de testes da reforma tributária e coloca-se à disposição de Trabuco",
+      "sinal": "neutro",
+      "resumo": "O ex-secretário Bernard Appy defende estender a fase de testes da reforma tributária em seis a nove meses, pelas dificuldades operacionais das empresas, e disse estar à disposição do futuro ministro da Fazenda, Trabuco. O InfoMoney destaca que a procura doméstica cresce ao ritmo mais lento desde 2021, depois de o PIB do 3T26 ter recuado 0,4% t/t, enquanto os choques de oferta e a incerteza fiscal limitam o espaço para cortar juros.",
+      "impacto": "Agenda fiscal de Trabuco e o dilema do BC (PIB fraco com inflação resistente) mandam na curva de DI: juros altos por mais tempo pesam em CYRE3/MRVE3 e no varejo, e sustentam a margem financeira de ITUB4/BBDC4/BBAS3.",
+      "especulacao": "",
+      "n_noticias": 4,
+      "noticias": [
+        {
+          "id": "4a4dfa38b7cd",
+          "titulo": "PIB fraco e inflação resistente: o dilema do Banco Central para 2027",
+          "fonte": "InfoMoney",
+          "data": "2026-12-06",
+          "hora": "11:56",
+          "link": "https://www.infomoney.com.br/economia/economia-fraca-inflacao-cortes-selic-2027/"
+        },
+        {
+          "id": "13e522903f8f",
+          "titulo": "Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027",
+          "fonte": "InfoMoney",
+          "data": "2026-12-06",
+          "hora": "11:08",
+          "link": "https://www.infomoney.com.br/onde-investir/acoes-2027-real-investor-oportunidades-bolsa/"
+        },
+        {
+          "id": "7125b8cc2c3f",
+          "titulo": "Appy defende ampliar testes da reforma tributária em até 9 meses e se coloca à disposição de Trabuco",
+          "fonte": "Exame",
+          "data": "2026-12-06",
+          "hora": "08:00",
+          "link": "https://exame.com/economia/appy-defende-ampliar-testes-da-reforma-tributaria-em-ate-9-meses-e-se-coloca-a-disposicao-de-trabuco/"
+        },
+        {
+          "id": "0f1c6cd40e59",
+          "titulo": "Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?",
+          "fonte": "G1 Economia",
+          "data": "2026-12-05",
+          "hora": "20:30",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml"
+        }
+      ],
+      "criado_em": "2026-12-06T12:04",
+      "atualizado_em": "2026-12-06T12:04"
+    },
+    {
+      "titulo": "NYSE e Nasdaq passam a negociar ações americanas 23 horas por dia a partir deste domingo",
+      "sinal": "neutro",
+      "resumo": "As bolsas NYSE e Nasdaq alargam o horário de negociação para servir investidores globais; segundo a Exame, a negociação quase contínua começa hoje, via corretoras, com ordens de preço definido e um limite de 20% de variação.",
+      "impacto": "Investidores brasileiros passam a poder reagir a notícias nos EUA durante o pregão e fora dele; aumenta a transmissão noturna de choques de Wall Street para a abertura da B3 e para os ADRs de PETR4/VALE3/ITUB4.",
+      "especulacao": "",
+      "n_noticias": 2,
+      "noticias": [
+        {
+          "id": "1c1091713aa5",
+          "titulo": "Ações americanas serão negociadas 23 horas por dia a partir de hoje; veja como funciona",
+          "fonte": "Exame",
+          "data": "2026-12-06",
+          "hora": "08:00",
+          "link": "https://exame.com/invest/mercados/acoes-americanas-serao-negociadas-23-horas-por-dia-a-partir-de-hoje-veja-como-funciona/"
+        },
+        {
+          "id": "eff3f19b1186",
+          "titulo": "Wall Street prepares to pull an all-nighter on stock trading",
+          "fonte": "FT Markets",
+          "data": "2026-12-06",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1"
+        }
+      ],
+      "criado_em": "2026-12-06T12:04",
+      "atualizado_em": "2026-12-06T12:04"
+    },
+    {
+      "titulo": "São Paulo prepara leilões de saneamento de R$ 29 bilhões e os primeiros leilões de baterias somam R$ 20,4 bilhões",
+      "sinal": "neutro",
+      "resumo": "A secretária Natália Resende diz que o governo paulista está a finalizar a modelagem dos blocos do Universaliza SP e deve iniciar as concessões de saneamento, de R$ 29 bilhões, no 1º trimestre de 2027, em etapas. Os primeiros leilões de armazenamento de energia do país selecionaram 93 projetos com quase 3 GW, num mercado de R$ 20,4 bilhões.",
+      "impacto": "Carteira de concessões dá pipeline a EQTL3 (que tem participação em saneamento) e às elétricas CMIG4/CPLE no armazenamento; WEGE3 pode beneficiar como fornecedora de equipamentos para baterias.",
+      "especulacao": "",
+      "n_noticias": 2,
+      "noticias": [
+        {
+          "id": "d443e4832e03",
+          "titulo": "SP deve iniciar leilões de saneamento de R$ 29 bi no 1º trimestre de 2027, diz secretária",
+          "fonte": "Exame",
+          "data": "2026-12-06",
+          "hora": "08:00",
+          "link": "https://exame.com/brasil/infraestrutura/sp-deve-iniciar-leiloes-de-saneamento-de-r-29-bi-no-1o-trimestre-de-2027-diz-secretaria/"
+        },
+        {
+          "id": "46131a8bb776",
+          "titulo": "Leilões de baterias inauguram mercado de R$ 20,4 bi no Brasil: conheça as empresas vencedoras",
+          "fonte": "Exame",
+          "data": "2026-12-05",
+          "hora": "14:00",
+          "link": "https://exame.com/esg/leiloes-de-baterias-inauguram-mercado-de-r-204-bi-no-brasil-conheca-as-empresas-vencedoras/"
+        }
+      ],
+      "criado_em": "2026-12-06T12:04",
+      "atualizado_em": "2026-12-06T12:04"
     }
   ]
 }
