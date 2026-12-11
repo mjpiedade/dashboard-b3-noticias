@@ -1,15 +1,615 @@
 {
-  "atualizado_em": "2026-12-11T12:01",
-  "total_feed": 495,
+  "atualizado_em": "2026-12-11T15:05",
+  "total_feed": 480,
   "temas": [
     {
-      "titulo": "PIB britânico estagna em outubro e a inflação francesa desce abaixo de 3%",
-      "sinal": "neutro",
-      "resumo": "O PIB do Reino Unido ficou em 0% em outubro (esperava-se 0,1%), com serviços a cair 0,1% e a produção manufatureira a abrandar para 3,6% em termos homólogos; as expectativas de inflação a um ano subiram para 3,5% no inquérito do BoE. Em França, a inflação de novembro desceu para 2,8% (IPC) e o governo sobreviveu à primeira de duas moções de censura; a produção industrial italiana subiu 0,2%, contra uma queda prevista de 0,3%.",
-      "impacto": "Atividade europeia fraca reduz a procura por matérias-primas (VALE3, SUZB3, KLBN11) e soma-se ao clima de aversão ao risco; efeito direto pequeno na B3.",
-      "especulacao": "",
-      "n_noticias": 23,
+      "titulo": "Goolsbee diz que a inflação estagnou e que o Fed pode estar atrasado, depois do CPI em 3,7% e da segunda alta de juros",
+      "sinal": "risk_off",
+      "resumo": "Austan Goolsbee (Fed de Chicago) disse que a inflação, na melhor das hipóteses, estagnou, que as leituras favoráveis anteriores foram um acaso e que é possível que o Fed esteja atrasado, com crescimento sólido e emprego estável. A taxa efetiva dos Fed Funds subiu para 4,14% e a SOFR para 4,15% a 10/12, já com a alta desta semana; o CPI de novembro ficou em 3,7%. Hoje o dólar e os yields dos EUA recuam, depois de o DXY ter renovado máximos de 21 meses. O índice de risco de crédito da app está em 86,1 (tenso), mais 11,7 pontos em 7 dias, com HY, HY-IG, CCC e IG acima do percentil 96 do ano; o HY OAS fechou a 9/12 em 3,65 p.p., mais 0,51 p.p. em 30 dias.",
+      "impacto": "Fed mais duro e crédito a abrir apertam o diferencial com a Selic e pesam no fluxo para emergentes: pressão no câmbio, no DI longo e nos nomes sensíveis a juro (CYRE3, MRVE3, AMER3); emissores alavancados (BEEF3, CSNA3, AMER3) ficam com refinanciamento mais caro.",
+      "especulacao": "O UBS espera duas altas de 25 p.b. em janeiro e março de 2027 e há análises a comparar o momento com 2018, antes do recuo do Fed; são previsões, sem decisão tomada.",
+      "n_noticias": 44,
       "noticias": [
+        {
+          "id": "ad28ba45d9e6",
+          "titulo": "Fed's Goolsbee: The more hype there is about the future, the more you could be overheating the economy now.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "15:01",
+          "link": "https://www.financialjuice.com/News/9890513/Feds-Goolsbee-The-more-hype-there-is-about-the-future-the-more-you-could-be-overheating-the-economy-now.aspx?xy=rss"
+        },
+        {
+          "id": "4c7ccda6f07a",
+          "titulo": "Fed's Goolsbee: For all of the talk of AI data centers and Nvidia driving the economy, the main thing driving the economy has been consumer spending.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "15:00",
+          "link": "https://www.financialjuice.com/News/9890511/Feds-Goolsbee-For-all-of-the-talk-of-AI-data-centers-and-Nvidia-driving-the-economy-the-main-thing-driving-the-economy-has-been-consumer-spending.aspx?xy=rss"
+        },
+        {
+          "id": "ddc86708cf72",
+          "titulo": "Fed's Goolsbee: Did not get an email from Trump's aide",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:56",
+          "link": "https://www.financialjuice.com/News/9890507/Feds-Goolsbee-Did-not-get-an-email-from-Trumps-aide.aspx?xy=rss"
+        },
+        {
+          "id": "ce21bc71b6f6",
+          "titulo": "Fed's Goolsbee: It's good for organizations with a lot of traditions and history to 'shake it up'",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:56",
+          "link": "https://www.financialjuice.com/News/9890506/Feds-Goolsbee-Its-good-for-organizations-with-a-lot-of-traditions-and-history-to-shake-it-up.aspx?xy=rss"
+        },
+        {
+          "id": "1a4a0e3963a1",
+          "titulo": "Fed's Goolsbee: Warsh has brought his level-headedness to the Fed",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:55",
+          "link": "https://www.financialjuice.com/News/9890505/Feds-Goolsbee-Warsh-has-brought-his-level-headedness-to-the-Fed.aspx?xy=rss"
+        },
+        {
+          "id": "672c112c31ec",
+          "titulo": "Fed's Goolsbee: Disturbing that inflation is shifting to excess demand.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:50",
+          "link": "https://www.financialjuice.com/News/9890504/Feds-Goolsbee-Disturbing-that-inflation-is-shifting-to-excess-demand.aspx?xy=rss"
+        },
+        {
+          "id": "5a378f4a0345",
+          "titulo": "Fed's Goolsbee: Earlier favorable inflation readings were a blip.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:48",
+          "link": "https://www.financialjuice.com/News/9890503/Feds-Goolsbee-Earlier-favorable-inflation-readings-were-a-blip.aspx?xy=rss"
+        },
+        {
+          "id": "6bb351cbc9ff",
+          "titulo": "Fed's Goolsbee: It's definitely possible that the Fed is late.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:48",
+          "link": "https://www.financialjuice.com/News/9890502/Feds-Goolsbee-Its-definitely-possible-that-the-Fed-is-late.aspx?xy=rss"
+        },
+        {
+          "id": "14403e4f238f",
+          "titulo": "Fed's Goolsbee: Inflation at best has stalled out, maybe going the wrong way.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:47",
+          "link": "https://www.financialjuice.com/News/9890488/Feds-Goolsbee-Inflation-at-best-has-stalled-out-maybe-going-the-wrong-way.aspx?xy=rss"
+        },
+        {
+          "id": "d38b2e64faf8",
+          "titulo": "Fed's Goolsbee: The problem area has been inflation.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:46",
+          "link": "https://www.financialjuice.com/News/9890487/Feds-Goolsbee-The-problem-area-has-been-inflation.aspx?xy=rss"
+        },
+        {
+          "id": "bd3ce9956e48",
+          "titulo": "Fed's Goolsbee: Job market stable.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:46",
+          "link": "https://www.financialjuice.com/News/9890486/Feds-Goolsbee-Job-market-stable.aspx?xy=rss"
+        },
+        {
+          "id": "c9f12f1622f3",
+          "titulo": "Fed's Goolsbee: Economic growth has been solid.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:46",
+          "link": "https://www.financialjuice.com/News/9890485/Feds-Goolsbee-Economic-growth-has-been-solid.aspx?xy=rss"
+        },
+        {
+          "id": "a13ec6495188",
+          "titulo": "Whale's Insight: More Fed Hikes In 2027 - Can Stocks, Gold And Bitcoin Hold Up?",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "14:25",
+          "link": "https://seekingalpha.com/article/4977115-more-fed-hikes-in-2027-can-stocks-gold-bitcoin-hold-up?source=feed_all_articles"
+        },
+        {
+          "id": "b62e3b5aeb78",
+          "titulo": "How A 2% Inflation Number Has A Chance In 2027",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "14:21",
+          "link": "https://seekingalpha.com/article/4977087-how-a-2-percent-inflation-number-has-a-chance-in-2027?source=feed_all_articles"
+        },
+        {
+          "id": "400a1db1f2b8",
+          "titulo": "MUFG on Fed and USD - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:15",
+          "link": "https://www.financialjuice.com/News/9890443/MUFG-on-Fed-and-USD---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "114daaf2b2e1",
+          "titulo": "Thank You, Warsh: I Didn't Know Christmas Came This Early",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "14:15",
+          "link": "https://seekingalpha.com/article/4976715-thank-you-warsh-i-didnt-know-christmas-came-this-early?source=feed_all_articles"
+        },
+        {
+          "id": "b585f0bd2c9f",
+          "titulo": "RBC's Review of FOMC - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:12",
+          "link": "https://www.financialjuice.com/News/9890442/RBCs-Review-of-FOMC---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "3a2f4e58de7e",
+          "titulo": "BofA on USD - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:07",
+          "link": "https://www.financialjuice.com/News/9890441/BofA-on-USD---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "2831f7291a98",
+          "titulo": "Fed Hikes Into Market Stress, Echoing 2018 Before The Pivot That Followed",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "14:05",
+          "link": "https://seekingalpha.com/article/4977106-fed-hikes-into-market-stress-echoing-2018-before-pivot-that-followed?source=feed_all_articles"
+        },
+        {
+          "id": "17dd287c56fb",
+          "titulo": "Cross-Asset Outlook 2027: Fed Cut, Dollar Down, Gold Up",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "14:02",
+          "link": "https://seekingalpha.com/article/4977082-cross-asset-outlook-2027-fed-cut-dollar-down-gold-up?source=feed_all_articles"
+        },
+        {
+          "id": "bbfef1efac65",
+          "titulo": "US Sentiment: More Hawkish Fed, Inline CPI Gives Rise to 'Risk Off' - Sentiment",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:01",
+          "link": "https://www.financialjuice.com/News/9890424/US-Sentiment-More-Hawkish-Fed-Inline-CPI-Gives-Rise-to-Risk-Off---Sentiment.aspx?xy=rss"
+        },
+        {
+          "id": "157bd1cc467f",
+          "titulo": "Effective Fed Funds Rate 4.14% December 10 vs 3.89% December 9",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "13:59",
+          "link": "https://www.financialjuice.com/News/9890419/Effective-Fed-Funds-Rate-414-December-10-vs-389-December-9.aspx?xy=rss"
+        },
+        {
+          "id": "41778224eb1a",
+          "titulo": "Morning Kickstart: USD and yields move lower as stocks stabilize after Thursday’s rout",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "13:20",
+          "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-and-yields-move-lower-as-stocks-stabilize-after-thursday-s-rout/"
+        },
+        {
+          "id": "5e5896342465",
+          "titulo": "Secured overnight financing rate: 4.15% Dec. 10th vs 3.91% Dec. 9th",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "13:00",
+          "link": "https://www.financialjuice.com/News/9890353/Secured-overnight-financing-rate-415-Dec-10th-vs-391-Dec-9th.aspx?xy=rss"
+        },
+        {
+          "id": "7450c3b3b583",
+          "titulo": "How have interest rate expectations changed after this week's events?",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "12:46",
+          "link": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-11/"
+        },
+        {
+          "id": "916b053c995a",
+          "titulo": "Poll: Average US home prices to rise 1.8% in 2026, 1.5% in 2027 (vs 1.5% and 2.3% in Q3 poll)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "12:30",
+          "link": "https://www.financialjuice.com/News/9890330/Poll-Average-US-home-prices-to-rise-18-in-2026-15-in-2027-vs-15-and-23-in-Q3-poll.aspx?xy=rss"
+        },
+        {
+          "id": "b6af67c07637",
+          "titulo": "Poll: US 30-year mortgage rate to average 6.62% in 2026, 7.02% in 2027, and 6.63% in 2028 (vs 6.43%, 6.40%, and 6.25% respectively in Q3 poll)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "12:30",
+          "link": "https://www.financialjuice.com/News/9890329/Poll-US-30-year-mortgage-rate-to-average-662-in-2026-702-in-2027-and-663-in-2028-vs-643-640-and-625-respectively-in-Q3-poll.aspx?xy=rss"
+        },
+        {
+          "id": "307dd8757c9e",
+          "titulo": "Credit Ágricole: FX Weekly - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "11:43",
+          "link": "https://www.financialjuice.com/News/9890270/Credit-%c3%81gricole-FX-Weekly---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "7b329acf5414",
+          "titulo": "CPI: November Report Shows Yet Another Month Of Rising Price Inflation",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "11:40",
+          "link": "https://seekingalpha.com/article/4977050-cpi-november-report-shows-yet-another-month-of-rising-price-inflation?source=feed_all_articles"
+        },
+        {
+          "id": "134e6fd14bcd",
+          "titulo": "ING: The EUR - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "11:40",
+          "link": "https://www.financialjuice.com/News/9890269/ING-The-EUR---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "cf64e908e237",
+          "titulo": "Chart Of The Day: DXY Hits Another High - Will It Ever Stop?",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "09:35",
+          "link": "https://seekingalpha.com/article/4977017-chart-of-the-day-dxy-hits-another-high-will-it-ever-stop?source=feed_all_articles"
+        },
+        {
+          "id": "bb0ebe65190a",
+          "titulo": "Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next?",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "09:34",
+          "link": "https://investinglive.com/cryptocurrency/ethereum-caught-between-hawkish-fed-and-hopes-of-middle-east-de-escalation-what-s-next/"
+        },
+        {
+          "id": "ad82da0b6436",
+          "titulo": "UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "08:19",
+          "link": "https://www.financialjuice.com/News/9890043/UBS-Global-Wealth-Management-expects-the-US-Fed-to-deliver-two-25-bps-rate-hikes-each-in-January-and-March-2027-vs-the-prior-forecast-of-a-single-rate-hike-in-March.aspx?xy=rss"
+        },
+        {
+          "id": "cd8cbf07f901",
+          "titulo": "Fed Interest Rate Probabilities",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "06:26",
+          "link": "https://www.financialjuice.com/News/9889883/Fed-Interest-Rate-Probabilities.aspx?xy=rss"
+        },
+        {
+          "id": "c60f50859d36",
+          "titulo": "The dollar is having a December to remember as risk aversion takes hold",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "05:30",
+          "link": "https://investinglive.com/forex/the-dollar-is-having-a-december-to-remember-as-risk-aversion-takes-hold/"
+        },
+        {
+          "id": "20f4263f9b30",
+          "titulo": "Texas buys $500M of gold as a dollar hedge, just as the dollar hits a 21-month high",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "04:35",
+          "link": "https://investinglive.com/commodities/texas-buys-500m-of-gold-as-a-dollar-hedge-just-as-the-dollar-hits-a-21-month-high/"
+        },
+        {
+          "id": "3fca396ef2be",
+          "titulo": "Stocks slide and dollar surges after Fed signals further rate rises",
+          "fonte": "FT Markets",
+          "data": "2026-12-11",
+          "hora": "01:23",
+          "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+        },
+        {
+          "id": "629f9d947511",
+          "titulo": "US inflation steady at 3.7% - here's what is happening with prices",
+          "fonte": "BBC Business",
+          "data": "2026-12-10",
+          "hora": "14:37",
+          "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "50cfa230cb92",
+          "titulo": "Nasdaq remains under pressure as Warsh says Fed isn't concerned about equity weakness, with focus shifting to US CPI",
+          "fonte": "ForexLive",
+          "data": "2026-12-10",
+          "hora": "11:44",
+          "link": "https://investinglive.com/stocks/nasdaq-remains-under-pressure-as-warsh-says-fed-isn-t-concerned-about-equity-weakness-with-focus-shifting-to-us-cpi/"
+        },
+        {
+          "id": "214e653f2efa",
+          "titulo": "FirstFT: Trump’s fury at the Fed",
+          "fonte": "FT Markets",
+          "data": "2026-12-10",
+          "hora": "11:20",
+          "link": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1"
+        },
+        {
+          "id": "ed671ed2252f",
+          "titulo": "Gold chart of the day: Buyers bend but don't break ahead of US CPI report",
+          "fonte": "ForexLive",
+          "data": "2026-12-10",
+          "hora": "11:03",
+          "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-bend-but-don-t-break-ahead-of-us-cpi-report/"
+        },
+        {
+          "id": "4fb03ac4afc9",
+          "titulo": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+          "fonte": "MarketWatch",
+          "data": "2026-12-10",
+          "hora": "10:09",
+          "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
+        },
+        {
+          "id": "9606044d3931",
+          "titulo": "Connecting the dots: Why the bond market isn't buying what the Fed is selling",
+          "fonte": "ForexLive",
+          "data": "2026-12-10",
+          "hora": "09:41",
+          "link": "https://investinglive.com/education/connecting-the-dots-why-the-bond-market-isn-t-buying-what-the-fed-is-selling/"
+        },
+        {
+          "id": "27c32c430b24",
+          "titulo": "CIBC: FOMC Recap - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-10",
+          "hora": "09:32",
+          "link": "https://www.financialjuice.com/News/9888328/CIBC-FOMC-Recap---FJElite.aspx?xy=rss"
+        }
+      ],
+      "criado_em": "2026-12-11T09:42",
+      "atualizado_em": "2026-12-11T15:05"
+    },
+    {
+      "titulo": "Futuros de Wall Street recuperam depois da pior sessão em mais de um mês e da venda de tecnologia na Ásia e na Europa",
+      "sinal": "neutro",
+      "resumo": "Na quinta-feira o Dow, o S&P 500, o Nasdaq e o Russell 2000 caíram todos pelo menos 2,91% e só 29 ações do S&P 500 subiram; a venda seguiu para a Ásia (Kospi cerca de -4,4%, Nikkei -3,1%) e para a Europa. Esta tarde os futuros viraram para terreno positivo, com o S&P 500 a +0,3% e o Nasdaq a +0,5% depois de terem caído até 0,8% e 1,4%, puxados pela tecnologia.",
+      "impacto": "A carteira não tem tech, mas o trade de IA dita o humor global e o fluxo para emergentes: a recuperação alivia o Ibovespa (BOVA11) e os nomes de beta alto; mineradoras e siderúrgicas (VALE3, GGBR4, CSNA3, USIM5) continuam expostas ao canal das matérias-primas.",
+      "especulacao": "Tom Lee (Fundstrat) fala numa 'greve de compradores' que historicamente antecede ganhos, e o BofA avisa que os refúgios defensivos podem ser uma armadilha de recessão; são leituras de analistas, não factos.",
+      "n_noticias": 26,
+      "noticias": [
+        {
+          "id": "d69871d0d426",
+          "titulo": "Amazon invests $3 billion in Sidney, Ohio data center campus. $AMZN",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:36",
+          "link": "https://www.financialjuice.com/News/9890474/Amazon-invests-3-billion-in-Sidney-Ohio-data-center-campus-AMZN.aspx?xy=rss"
+        },
+        {
+          "id": "cf2caacdf5cc",
+          "titulo": "MOO Imbalance",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:30",
+          "link": "https://www.financialjuice.com/News/9890461/MOO-Imbalance.aspx?xy=rss"
+        },
+        {
+          "id": "23151a86e59e",
+          "titulo": "The Next AI Bottleneck Is Money",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "14:25",
+          "link": "https://seekingalpha.com/article/4977092-the-next-ai-bottleneck-is-money?source=feed_all_articles"
+        },
+        {
+          "id": "9004b55c4b09",
+          "titulo": "Why I'm Preparing For Another Selloff",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "14:18",
+          "link": "https://seekingalpha.com/article/4977086-why-im-preparing-for-another-selloff?source=feed_all_articles"
+        },
+        {
+          "id": "2e2a2f902729",
+          "titulo": "Inside Texas’ AI data center boom: 286 projects and zero customers",
+          "fonte": "MarketWatch",
+          "data": "2026-12-11",
+          "hora": "13:36",
+          "link": "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories"
+        },
+        {
+          "id": "2a48e166d0a2",
+          "titulo": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+          "fonte": "MarketWatch",
+          "data": "2026-12-11",
+          "hora": "12:52",
+          "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories"
+        },
+        {
+          "id": "6ff18875bfd9",
+          "titulo": "investingLive European session wrap: US futures fight back as oil prices tumble",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "12:42",
+          "link": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/"
+        },
+        {
+          "id": "b364198b34ef",
+          "titulo": "Turnaround Friday in the works? US futures stage a strong comeback ahead of the Wall Street open",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "12:17",
+          "link": "https://investinglive.com/stocks/turnaround-friday-in-the-works-us-futures-stage-a-strong-comeback-ahead-of-the-wall-street-open/"
+        },
+        {
+          "id": "633b9b9d69c0",
+          "titulo": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+          "fonte": "MarketWatch",
+          "data": "2026-12-11",
+          "hora": "11:51",
+          "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
+        },
+        {
+          "id": "2a0099ee64a0",
+          "titulo": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+          "fonte": "MarketWatch",
+          "data": "2026-12-11",
+          "hora": "11:47",
+          "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
+        },
+        {
+          "id": "313e28c648f9",
+          "titulo": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+          "fonte": "MarketWatch",
+          "data": "2026-12-11",
+          "hora": "11:24",
+          "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories"
+        },
+        {
+          "id": "681e639f14c8",
+          "titulo": "S&P 500: The Santa Claus Rally Vs. Long-Term View",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "11:02",
+          "link": "https://seekingalpha.com/article/4977004-s-and-p-500-the-santa-claus-rally-vs-long-term-view?source=feed_all_articles"
+        },
+        {
+          "id": "c452133175db",
+          "titulo": "Europe Sentiment: UK GDP Disappoints, AI Worries Continue - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "09:24",
+          "link": "https://www.financialjuice.com/News/9890113/Europe-Sentiment-UK-GDP-Disappoints-AI-Worries-Continue---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "ba884844de86",
+          "titulo": "Global tech sell-off deepens",
+          "fonte": "FT Markets",
+          "data": "2026-12-11",
+          "hora": "09:06",
+          "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+        },
+        {
+          "id": "fbdb0bdbd49f",
+          "titulo": "Tech stocks stabilise after sharp sell-off",
+          "fonte": "FT Markets",
+          "data": "2026-12-11",
+          "hora": "09:06",
+          "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+        },
+        {
+          "id": "4bc3362ceba8",
+          "titulo": "Dow Jones Futuro cai com cautela sobre IA e petróleo desaba 4%",
+          "fonte": "InfoMoney",
+          "data": "2026-12-11",
+          "hora": "08:39",
+          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-com-cautela-sobre-ia-e-petroleo-desaba-4/"
+        },
+        {
+          "id": "f9e5f91f6d7e",
+          "titulo": "The market selloff deepens but there's a bit of a twist today",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "08:33",
+          "link": "https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/"
+        },
+        {
+          "id": "80a89e01918e",
+          "titulo": "Nasdaq futures fell 4%. Where should prop traders look for the next trade?",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "08:25",
+          "link": "https://investinglive.com/stock-market-update/nasdaq-futures-fell-4-where-should-prop-traders-look-for-the-next-trade/"
+        },
+        {
+          "id": "e7e4bbfd6ab9",
+          "titulo": "European stock market open: The selloff deepens as risk aversion continues to grip markets",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "08:21",
+          "link": "https://investinglive.com/stocks/european-stock-market-open-the-selloff-deepens-as-risk-aversion-continues-to-grip-markets/"
+        },
+        {
+          "id": "7beb2dcac8da",
+          "titulo": "Stop worrying about stock market wealth effects",
+          "fonte": "FT Markets",
+          "data": "2026-12-11",
+          "hora": "06:30",
+          "link": "https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1"
+        },
+        {
+          "id": "3319ae2baeba",
+          "titulo": "US Index Futures Implied Volatility",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "06:24",
+          "link": "https://www.financialjuice.com/News/9889880/US-Index-Futures-Implied-Volatility.aspx?xy=rss"
+        },
+        {
+          "id": "946d3e1c1d9a",
+          "titulo": "Top S&P 500 Stock Names Implied Volatility",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "06:24",
+          "link": "https://www.financialjuice.com/News/9889879/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss"
+        },
+        {
+          "id": "53a715f0b03e",
+          "titulo": "Emerging markets aren’t what you think",
+          "fonte": "FT Markets",
+          "data": "2026-12-11",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1"
+        },
+        {
+          "id": "818a916046db",
+          "titulo": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "04:45",
+          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+        },
+        {
+          "id": "d55310593e85",
+          "titulo": "RBA staff warn AI sell-off could spill into Australia as stocks and the Aussie slide",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "01:01",
+          "link": "https://investinglive.com/central-banks/rba-staff-warn-ai-sell-off-could-spill-into-australia-as-stocks-and-the-aussie-slide/"
+        },
+        {
+          "id": "999cccc01c6e",
+          "titulo": "UBS says the AI spending scare is about timing, not demand, and sticks with stocks",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "00:34",
+          "link": "https://investinglive.com/stocks/ubs-says-the-ai-spending-scare-is-about-timing-not-demand-and-sticks-with-stocks/"
+        }
+      ],
+      "criado_em": "2026-12-11T09:42",
+      "atualizado_em": "2026-12-11T15:05"
+    },
+    {
+      "titulo": "PIB britânico estagna em outubro e a maioria dos economistas passa a esperar alta do BoE a 17/12",
+      "sinal": "neutro",
+      "resumo": "O PIB do Reino Unido ficou em 0% em outubro (esperava-se 0,1%), com serviços a cair 0,1%; as expectativas de inflação a um ano subiram para 3,5% no inquérito do BoE. Numa sondagem atualizada, 34 de 60 economistas esperam que o BoE suba a taxa para 4,25% a 17/12, quando a maioria esperava manutenção. Em França a inflação de novembro desceu para 2,8% e o governo sobreviveu à primeira de duas moções de censura; a produção industrial italiana subiu 0,2%.",
+      "impacto": "Atividade europeia fraca e bancos centrais mais duros reduzem a procura por matérias-primas (VALE3, SUZB3, KLBN11) e somam-se à aversão ao risco; efeito direto pequeno na B3.",
+      "especulacao": "",
+      "n_noticias": 25,
+      "noticias": [
+        {
+          "id": "7d38a3587810",
+          "titulo": "German Current Account Balance NSA Actual 14.178B (Forecast -, Previous 18.7B)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "13:49",
+          "link": "https://www.financialjuice.com/News/9890418/German-Current-Account-Balance-NSA-Actual-14178B-Forecast---Previous-187B.aspx?xy=rss"
+        },
+        {
+          "id": "25ffc1db3fb8",
+          "titulo": "Poll: BoE to raise bank rate to 4.25% on December 17th, said 34 of 60 economists, majority shifts from no move in updated December 10th poll",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "12:16",
+          "link": "https://www.financialjuice.com/News/9890313/Poll-BoE-to-raise-bank-rate-to-425-on-December-17th-said-34-of-60-economists-majority-shifts-from-no-move-in-updated-December-10th-poll.aspx?xy=rss"
+        },
         {
           "id": "4dff048ba1ba",
           "titulo": "Italy's Industry Struggles To Break Out Of The Slow Lane",
@@ -196,172 +796,56 @@
         }
       ],
       "criado_em": "2026-12-11T09:42",
-      "atualizado_em": "2026-12-11T12:01"
+      "atualizado_em": "2026-12-11T15:05"
     },
     {
-      "titulo": "Venda de tecnologia alastra-se à Ásia e à Europa e os futuros de Wall Street estabilizam",
-      "sinal": "risk_off",
-      "resumo": "A liquidação das ações ligadas à IA seguiu para a Ásia, com o Kospi a cair cerca de 4,4% (SK Hynix acima de 7%) e o Nikkei 3,1%, e para a Europa, onde o DAX chegou a perder 2,2% e o CAC 1,7%; Wall Street teve na véspera o pior dia em mais de um mês, segundo a MarketWatch. Esta manhã o FT diz que as tecnológicas estabilizaram e os futuros dos EUA apontam para uma abertura estável, sem força segundo o InfoMoney; o UBS manteve a recomendação de ações.",
-      "impacto": "A carteira não tem tech, mas o trade de IA dita o humor global: aversão ao risco tira fluxo de emergentes e pesa no Ibovespa (BOVA11), sobretudo nos nomes de beta alto; mineradoras e siderúrgicas (VALE3, GGBR4, CSNA3, USIM5) sofrem pelo canal das matérias-primas, como na Austrália.",
-      "especulacao": "Tom Lee (Fundstrat) fala numa 'greve de compradores' que historicamente antecede ganhos, e o BofA avisa que os refúgios defensivos (Walmart, Apple, Costco) podem ser uma armadilha de recessão; são leituras de casas, em sentidos opostos, sem nada no preço a confirmá-las.",
-      "n_noticias": 18,
+      "titulo": "Ibovespa sobe e dólar cai depois da aprovação do texto-base da PEC do ajuste fiscal, com os destaques em votação",
+      "sinal": "risk_on",
+      "resumo": "A Câmara aprovou em primeiro turno o texto-base da PEC do ajuste fiscal, com 356 votos, e analisa os destaques nesta sexta-feira; aprovou também o financiamento privado de campanhas sem limite de valor. O projeto que taxa big techs (5% sobre receitas, redutível a 1,25%), aumenta o imposto sobre bancos e cobra 5% de IR em novas LCI, LCA, CRI e CRA segue para sanção. O Ibovespa sobe e o dólar recua com o pacote, embora a pressão nas commodities limite os ganhos.",
+      "impacto": "A PEC com teto de despesa reduz o prémio de risco e favorece o DI longo e os nomes domésticos (CYRE3, MRVE3, AMER3); o imposto maior sobre bancos é negativo direto para ITUB4, BBAS3, BBDC4 e BPAC11, e o IR sobre LCI/LCA encarece o funding do crédito imobiliário e do agro.",
+      "especulacao": "",
+      "n_noticias": 23,
       "noticias": [
         {
-          "id": "633b9b9d69c0",
-          "titulo": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-          "fonte": "MarketWatch",
+          "id": "3086248c51e4",
+          "titulo": "Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC do ajuste fiscal; ASSISTA",
+          "fonte": "G1 Economia",
           "data": "2026-12-11",
-          "hora": "11:51",
-          "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
+          "hora": "15:02",
+          "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml"
         },
         {
-          "id": "2a0099ee64a0",
-          "titulo": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-          "fonte": "MarketWatch",
+          "id": "68ea7b69f3fc",
+          "titulo": "Dólar opera em queda, com inflação e ajuste fiscal no foco; Ibovespa sobe",
+          "fonte": "G1 Economia",
           "data": "2026-12-11",
-          "hora": "11:47",
-          "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories"
+          "hora": "15:02",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/11/dolar-ibovespa.ghtml"
         },
         {
-          "id": "313e28c648f9",
-          "titulo": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-          "fonte": "MarketWatch",
-          "data": "2026-12-11",
-          "hora": "11:24",
-          "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories"
-        },
-        {
-          "id": "681e639f14c8",
-          "titulo": "S&P 500: The Santa Claus Rally Vs. Long-Term View",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-11",
-          "hora": "11:02",
-          "link": "https://seekingalpha.com/article/4977004-s-and-p-500-the-santa-claus-rally-vs-long-term-view?source=feed_all_articles"
-        },
-        {
-          "id": "c452133175db",
-          "titulo": "Europe Sentiment: UK GDP Disappoints, AI Worries Continue - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-11",
-          "hora": "09:24",
-          "link": "https://www.financialjuice.com/News/9890113/Europe-Sentiment-UK-GDP-Disappoints-AI-Worries-Continue---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "ba884844de86",
-          "titulo": "Global tech sell-off deepens",
-          "fonte": "FT Markets",
-          "data": "2026-12-11",
-          "hora": "09:06",
-          "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
-        },
-        {
-          "id": "fbdb0bdbd49f",
-          "titulo": "Tech stocks stabilise after sharp sell-off",
-          "fonte": "FT Markets",
-          "data": "2026-12-11",
-          "hora": "09:06",
-          "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
-        },
-        {
-          "id": "4bc3362ceba8",
-          "titulo": "Dow Jones Futuro cai com cautela sobre IA e petróleo desaba 4%",
+          "id": "abced1236b38",
+          "titulo": "Os títulos isentos recomendados antes do fim da isenção de CRIs e CRAs",
           "fonte": "InfoMoney",
           "data": "2026-12-11",
-          "hora": "08:39",
-          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-com-cautela-sobre-ia-e-petroleo-desaba-4/"
+          "hora": "14:59",
+          "link": "https://www.infomoney.com.br/onde-investir/os-titulos-isentos-recomendados-antes-do-fim-da-isencao-de-cris-e-cras/"
         },
         {
-          "id": "f9e5f91f6d7e",
-          "titulo": "The market selloff deepens but there's a bit of a twist today",
-          "fonte": "ForexLive",
+          "id": "dba82d0f9f2a",
+          "titulo": "Ibovespa ensaia recuperação após forte queda na véspera, mas mercado externo limita",
+          "fonte": "InfoMoney",
           "data": "2026-12-11",
-          "hora": "08:33",
-          "link": "https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/"
+          "hora": "14:55",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/"
         },
         {
-          "id": "80a89e01918e",
-          "titulo": "Nasdaq futures fell 4%. Where should prop traders look for the next trade?",
-          "fonte": "ForexLive",
+          "id": "db4c111cf505",
+          "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal",
+          "fonte": "InfoMoney",
           "data": "2026-12-11",
-          "hora": "08:25",
-          "link": "https://investinglive.com/stock-market-update/nasdaq-futures-fell-4-where-should-prop-traders-look-for-the-next-trade/"
+          "hora": "14:05",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/"
         },
-        {
-          "id": "e7e4bbfd6ab9",
-          "titulo": "European stock market open: The selloff deepens as risk aversion continues to grip markets",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "08:21",
-          "link": "https://investinglive.com/stocks/european-stock-market-open-the-selloff-deepens-as-risk-aversion-continues-to-grip-markets/"
-        },
-        {
-          "id": "7beb2dcac8da",
-          "titulo": "Stop worrying about stock market wealth effects",
-          "fonte": "FT Markets",
-          "data": "2026-12-11",
-          "hora": "06:30",
-          "link": "https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1"
-        },
-        {
-          "id": "3319ae2baeba",
-          "titulo": "US Index Futures Implied Volatility",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-11",
-          "hora": "06:24",
-          "link": "https://www.financialjuice.com/News/9889880/US-Index-Futures-Implied-Volatility.aspx?xy=rss"
-        },
-        {
-          "id": "946d3e1c1d9a",
-          "titulo": "Top S&P 500 Stock Names Implied Volatility",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-11",
-          "hora": "06:24",
-          "link": "https://www.financialjuice.com/News/9889879/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss"
-        },
-        {
-          "id": "53a715f0b03e",
-          "titulo": "Emerging markets aren’t what you think",
-          "fonte": "FT Markets",
-          "data": "2026-12-11",
-          "hora": "05:00",
-          "link": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1"
-        },
-        {
-          "id": "818a916046db",
-          "titulo": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "04:45",
-          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
-        },
-        {
-          "id": "d55310593e85",
-          "titulo": "RBA staff warn AI sell-off could spill into Australia as stocks and the Aussie slide",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "01:01",
-          "link": "https://investinglive.com/central-banks/rba-staff-warn-ai-sell-off-could-spill-into-australia-as-stocks-and-the-aussie-slide/"
-        },
-        {
-          "id": "999cccc01c6e",
-          "titulo": "UBS says the AI spending scare is about timing, not demand, and sticks with stocks",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "00:34",
-          "link": "https://investinglive.com/stocks/ubs-says-the-ai-spending-scare-is-about-timing-not-demand-and-sticks-with-stocks/"
-        }
-      ],
-      "criado_em": "2026-12-11T09:42",
-      "atualizado_em": "2026-12-11T12:01"
-    },
-    {
-      "titulo": "Câmara aprova em 1.º turno o texto-base da PEC do corte de gastos e o projeto que taxa big techs e bancos",
-      "sinal": "neutro",
-      "resumo": "A Câmara aprovou em primeiro turno o texto-base da PEC do ajuste fiscal, com 356 votos, depois de os líderes retirarem as limitações aos repasses da União a estados e municípios; os destaques são votados nesta sexta-feira. A Câmara aprovou também o projeto que taxa big techs (5% sobre receitas, redutível a 1,25%), aumenta o imposto sobre bancos e cobra 5% de IR em novas emissões de LCI, LCA e outros títulos isentos a partir de 2027, com reforço de receita estimado em R$ 18 bilhões. A Ashmore classifica a situação fiscal brasileira como a pior entre os grandes emergentes, com dívida de 99% do PIB.",
-      "impacto": "A PEC com teto de despesa é o lado positivo para o prémio de risco e o DI longo; o imposto maior sobre bancos é negativo direto para ITUB4, BBAS3, BBDC4 e BPAC11, e o IR sobre LCI/LCA encarece o funding do crédito imobiliário e do agro.",
-      "especulacao": "",
-      "n_noticias": 18,
-      "noticias": [
         {
           "id": "874554859ede",
           "titulo": "Ashmore: Brasil é emergente em situação fiscal crítica e gestora busca catalisadores",
@@ -508,155 +992,139 @@
         }
       ],
       "criado_em": "2026-12-11T09:42",
-      "atualizado_em": "2026-12-11T12:01"
+      "atualizado_em": "2026-12-11T15:05"
     },
     {
-      "titulo": "Inflação americana estável em 3,7% e Fed a subir levam o dólar à máxima de 21 meses",
-      "sinal": "risk_off",
-      "resumo": "O CPI dos EUA de novembro ficou em 3,7%, com ligeiro alívio pela gasolina mais barata, depois de o Fed ter subido os juros pela segunda vez e de o novo gráfico de pontos apontar para mais altas; o DXY renovou máximos e o ING nota o EUR/USD a descer. O índice de risco de crédito da app está em 86,1 (tenso), mais 11,7 pontos em 7 dias, com HY, HY-IG, CCC e IG acima do percentil 96 do ano; o HY OAS fechou 09/12 em 3,65 p.p. (+0,51 p.p. em 30 dias) e o CCC em 13,69 p.p.",
-      "impacto": "Juros americanos mais altos e crédito a abrir apertam o diferencial com a Selic e pesam no fluxo para emergentes: pressão no câmbio, no DI longo e nos nomes sensíveis a juro (CYRE3, MRVE3, AMER3); emissores alavancados (BEEF3, CSNA3, AMER3) ficam com o funding externo mais caro.",
-      "especulacao": "O UBS passou a esperar duas altas de 25 p.b. (janeiro e março de 2027) e a MarketWatch pergunta se o Fed foi longe demais com o crédito ligado à IA a dar sinais de fissura; são previsões e leituras, não decisões.",
-      "n_noticias": 17,
+      "titulo": "Brent cai para mínimos de quatro meses com Eisenkot no poder em Israel, e Petrobras e PRIO recuam mais de 2%",
+      "sinal": "neutro",
+      "resumo": "O Brent chegou a cair 6%, para o nível mais baixo desde agosto, depois da saída de Netanyahu e da posse de Gadi Eisenkot e da resolução da Câmara dos EUA que limita os poderes de guerra de Trump no Irão; na B3, Petrobras e PRIO recuam mais de 2%. Em sentido contrário, a TV estatal iraniana relatou dois petroleiros atingidos por minas no Ormuz e os Houthis declararam o porto saudita de Jeddah 'alvo legítimo' e pediram a sua evacuação.",
+      "impacto": "Prémio de guerra a desfazer-se é negativo para PETR4 e PRIO3 e alivia combustíveis, inflação e DI (AMER3, CYRE3, MRVE3); os ataques a navios e a ameaça a Jeddah podem reverter o movimento a favor das petrolíferas.",
+      "especulacao": "O mercado lê Eisenkot como esperança de fim da guerra com o Irão; o relato das minas vem só da TV estatal iraniana e não tem confirmação independente.",
+      "n_noticias": 15,
       "noticias": [
         {
-          "id": "307dd8757c9e",
-          "titulo": "Credit Ágricole: FX Weekly - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-11",
-          "hora": "11:43",
-          "link": "https://www.financialjuice.com/News/9890270/Credit-%c3%81gricole-FX-Weekly---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "7b329acf5414",
-          "titulo": "CPI: November Report Shows Yet Another Month Of Rising Price Inflation",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-11",
-          "hora": "11:40",
-          "link": "https://seekingalpha.com/article/4977050-cpi-november-report-shows-yet-another-month-of-rising-price-inflation?source=feed_all_articles"
-        },
-        {
-          "id": "134e6fd14bcd",
-          "titulo": "ING: The EUR - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-11",
-          "hora": "11:40",
-          "link": "https://www.financialjuice.com/News/9890269/ING-The-EUR---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "cf64e908e237",
-          "titulo": "Chart Of The Day: DXY Hits Another High - Will It Ever Stop?",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-11",
-          "hora": "09:35",
-          "link": "https://seekingalpha.com/article/4977017-chart-of-the-day-dxy-hits-another-high-will-it-ever-stop?source=feed_all_articles"
-        },
-        {
-          "id": "bb0ebe65190a",
-          "titulo": "Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next?",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "09:34",
-          "link": "https://investinglive.com/cryptocurrency/ethereum-caught-between-hawkish-fed-and-hopes-of-middle-east-de-escalation-what-s-next/"
-        },
-        {
-          "id": "ad82da0b6436",
-          "titulo": "UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-11",
-          "hora": "08:19",
-          "link": "https://www.financialjuice.com/News/9890043/UBS-Global-Wealth-Management-expects-the-US-Fed-to-deliver-two-25-bps-rate-hikes-each-in-January-and-March-2027-vs-the-prior-forecast-of-a-single-rate-hike-in-March.aspx?xy=rss"
-        },
-        {
-          "id": "cd8cbf07f901",
-          "titulo": "Fed Interest Rate Probabilities",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-11",
-          "hora": "06:26",
-          "link": "https://www.financialjuice.com/News/9889883/Fed-Interest-Rate-Probabilities.aspx?xy=rss"
-        },
-        {
-          "id": "c60f50859d36",
-          "titulo": "The dollar is having a December to remember as risk aversion takes hold",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "05:30",
-          "link": "https://investinglive.com/forex/the-dollar-is-having-a-december-to-remember-as-risk-aversion-takes-hold/"
-        },
-        {
-          "id": "20f4263f9b30",
-          "titulo": "Texas buys $500M of gold as a dollar hedge, just as the dollar hits a 21-month high",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "04:35",
-          "link": "https://investinglive.com/commodities/texas-buys-500m-of-gold-as-a-dollar-hedge-just-as-the-dollar-hits-a-21-month-high/"
-        },
-        {
-          "id": "3fca396ef2be",
-          "titulo": "Stocks slide and dollar surges after Fed signals further rate rises",
-          "fonte": "FT Markets",
-          "data": "2026-12-11",
-          "hora": "01:23",
-          "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
-        },
-        {
-          "id": "629f9d947511",
-          "titulo": "US inflation steady at 3.7% - here's what is happening with prices",
-          "fonte": "BBC Business",
-          "data": "2026-12-10",
-          "hora": "14:37",
-          "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "50cfa230cb92",
-          "titulo": "Nasdaq remains under pressure as Warsh says Fed isn't concerned about equity weakness, with focus shifting to US CPI",
-          "fonte": "ForexLive",
-          "data": "2026-12-10",
-          "hora": "11:44",
-          "link": "https://investinglive.com/stocks/nasdaq-remains-under-pressure-as-warsh-says-fed-isn-t-concerned-about-equity-weakness-with-focus-shifting-to-us-cpi/"
-        },
-        {
-          "id": "214e653f2efa",
-          "titulo": "FirstFT: Trump’s fury at the Fed",
-          "fonte": "FT Markets",
-          "data": "2026-12-10",
-          "hora": "11:20",
-          "link": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1"
-        },
-        {
-          "id": "ed671ed2252f",
-          "titulo": "Gold chart of the day: Buyers bend but don't break ahead of US CPI report",
-          "fonte": "ForexLive",
-          "data": "2026-12-10",
-          "hora": "11:03",
-          "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-bend-but-don-t-break-ahead-of-us-cpi-report/"
-        },
-        {
-          "id": "4fb03ac4afc9",
-          "titulo": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+          "id": "b72b6f8ea1db",
+          "titulo": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
           "fonte": "MarketWatch",
-          "data": "2026-12-10",
-          "hora": "10:09",
-          "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
+          "data": "2026-12-11",
+          "hora": "14:11",
+          "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
         },
         {
-          "id": "9606044d3931",
-          "titulo": "Connecting the dots: Why the bond market isn't buying what the Fed is selling",
+          "id": "298e64d8f31c",
+          "titulo": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
+          "fonte": "InfoMoney",
+          "data": "2026-12-11",
+          "hora": "14:07",
+          "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/"
+        },
+        {
+          "id": "ab415799f089",
+          "titulo": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
+          "fonte": "InfoMoney",
+          "data": "2026-12-11",
+          "hora": "14:06",
+          "link": "https://www.infomoney.com.br/mercados/petroleiras-petroleo-queda-11122026/"
+        },
+        {
+          "id": "3e1ca95d3f68",
+          "titulo": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "fonte": "BBC Business",
+          "data": "2026-12-11",
+          "hora": "13:53",
+          "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "275259f36395",
+          "titulo": "Oil tumbles to four-month low over Iran peace hopes",
+          "fonte": "FT Markets",
+          "data": "2026-12-11",
+          "hora": "13:33",
+          "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+        },
+        {
+          "id": "7816cf12238f",
+          "titulo": "Indian Rupee jumps as oil prices tumble on renewed hopes of Middle East de-escalation. What's next?",
           "fonte": "ForexLive",
-          "data": "2026-12-10",
-          "hora": "09:41",
-          "link": "https://investinglive.com/education/connecting-the-dots-why-the-bond-market-isn-t-buying-what-the-fed-is-selling/"
+          "data": "2026-12-11",
+          "hora": "13:20",
+          "link": "https://investinglive.com/forex/indian-rupee-jumps-as-oil-prices-tumble-on-renewed-hopes-of-middle-east-de-escalation-what-s-next/"
         },
         {
-          "id": "27c32c430b24",
-          "titulo": "CIBC: FOMC Recap - FJElite",
+          "id": "250f946bb158",
+          "titulo": "Yemen's Houthis: Saudi arabia's Jeddah port has become a 'legitimate target' and calls for its immediate evacuation",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "12:28",
+          "link": "https://www.financialjuice.com/News/9890328/Yemens-Houthis-Saudi-arabias-Jeddah-port-has-become-a-legitimate-target-and-calls-for-its-immediate-evacuation.aspx?xy=rss"
+        },
+        {
+          "id": "d450ecf2d07a",
+          "titulo": "Crude oil tumbles as stock market rout fuels growth fears and Eisenkot victory raises de-escalation hopes",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "10:32",
+          "link": "https://investinglive.com/commodities/crude-oil-tumbles-as-stock-market-rout-fuels-growth-fears-and-eisenkot-victory-raises-de-escalation-hopes/"
+        },
+        {
+          "id": "d56e2648bcce",
+          "titulo": "Iran's Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "09:48",
+          "link": "https://www.financialjuice.com/News/9890145/Irans-Revolutionary-Guards-Navy-Two-oil-tankers-hit-naval-mines-in-Strait-of-Hormuz-causing-explosions-and-fires---State-TV.aspx?xy=rss"
+        },
+        {
+          "id": "8151880ab01a",
+          "titulo": "Gold hit by liquidation flows as equity selloff deepens, while Eisenkot raises hopes of Iran de-escalation",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "08:58",
+          "link": "https://investinglive.com/commodities/gold-hit-by-liquidation-flows-as-equity-selloff-deepens-while-eisenkot-raises-hopes-of-iran-de-escalation/"
+        },
+        {
+          "id": "4bc3362ceba8",
+          "titulo": "Dow Jones Futuro cai com cautela sobre IA e petróleo desaba 4%",
+          "fonte": "InfoMoney",
+          "data": "2026-12-11",
+          "hora": "08:39",
+          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-com-cautela-sobre-ia-e-petroleo-desaba-4/"
+        },
+        {
+          "id": "e736370deab2",
+          "titulo": "Oil dips as US House votes again to curb Iran war, but the Senate is the real test",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "03:32",
+          "link": "https://investinglive.com/commodities/oil-dips-as-us-house-votes-again-to-curb-iran-war-but-the-senate-is-the-real-test/"
+        },
+        {
+          "id": "ad68a701dbc1",
+          "titulo": "U.S. House backs resolution limiting Trump’s war powers on Iran",
           "fonte": "FinancialJuice",
           "data": "2026-12-10",
-          "hora": "09:32",
-          "link": "https://www.financialjuice.com/News/9888328/CIBC-FOMC-Recap---FJElite.aspx?xy=rss"
+          "hora": "22:39",
+          "link": "https://www.financialjuice.com/News/9889421/US-House-backs-resolution-limiting-Trumps-war-powers-on-Iran.aspx?xy=rss"
+        },
+        {
+          "id": "1dea4de9f4e8",
+          "titulo": "Quem é Gadi Eisenkot, novo primeiro-ministro de Israel e sucessor de Netanyahu",
+          "fonte": "Exame",
+          "data": "2026-12-10",
+          "hora": "17:43",
+          "link": "https://exame.com/mundo/quem-e-gadi-eisenkot-novo-primeiro-ministro-de-israel-e-sucessor-de-netanyahu/"
+        },
+        {
+          "id": "bf8cc92f0c7b",
+          "titulo": "Gadi Eisenkot vence votação no Parlamento e vira premiê de Israel; Netanyahu deixa o cargo",
+          "fonte": "Exame",
+          "data": "2026-12-10",
+          "hora": "17:22",
+          "link": "https://exame.com/mundo/gadi-eisenkot-vence-votacao-no-parlamento-e-vira-premie-de-israel-netanyahu-deixa-o-cargo/"
         }
       ],
       "criado_em": "2026-12-11T09:42",
-      "atualizado_em": "2026-12-11T12:01"
+      "atualizado_em": "2026-12-11T15:05"
     },
     {
       "titulo": "AIE corta em 1,3 milhão de bpd a oferta mundial de petróleo prevista para 2027",
@@ -967,89 +1435,45 @@
       "atualizado_em": "2026-12-11T12:01"
     },
     {
-      "titulo": "Petróleo cai com Eisenkot no poder em Israel, e o Irão relata dois petroleiros atingidos por minas no Ormuz",
+      "titulo": "IBC-Br sobe 0,1% em outubro com indústria e agropecuária em queda, e o INPC acumula 4,89% em 12 meses",
       "sinal": "neutro",
-      "resumo": "Gadi Eisenkot tomou posse como primeiro-ministro de Israel, num governo minoritário, e a Câmara dos Representantes dos EUA voltou a aprovar uma resolução que limita os poderes de guerra de Trump no Irão, que ainda tem de passar no Senado; o petróleo recuou mais de 4%, com o Brent perto de US$ 89, também pelo receio de abrandamento com a queda das bolsas. Depois disso, a TV estatal iraniana, citando a Marinha da Guarda Revolucionária, disse que dois petroleiros atingiram minas navais no Estreito de Ormuz, com explosões e incêndios.",
-      "impacto": "Prémio de guerra a desfazer-se é negativo para PETR4 e PRIO3 e alivia combustíveis e DI (AMER3, CYRE3, MRVE3); o incidente no Ormuz pode reverter esse movimento a favor das petrolíferas e contra a inflação.",
-      "especulacao": "O ForexLive lê a chegada de Eisenkot como esperança de desescalada com o Irão; o relato das minas vem só da TV estatal iraniana e ainda não tem confirmação independente nem dos armadores.",
+      "resumo": "A prévia do PIB do Banco Central subiu 0,1% em outubro, com a indústria e a agropecuária a recuar e os serviços estáveis. O INPC acumulou 4,89% nos 12 meses até novembro, o que dá ao salário mínimo de 2027 uma alta de R$ 122; o G1 destaca tomate, cebola e carnes na maior alta dos preços dos alimentos desde 2022, e a cesta básica voltou a superar R$ 1 mil em São Paulo.",
+      "impacto": "Atividade a patinar com inflação de alimentos alta mantém a Selic em 13,75% por mais tempo: pesa nas construtoras (CYRE3, MRVE3) e no varejo (AMER3), enquanto os bancos (ITUB4, BBAS3) conservam a margem financeira; o reajuste do mínimo pesa nas contas públicas.",
+      "especulacao": "",
       "n_noticias": 8,
       "noticias": [
         {
-          "id": "d450ecf2d07a",
-          "titulo": "Crude oil tumbles as stock market rout fuels growth fears and Eisenkot victory raises de-escalation hopes",
-          "fonte": "ForexLive",
+          "id": "7887b5733926",
+          "titulo": "Prévia do PIB do Banco Central registra alta de 0,1% em outubro",
+          "fonte": "G1 Economia",
           "data": "2026-12-11",
-          "hora": "10:32",
-          "link": "https://investinglive.com/commodities/crude-oil-tumbles-as-stock-market-rout-fuels-growth-fears-and-eisenkot-victory-raises-de-escalation-hopes/"
+          "hora": "15:02",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/11/previa-do-pib-do-banco-central-registra-alta-de-01percent-em-outubro.ghtml"
         },
         {
-          "id": "d56e2648bcce",
-          "titulo": "Iran's Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV",
-          "fonte": "FinancialJuice",
+          "id": "a15ebd9c9fb3",
+          "titulo": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
+          "fonte": "G1 Economia",
           "data": "2026-12-11",
-          "hora": "09:48",
-          "link": "https://www.financialjuice.com/News/9890145/Irans-Revolutionary-Guards-Navy-Two-oil-tankers-hit-naval-mines-in-Strait-of-Hormuz-causing-explosions-and-fires---State-TV.aspx?xy=rss"
+          "hora": "15:02",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml"
         },
         {
-          "id": "8151880ab01a",
-          "titulo": "Gold hit by liquidation flows as equity selloff deepens, while Eisenkot raises hopes of Iran de-escalation",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "08:58",
-          "link": "https://investinglive.com/commodities/gold-hit-by-liquidation-flows-as-equity-selloff-deepens-while-eisenkot-raises-hopes-of-iran-de-escalation/"
-        },
-        {
-          "id": "4bc3362ceba8",
-          "titulo": "Dow Jones Futuro cai com cautela sobre IA e petróleo desaba 4%",
+          "id": "0cc9e9700218",
+          "titulo": "Prévia do PIB: economia patina e alerta segue ligado sobre recessão mais próxima",
           "fonte": "InfoMoney",
           "data": "2026-12-11",
-          "hora": "08:39",
-          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-com-cautela-sobre-ia-e-petroleo-desaba-4/"
+          "hora": "14:41",
+          "link": "https://www.infomoney.com.br/economia/ibc-br-outubro-alta-impostos-risco-recessao-tecnica/"
         },
         {
-          "id": "e736370deab2",
-          "titulo": "Oil dips as US House votes again to curb Iran war, but the Senate is the real test",
-          "fonte": "ForexLive",
+          "id": "0bf53add6694",
+          "titulo": "Salário mínimo em 2027 terá alta de R$ 122 com INPC de novembro; entenda o valor",
+          "fonte": "Exame",
           "data": "2026-12-11",
-          "hora": "03:32",
-          "link": "https://investinglive.com/commodities/oil-dips-as-us-house-votes-again-to-curb-iran-war-but-the-senate-is-the-real-test/"
+          "hora": "11:51",
+          "link": "https://exame.com/brasil/salario-minimo-em-2027-tera-alta-de-r-122-com-inpc-de-novembro-entenda-o-valor/"
         },
-        {
-          "id": "ad68a701dbc1",
-          "titulo": "U.S. House backs resolution limiting Trump’s war powers on Iran",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-10",
-          "hora": "22:39",
-          "link": "https://www.financialjuice.com/News/9889421/US-House-backs-resolution-limiting-Trumps-war-powers-on-Iran.aspx?xy=rss"
-        },
-        {
-          "id": "1dea4de9f4e8",
-          "titulo": "Quem é Gadi Eisenkot, novo primeiro-ministro de Israel e sucessor de Netanyahu",
-          "fonte": "Exame",
-          "data": "2026-12-10",
-          "hora": "17:43",
-          "link": "https://exame.com/mundo/quem-e-gadi-eisenkot-novo-primeiro-ministro-de-israel-e-sucessor-de-netanyahu/"
-        },
-        {
-          "id": "bf8cc92f0c7b",
-          "titulo": "Gadi Eisenkot vence votação no Parlamento e vira premiê de Israel; Netanyahu deixa o cargo",
-          "fonte": "Exame",
-          "data": "2026-12-10",
-          "hora": "17:22",
-          "link": "https://exame.com/mundo/gadi-eisenkot-vence-votacao-no-parlamento-e-vira-premie-de-israel-netanyahu-deixa-o-cargo/"
-        }
-      ],
-      "criado_em": "2026-12-11T09:42",
-      "atualizado_em": "2026-12-11T12:01"
-    },
-    {
-      "titulo": "IPCA de novembro e IBC-Br de outubro saem hoje, com a cesta básica acima de R$ 1 mil em São Paulo",
-      "sinal": "neutro",
-      "resumo": "O IPCA de novembro e o IBC-Br de outubro, prévia do PIB, são divulgados nesta sexta-feira, a par de discursos de membros do Fed. A cesta básica subiu nas 8 capitais pesquisadas em novembro e voltou a superar R$ 1 mil em São Paulo; Brasília teve a maior alta, de 5,78%.",
-      "impacto": "Um IPCA acima do esperado reforça a Selic parada em 13,75% por mais tempo e pesa no DI, nas construtoras (CYRE3, MRVE3) e no varejo (AMER3); bancos (ITUB4, BBAS3) mantêm a margem financeira alta.",
-      "especulacao": "",
-      "n_noticias": 4,
-      "noticias": [
         {
           "id": "1eeb63c97ee3",
           "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
@@ -1084,7 +1508,111 @@
         }
       ],
       "criado_em": "2026-12-11T09:42",
-      "atualizado_em": "2026-12-11T12:01"
+      "atualizado_em": "2026-12-11T15:05"
+    },
+    {
+      "titulo": "Bitcoin cai 3,7% e devolve os ganhos da semana, com a Ledger a alertar para uma vulnerabilidade em carteiras",
+      "sinal": "risk_off",
+      "resumo": "O bitcoin caiu 3,7% e devolveu tudo o que tinha subido na semana; a Ledger pediu aos utilizadores que atualizem as carteiras por causa de uma vulnerabilidade em aplicações desatualizadas. A Coinbase sofreu uma descida de recomendação no Seeking Alpha, que cita o receio da computação quântica, e a Solana está sob pressão com o medo de abrandamento.",
+      "impacto": "Negativo para os tokens seguidos (BTC, ETH, SOL): o Fed mais duro e a venda de ativos de risco tiram suporte, e o alerta de segurança soma risco idiossincrático.",
+      "especulacao": "",
+      "n_noticias": 5,
+      "noticias": [
+        {
+          "id": "61b991cd7bd2",
+          "titulo": "Coinbase: Quantum Fears Add Another Headwind (Rating Downgrade)",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-11",
+          "hora": "14:48",
+          "link": "https://seekingalpha.com/article/4977104-coinbase-quantum-fears-add-another-headwind?source=feed_all_articles"
+        },
+        {
+          "id": "e64d61183996",
+          "titulo": "Bitcoin cai 3,7% e devolve tudo o que havia subido na semana",
+          "fonte": "Exame",
+          "data": "2026-12-11",
+          "hora": "11:34",
+          "link": "https://exame.com/future-of-money/bitcoin-hoje-11-12-2026/"
+        },
+        {
+          "id": "affee220804c",
+          "titulo": "Solana under pressure as growth fears mount, but improving geopolitical outlook could turn the tide",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "11:24",
+          "link": "https://investinglive.com/cryptocurrency/solana-under-pressure-as-growth-fears-mount-but-improving-geopolitical-outlook-could-turn-the-tide/"
+        },
+        {
+          "id": "bb0ebe65190a",
+          "titulo": "Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next?",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "09:34",
+          "link": "https://investinglive.com/cryptocurrency/ethereum-caught-between-hawkish-fed-and-hopes-of-middle-east-de-escalation-what-s-next/"
+        },
+        {
+          "id": "b4e521af7825",
+          "titulo": "Ledger alerta usuários para atualizar carteiras cripto por conta de vulnerabilidade",
+          "fonte": "Exame",
+          "data": "2026-12-11",
+          "hora": "09:30",
+          "link": "https://exame.com/future-of-money/ledger-alerta-usuarios-para-atualizar-carteiras-cripto-por-conta-de-vulnerabilidade/"
+        }
+      ],
+      "criado_em": "2026-12-11T15:05",
+      "atualizado_em": "2026-12-11T15:05"
+    },
+    {
+      "titulo": "Trump e Xi reúnem-se no G20 da Florida com a trégua a terminar, e o Brasil lidera a oposição às propostas americanas",
+      "sinal": "neutro",
+      "resumo": "Trump e Xi Jinping encontram-se à margem da cimeira do G20 na Florida na próxima semana, com o prazo da trégua comercial perto do fim; a China e os EUA realizaram uma reunião de trabalho de defesa. No G20, o Brasil lidera a oposição às propostas de Trump sobre energia e comércio, e os exportadores americanos venderam 106 mil toneladas de soja à China.",
+      "impacto": "Uma prorrogação da trégua sustenta a procura chinesa por minério e celulose (VALE3, SUZB3, KLBN11), mas mais compras de soja americana tiram espaço ao agro brasileiro; o atrito Brasil-EUA no G20 é risco para o câmbio.",
+      "especulacao": "",
+      "n_noticias": 5,
+      "noticias": [
+        {
+          "id": "545af0aa2d84",
+          "titulo": "Brasil lidera oposição a propostas de Trump sobre energia e comércio e acirra disputa econômica com os EUA no G20",
+          "fonte": "G1 Economia",
+          "data": "2026-12-11",
+          "hora": "15:02",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml"
+        },
+        {
+          "id": "b0afc2ab1d69",
+          "titulo": "US exporters sell 106,000 tons of soybeans to China.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "14:03",
+          "link": "https://www.financialjuice.com/News/9890440/US-exporters-sell-106000-tons-of-soybeans-to-China.aspx?xy=rss"
+        },
+        {
+          "id": "3ae624b61cf9",
+          "titulo": "Trump and Xi set for Florida talks with trade truce deadline just around the corner",
+          "fonte": "ForexLive",
+          "data": "2026-12-11",
+          "hora": "09:51",
+          "link": "https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/"
+        },
+        {
+          "id": "11c9d8fafb3e",
+          "titulo": "China and the US held a defence work meeting - China's defence ministry",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-11",
+          "hora": "07:42",
+          "link": "https://www.financialjuice.com/News/9889989/China-and-the-US-held-a-defence-work-meeting---Chinas-defence-ministry.aspx?xy=rss"
+        },
+        {
+          "id": "8186047e3b4f",
+          "titulo": "China's Li: China is ready to talk with parties on industry subsidies",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-10",
+          "hora": "07:42",
+          "link": "https://www.financialjuice.com/News/9888172/Chinas-Li-China-is-ready-to-talk-with-parties-on-industry-subsidies.aspx?xy=rss"
+        }
+      ],
+      "criado_em": "2026-12-11T12:01",
+      "atualizado_em": "2026-12-11T15:05"
     },
     {
       "titulo": "Petrobras detalha R$ 15,3 bilhões em dividendos e JCP; Cemig, Alupar, Celesc e Embraer aprovam proventos",
@@ -1125,42 +1653,6 @@
           "data": "2026-12-11",
           "hora": "11:29",
           "link": "https://www.infomoney.com.br/mercados/alupar-cemig-e-celesc-anuncia-pagamento-de-proventos/"
-        }
-      ],
-      "criado_em": "2026-12-11T12:01",
-      "atualizado_em": "2026-12-11T12:01"
-    },
-    {
-      "titulo": "Trump e Xi reúnem-se na próxima semana na Florida, com o prazo da trégua comercial a terminar",
-      "sinal": "neutro",
-      "resumo": "Trump e Xi Jinping vão encontrar-se à margem da cimeira do G20 na Florida na próxima semana, o quarto encontro presencial do ano, com o prazo da trégua comercial perto do fim; o Ministério da Defesa chinês disse que a China e os EUA realizaram uma reunião de trabalho de defesa, e o primeiro-ministro Li disse que a China está pronta a dialogar sobre subsídios industriais.",
-      "impacto": "Uma prorrogação da trégua sustenta a procura chinesa por minério, soja e celulose (VALE3, SUZB3, KLBN11) e o apetite por emergentes; um falhanço pesaria nas mesmas.",
-      "especulacao": "",
-      "n_noticias": 3,
-      "noticias": [
-        {
-          "id": "3ae624b61cf9",
-          "titulo": "Trump and Xi set for Florida talks with trade truce deadline just around the corner",
-          "fonte": "ForexLive",
-          "data": "2026-12-11",
-          "hora": "09:51",
-          "link": "https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/"
-        },
-        {
-          "id": "11c9d8fafb3e",
-          "titulo": "China and the US held a defence work meeting - China's defence ministry",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-11",
-          "hora": "07:42",
-          "link": "https://www.financialjuice.com/News/9889989/China-and-the-US-held-a-defence-work-meeting---Chinas-defence-ministry.aspx?xy=rss"
-        },
-        {
-          "id": "8186047e3b4f",
-          "titulo": "China's Li: China is ready to talk with parties on industry subsidies",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-10",
-          "hora": "07:42",
-          "link": "https://www.financialjuice.com/News/9888172/Chinas-Li-China-is-ready-to-talk-with-parties-on-industry-subsidies.aspx?xy=rss"
         }
       ],
       "criado_em": "2026-12-11T12:01",
