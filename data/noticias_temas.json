@@ -1,15 +1,307 @@
 {
-  "atualizado_em": "2026-12-21T21:05",
-  "total_feed": 332,
+  "atualizado_em": "2026-12-22T12:04",
+  "total_feed": 453,
   "temas": [
     {
-      "titulo": "Trump diz que o Irã quer render-se ou fazer acordo e recebe Eisenkot amanhã, após ataques a navios no Golfo",
+      "titulo": "Congresso dos EUA aprova o pacote contra a exportação de chips e a Nvidia cai mais de 4%",
       "sinal": "risk_off",
-      "resumo": "Trump escreveu que o Irã está a perder e quer render-se ou fechar um acordo; um funcionário da Casa Branca confirmou que Trump e o premiê de Israel, Eisenkot, falam amanhã sobre o Irã e Gaza. A UKMTO registou um incidente ao largo de Omã e um petroleiro e um graneleiro atingidos por projéteis, e a agência saudita SPA confirmou um incêndio limitado no porto de Jazan. Segundo o governador local citado pela imprensa estatal iraniana, a explosão de domingo perto de Teerão foi um incidente de segurança e os dois mortos trabalhavam numa empresa científica privada.",
-      "impacto": "O risco à navegação sustenta o prémio do Brent (PETR4, PRIO3) e encarece frete e seguro para VALE3, SUZB3, JBSS32 e BEEF3. Um acordo com o Irã teria o efeito contrário no petróleo.",
-      "especulacao": "A Axios relata que forças dos EUA fizeram um ataque no Iraque nesta segunda-feira contra elementos iranianos; não há confirmação oficial no feed. A autoria dos ataques aos navios também não foi identificada.",
-      "n_noticias": 20,
+      "resumo": "A Câmara aprovou o pacote por 331 a 0 na segunda-feira, um dia depois do Senado, e falta a sanção de Trump. A Nvidia e a AMD caem mais de 4% no pré-mercado, e Seul e Taiwan recuaram mais de 2%. Pequim promete contramedidas e a União Europeia diz-se pronta a proteger os seus interesses.",
+      "impacto": "Sem exposição direta na carteira. O canal é o beta global de tecnologia sobre o BOVA11 e a relação EUA-China, que toca a procura chinesa por minério e proteína (VALE3, JBSS32, BEEF3).",
+      "especulacao": "A ForexLive aponta limites às terras raras como a resposta mais forte ao alcance da China e lembra que a trégua comercial expira a 10 de janeiro. A Reuters relata compromissos chineses de compra de mais de 2 milhões de chips da Intel, ainda sem encomendas firmes.",
+      "n_noticias": 28,
       "noticias": [
+        {
+          "id": "860c5041f429",
+          "titulo": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "fonte": "BBC Business",
+          "data": "2026-12-22",
+          "hora": "11:42",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "813b7e63d0cb",
+          "titulo": "EU Spokesperson: The EU is ready to take necessary steps to protect its interest in light of us match act.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "11:17",
+          "link": "https://www.financialjuice.com/News/9904521/EU-Spokesperson-The-EU-is-ready-to-take-necessary-steps-to-protect-its-interest-in-light-of-us-match-act.aspx?xy=rss"
+        },
+        {
+          "id": "3ecd1a023435",
+          "titulo": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+          "fonte": "MarketWatch",
+          "data": "2026-12-22",
+          "hora": "10:57",
+          "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+        },
+        {
+          "id": "1a7ca0fdbe2b",
+          "titulo": "Chip stocks fall on US export curbs",
+          "fonte": "FT Markets",
+          "data": "2026-12-22",
+          "hora": "10:43",
+          "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+        },
+        {
+          "id": "6e49a0589908",
+          "titulo": "South Korea sees limited impact from new US chip laws.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "07:33",
+          "link": "https://www.financialjuice.com/News/9904313/South-Korea-sees-limited-impact-from-new-US-chip-laws.aspx?xy=rss"
+        },
+        {
+          "id": "47f67256326d",
+          "titulo": "ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes to ASML's operations",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "07:04",
+          "link": "https://www.financialjuice.com/News/9904290/ASML-Congressional-vote-on-MATCH-Act-does-not-in-itself-introduce-immediate-changes-to-ASMLs-operations.aspx?xy=rss"
+        },
+        {
+          "id": "c46c53580dd3",
+          "titulo": "Nvidia cai mais de 4% no pré-mercado com cerco dos EUA à venda de chips à China",
+          "fonte": "Exame",
+          "data": "2026-12-22",
+          "hora": "06:58",
+          "link": "https://exame.com/invest/mercados/nvidia-chips-china-bolsas-asia/"
+        },
+        {
+          "id": "9b70f0e61aff",
+          "titulo": "Bytedance, Alibaba, Tencent committed to buy Intel chips.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "06:56",
+          "link": "https://www.financialjuice.com/News/9904270/Bytedance-Alibaba-Tencent-committed-to-buy-Intel-chips.aspx?xy=rss"
+        },
+        {
+          "id": "bcfd9cbf763d",
+          "titulo": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "06:46",
+          "link": "https://investinglive.com/news/intel-eyes-a-major-breakthrough-in-china-s-ai-chip-market-as-nvidia-stumbles/"
+        },
+        {
+          "id": "f5d082efe19e",
+          "titulo": "Intel plans Q2 2027 mass production of Crescent Island AI chip, wins China commitments for over 2 million chips, can supply 500,000+ annually - Sources",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "06:31",
+          "link": "https://www.financialjuice.com/News/9904242/Intel-plans-Q2-2027-mass-production-of-Crescent-Island-AI-chip-wins-China-commitments-for-over-2-million-chips-can-supply-500000-annually---Sources.aspx?xy=rss"
+        },
+        {
+          "id": "3e0022cf2956",
+          "titulo": "China commerce ministry: U.S. export restrictions to prompt firm defense of national sovereignty, security, development interests and rights of Chinese companies",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:24",
+          "link": "https://www.financialjuice.com/News/9904173/China-commerce-ministry-US-export-restrictions-to-prompt-firm-defense-of-national-sovereignty-security-development-interests-and-rights-of-Chinese-companies.aspx?xy=rss"
+        },
+        {
+          "id": "55c8e0885b13",
+          "titulo": "China commerce ministry: U.S. aims for short-term tech dominance by restricting AI collaboration",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:23",
+          "link": "https://www.financialjuice.com/News/9904172/China-commerce-ministry-US-aims-for-short-term-tech-dominance-by-restricting-AI-collaboration.aspx?xy=rss"
+        },
+        {
+          "id": "45844896fa75",
+          "titulo": "China commerce ministry: U.S. export restrictions will disrupt stable operation of global semiconductor and AI industries",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:23",
+          "link": "https://www.financialjuice.com/News/9904171/China-commerce-ministry-US-export-restrictions-will-disrupt-stable-operation-of-global-semiconductor-and-AI-industries.aspx?xy=rss"
+        },
+        {
+          "id": "16b010b0b54b",
+          "titulo": "China commerce ministry: U.S. export control act severely disrupts global trade order",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:23",
+          "link": "https://www.financialjuice.com/News/9904170/China-commerce-ministry-US-export-control-act-severely-disrupts-global-trade-order.aspx?xy=rss"
+        },
+        {
+          "id": "10519ccda3ab",
+          "titulo": "China commerce ministry: Beijing will firmly respond with countermeasures if U.S. maintains export curbs",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:23",
+          "link": "https://www.financialjuice.com/News/9904169/China-commerce-ministry-Beijing-will-firmly-respond-with-countermeasures-if-US-maintains-export-curbs.aspx?xy=rss"
+        },
+        {
+          "id": "71961e92aa8d",
+          "titulo": "China’s commerce ministry on US export control act: if US persists, China will firmly adopt countermeasures",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:23",
+          "link": "https://www.financialjuice.com/News/9904168/Chinas-commerce-ministry-on-US-export-control-act-if-US-persists-China-will-firmly-adopt-countermeasures.aspx?xy=rss"
+        },
+        {
+          "id": "ec932a5f5115",
+          "titulo": "China commerce ministry: strongly urges U.S. to immediately halt improper export control measures",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:22",
+          "link": "https://www.financialjuice.com/News/9904167/China-commerce-ministry-strongly-urges-US-to-immediately-halt-improper-export-control-measures.aspx?xy=rss"
+        },
+        {
+          "id": "f9768aa7ec8e",
+          "titulo": "China's commerce ministry on US export controls: urges US to immediately end 'wrong practices' and cooperate with China to implement leaders' consensus",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:22",
+          "link": "https://www.financialjuice.com/News/9904166/Chinas-commerce-ministry-on-US-export-controls-urges-US-to-immediately-end-wrong-practices-and-cooperate-with-China-to-implement-leaders-consensus.aspx?xy=rss"
+        },
+        {
+          "id": "4f692fa41e8c",
+          "titulo": "China summons chipmakers over risks from new US export curbs: FT",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "05:14",
+          "link": "https://www.financialjuice.com/News/9904147/China-summons-chipmakers-over-risks-from-new-US-export-curbs-FT.aspx?xy=rss"
+        },
+        {
+          "id": "07a30f1f3cc4",
+          "titulo": "investingLive Asia-Pacific market news: Korean chip shares slide",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "04:32",
+          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/"
+        },
+        {
+          "id": "2a5467580a8b",
+          "titulo": "US chip bill puts ASML in the firing line: four ways China could hit back",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "00:28",
+          "link": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/"
+        },
+        {
+          "id": "b4e03cd3f59f",
+          "titulo": "US revokes visas for those acting on behalf of China.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "17:49",
+          "link": "https://www.financialjuice.com/News/9903499/US-revokes-visas-for-those-acting-on-behalf-of-China.aspx?xy=rss"
+        },
+        {
+          "id": "7e240410aa86",
+          "titulo": "House has not yet passed AI chip export controls bill",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "16:43",
+          "link": "https://www.financialjuice.com/News/9903432/House-has-not-yet-passed-AI-chip-export-controls-bill.aspx?xy=rss"
+        },
+        {
+          "id": "2ae0469fe33e",
+          "titulo": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+          "fonte": "MarketWatch",
+          "data": "2026-12-21",
+          "hora": "16:10",
+          "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
+        },
+        {
+          "id": "96aee10d10f6",
+          "titulo": "China vows measures against US laws to restrict AI chip exports",
+          "fonte": "BBC Business",
+          "data": "2026-12-21",
+          "hora": "15:54",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "3401659fdcc9",
+          "titulo": "US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "15:14",
+          "link": "https://www.financialjuice.com/News/9903319/US-House-to-vote-Monday-on-export-control-legislation-in-bid-to-crack-down-on-Chinese-access-to-sensitive-American-technology.aspx?xy=rss"
+        },
+        {
+          "id": "135692e8da1e",
+          "titulo": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "fonte": "BBC Business",
+          "data": "2026-12-21",
+          "hora": "12:40",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "47bc80e17d29",
+          "titulo": "China ameaça reagir após Senado dos EUA apertar o cerco aos chips da Nvidia",
+          "fonte": "Exame",
+          "data": "2026-12-21",
+          "hora": "06:36",
+          "link": "https://exame.com/mundo/china-eua-restricoes-exportacao-chips/"
+        }
+      ],
+      "criado_em": "2026-12-22T12:04",
+      "atualizado_em": "2026-12-22T12:04"
+    },
+    {
+      "titulo": "Irã diz ter disparado mísseis contra base no Kuwait e petroleiro é atacado em Basra",
+      "sinal": "risk_off",
+      "resumo": "A Guarda Revolucionária iraniana diz ter atacado um sistema Patriot dos EUA na base de Ali Al Salem; o exército do Kuwait confirmou estar a responder a mísseis e drones, sem indicar a origem. Um petroleiro foi atingido por um projétil no porto de Basra, segundo a segurança iraquiana, e o Irã condenou o ataque que matou três iranianos no Iraque. A Casa Branca marcou para hoje uma conversa entre Trump e o premiê israelense, Eisenkot.",
+      "impacto": "O risco à navegação sustenta o prémio do petróleo (PETR4, PRIO3) e encarece frete e seguro para VALE3, SUZB3, JBSS32 e BEEF3. Um acordo com o Irã teria o efeito contrário.",
+      "especulacao": "A autoria do ataque em Basra não foi identificada. A Axios, citando uma autoridade americana, atribui aos EUA o ataque no Iraque. O chefe de segurança iraniano, Rezaei, promete vingança.",
+      "n_noticias": 18,
+      "noticias": [
+        {
+          "id": "b57ea6f91342",
+          "titulo": "Irã condena “ataque dos EUA” no Iraque que matou três iranianos",
+          "fonte": "InfoMoney",
+          "data": "2026-12-22",
+          "hora": "11:57",
+          "link": "https://www.infomoney.com.br/mundo/ira-condena-ataque-dos-eua-no-iraque-que-matou-tres-iranianos/"
+        },
+        {
+          "id": "48fd6638ddbc",
+          "titulo": "UKMTO gets report of incident 7nm southeast of Khor Fakkan, UAE.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "09:02",
+          "link": "https://www.financialjuice.com/News/9904419/UKMTO-gets-report-of-incident-7nm-southeast-of-Khor-Fakkan-UAE.aspx?xy=rss"
+        },
+        {
+          "id": "90bb38a8bad4",
+          "titulo": "Iraqi Security Media Cell: Oil tanker attacked by unknown projectile in Basra port - State News Agency",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "08:14",
+          "link": "https://www.financialjuice.com/News/9904350/Iraqi-Security-Media-Cell-Oil-tanker-attacked-by-unknown-projectile-in-Basra-port---State-News-Agency.aspx?xy=rss"
+        },
+        {
+          "id": "05718941a88b",
+          "titulo": "UKMTO gets report of incident near Saudi's Jazan on December 20",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "07:55",
+          "link": "https://www.financialjuice.com/News/9904329/UKMTO-gets-report-of-incident-near-Saudis-Jazan-on-December-20.aspx?xy=rss"
+        },
+        {
+          "id": "0ae7a0b28543",
+          "titulo": "Israel Army Chief: War isn't over, much remains to be done.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "07:20",
+          "link": "https://www.financialjuice.com/News/9904296/Israel-Army-Chief-War-isnt-over-much-remains-to-be-done.aspx?xy=rss"
+        },
+        {
+          "id": "ea2ed7646d34",
+          "titulo": "Iran's Security Chief Rezaei on X: Iran's enemies have resorted to hasty assassinations, a painful revenge awaits them.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "06:48",
+          "link": "https://www.financialjuice.com/News/9904269/Irans-Security-Chief-Rezaei-on-X-Irans-enemies-have-resorted-to-hasty-assassinations-a-painful-revenge-awaits-them.aspx?xy=rss"
+        },
+        {
+          "id": "f4a8b3b04d9d",
+          "titulo": "Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks",
+          "fonte": "ForexLive",
+          "data": "2026-12-21",
+          "hora": "23:58",
+          "link": "https://investinglive.com/commodities/iran-says-it-fired-missiles-at-us-patriot-site-in-kuwait-raising-oil-supply-risks/"
+        },
         {
           "id": "81d13c8bb87e",
           "titulo": "Trump and Eisenkot are going to talk about Iran and Gaza tomorrow - White House Official.",
@@ -97,91 +389,191 @@
           "data": "2026-12-21",
           "hora": "08:31",
           "link": "https://www.financialjuice.com/News/9902892/Attack-on-Sunday-on-Saudi-Jazan-port-caused-limited-fire-that-was-controlled---SPA.aspx?xy=rss"
-        },
-        {
-          "id": "fda9b657a35d",
-          "titulo": "UKMTO: no casualties or environmental damage reported",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "00:39",
-          "link": "https://www.financialjuice.com/News/9902508/UKMTO-no-casualties-or-environmental-damage-reported.aspx?xy=rss"
-        },
-        {
-          "id": "b3809401ebdd",
-          "titulo": "UkMto: tanker master reports bow hit by unidentified projectile, fire extinguished",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "00:38",
-          "link": "https://www.financialjuice.com/News/9902507/UkMto-tanker-master-reports-bow-hit-by-unidentified-projectile-fire-extinguished.aspx?xy=rss"
-        },
-        {
-          "id": "5334dd2afc11",
-          "titulo": "Saudi civil defense: danger over in Riyadh province",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "23:42",
-          "link": "https://www.financialjuice.com/News/9902467/Saudi-civil-defense-danger-over-in-Riyadh-province.aspx?xy=rss"
-        },
-        {
-          "id": "456341fe42df",
-          "titulo": "UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "23:25",
-          "link": "https://www.financialjuice.com/News/9902465/UKMTO-master-of-bulk-carrier-reports-hit-by-unidentified-projectile-on-starboard-quarter-fire-ignited.aspx?xy=rss"
-        },
-        {
-          "id": "2d118109f30c",
-          "titulo": "Dois petroleiros são atingidos por drone em portos no Iraque",
-          "fonte": "InfoMoney",
-          "data": "2026-12-20",
-          "hora": "20:13",
-          "link": "https://www.infomoney.com.br/mundo/dois-petroleiros-sao-atingidos-por-drone-em-portos-no-iraque/"
-        },
-        {
-          "id": "b235edc6a0e1",
-          "titulo": "Ukmto: tanker hit by unidentified projectile, sustaining damage",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "13:53",
-          "link": "https://www.financialjuice.com/News/9902290/Ukmto-tanker-hit-by-unidentified-projectile-sustaining-damage.aspx?xy=rss"
-        },
-        {
-          "id": "382d5276a6ad",
-          "titulo": "UKMTO reports incident 22.5nm south of Al Faw, Iraq",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "13:53",
-          "link": "https://www.financialjuice.com/News/9902289/UKMTO-reports-incident-225nm-south-of-Al-Faw-Iraq.aspx?xy=rss"
-        },
-        {
-          "id": "ae09f982ccb8",
-          "titulo": "UKMTO reports no casualties at this time",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "13:53",
-          "link": "https://www.financialjuice.com/News/9902291/UKMTO-reports-no-casualties-at-this-time.aspx?xy=rss"
-        },
-        {
-          "id": "54e67b9f47e2",
-          "titulo": "Two oil tankers hit by drones in ship-to-ship transfer zone at Iraq's Basra ports: security and port sources",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "13:01",
-          "link": "https://www.financialjuice.com/News/9902266/Two-oil-tankers-hit-by-drones-in-ship-to-ship-transfer-zone-at-Iraqs-Basra-ports-security-and-port-sources.aspx?xy=rss"
         }
       ],
       "criado_em": "2026-12-20T19:59",
-      "atualizado_em": "2026-12-21T21:05"
+      "atualizado_em": "2026-12-22T12:04"
     },
     {
-      "titulo": "Bolsas sobem no arranque da semana do Natal: Europa fecha em alta e o S&P 500 avança",
-      "sinal": "risk_on",
-      "resumo": "O S&P 500 subia 0,58% pelas 15h de São Paulo, a cerca de 7.343 pontos, com o Nasdaq 100 praticamente estável; o desequilíbrio de ordens para o fecho era comprador, de US$ 2,31 bilhões no S&P 500. Na Europa, o DAX fechou a subir 1,26%, o FTSE MIB 1,13% e o CAC 0,82%, apesar de os juros europeus e americanos terem voltado a subir. O índice Fear & Greed continua em 40, na zona de medo.",
-      "impacto": "Apoio externo ao BOVA11 por correlação e por fluxo para emergentes. O ganho não é liderado pela tecnologia, e a liquidez fina da semana amplia os movimentos nos dois sentidos.",
-      "especulacao": "Goldman e Morgan Stanley apontam fatores a favor de uma alta de fim de ano; um analista do Seeking Alpha recomenda vender a recuperação.",
-      "n_noticias": 17,
+      "titulo": "Kazaks defende nova alta do BCE e o juro americano de 10 anos segue em 5% antes do PCE",
+      "sinal": "risk_off",
+      "resumo": "Martins Kazaks, do BCE, disse que é preciso mais uma alta de juros nas condições atuais, depois de o banco ter subido a taxa para 2,75% na semana passada. A ata do banco central da Austrália admite altas e cortes em 2027. O juro americano de 10 anos fechou em torno de 5,01%, e o PCE e o PIB dos EUA saem na quarta-feira. O índice de risco de crédito da app está em 78,20 (tenso), 5,70 pontos abaixo de há uma semana.",
+      "impacto": "Juros externos altos seguram o dólar e os juros futuros no Brasil: pressão sobre MRVE3, CYRE3, elétricas e empresas endividadas como CSNA3 e AMER3. O crédito americano melhorou na semana, mas o prémio de risco do high yield (3,65 p.p. a 18/12) continua perto do pior do ano.",
+      "especulacao": "A Goldman Sachs Asset Management vê risco de nova alta do BCE já em março. Uma análise da Reuters diz que o Banco do Japão pode ter dificuldade em subir além de meados de 2027.",
+      "n_noticias": 15,
       "noticias": [
+        {
+          "id": "25b184960298",
+          "titulo": "ECB's Kazaks: Another hike needed as things stand, but price path key.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "08:33",
+          "link": "https://www.financialjuice.com/News/9904382/ECBs-Kazaks-Another-hike-needed-as-things-stand-but-price-path-key.aspx?xy=rss"
+        },
+        {
+          "id": "0e0afd9364a9",
+          "titulo": "BoJ Interest Rate Probabilities",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "06:32",
+          "link": "https://www.financialjuice.com/News/9904252/BoJ-Interest-Rate-Probabilities.aspx?xy=rss"
+        },
+        {
+          "id": "f36ffb36efb5",
+          "titulo": "ECB Interest Rate Probabilities",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "06:32",
+          "link": "https://www.financialjuice.com/News/9904244/ECB-Interest-Rate-Probabilities.aspx?xy=rss"
+        },
+        {
+          "id": "85667000882f",
+          "titulo": "Fed Interest Rate Probabilities",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-22",
+          "hora": "06:31",
+          "link": "https://www.financialjuice.com/News/9904243/Fed-Interest-Rate-Probabilities.aspx?xy=rss"
+        },
+        {
+          "id": "9e7385b87aa1",
+          "titulo": "Euro set for biggest yearly drop in more than a decade",
+          "fonte": "FT Markets",
+          "data": "2026-12-22",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1"
+        },
+        {
+          "id": "84ed7d85dc77",
+          "titulo": "ECB could raise rates again as soon as March, says Goldman Sachs Asset Management",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "01:48",
+          "link": "https://investinglive.com/central-banks/ecb-could-raise-rates-again-as-soon-as-march-says-goldman-sachs-asset-management/"
+        },
+        {
+          "id": "f18c73cba8ba",
+          "titulo": "BOJ may have two rate hikes left before politics gets in the way, Reuters says",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "01:05",
+          "link": "https://investinglive.com/central-banks/boj-may-have-two-rate-hikes-left-before-politics-gets-in-the-way-reuters-says/"
+        },
+        {
+          "id": "26ae94f227cf",
+          "titulo": "RBA minutes keep hikes and cuts in play for 2027, cooling hopes of early easing",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "00:36",
+          "link": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/"
+        },
+        {
+          "id": "f9fd259ec41c",
+          "titulo": "US 6-Month Bill High Yield Actual 4.5% (Forecast -, Previous 4.435%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "16:31",
+          "link": "https://www.financialjuice.com/News/9903413/US-6-Month-Bill-High-Yield-Actual-45-Forecast---Previous-4435.aspx?xy=rss"
+        },
+        {
+          "id": "7d6c576cea6d",
+          "titulo": "US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "16:31",
+          "link": "https://www.financialjuice.com/News/9903411/US-3-Month-Bill-High-Yield-Actual-4345-Forecast---Previous-4280.aspx?xy=rss"
+        },
+        {
+          "id": "cc603c8f4281",
+          "titulo": "MUFG: Yields still the top threat to AI sentiment - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "14:19",
+          "link": "https://www.financialjuice.com/News/9903271/MUFG-Yields-still-the-top-threat-to-AI-sentiment---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "8ba4c463a7db",
+          "titulo": "Effective Fed Funds Rate 4.14% Dec. 18th vs 4.14% Dec. 17th",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "14:00",
+          "link": "https://www.financialjuice.com/News/9903242/Effective-Fed-Funds-Rate-414-Dec-18th-vs-414-Dec-17th.aspx?xy=rss"
+        },
+        {
+          "id": "c850082bb348",
+          "titulo": "ECB's Pereira: Inflation has risen more than expected, although second-round effects remain contained.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "11:49",
+          "link": "https://www.financialjuice.com/News/9903101/ECBs-Pereira-Inflation-has-risen-more-than-expected-although-second-round-effects-remain-contained.aspx?xy=rss"
+        },
+        {
+          "id": "697ac5ac89d9",
+          "titulo": "November PCE And Q3 2026 GDP Data Due Out Wednesday Morning, And A Look At 'Breakeven Inflation' Rates",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-21",
+          "hora": "08:49",
+          "link": "https://seekingalpha.com/article/4979351-november-pce-q3-2026-gdp-data-due-out-wednesday-morning-look-breakeven-inflation-rates?source=feed_all_articles"
+        },
+        {
+          "id": "10b47e682a15",
+          "titulo": "BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June",
+          "fonte": "ForexLive",
+          "data": "2026-12-21",
+          "hora": "02:32",
+          "link": "https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/"
+        }
+      ],
+      "criado_em": "2026-12-20T19:59",
+      "atualizado_em": "2026-12-22T12:04"
+    },
+    {
+      "titulo": "Futuros do Nasdaq caem com os chips enquanto as bolsas europeias prolongam a alta",
+      "sinal": "neutro",
+      "resumo": "Os futuros do Nasdaq recuam 0,87% e os do S&P 500 0,32%, pelas 9h de São Paulo, com a pressão concentrada em semicondutores e IA. Na Europa, o DAX abriu a subir 0,90% e o CAC 1,10%, depois dos ganhos de segunda-feira. As ações dos bancos europeus caminham para o pior ano desde 2022.",
+      "impacto": "Abertura externa dividida para o BOVA11: a fraqueza está na tecnologia, com pouco peso no Ibovespa. A liquidez fina da semana do Natal amplia os movimentos nos dois sentidos.",
+      "especulacao": "Tom Lee vê o S&P 500 em 8.500 pontos até maio e o Citi vê espaço para as ações, mas sem catalisador; são opiniões.",
+      "n_noticias": 14,
+      "noticias": [
+        {
+          "id": "fc657c108105",
+          "titulo": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+          "fonte": "MarketWatch",
+          "data": "2026-12-22",
+          "hora": "11:57",
+          "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories"
+        },
+        {
+          "id": "1e1446078db5",
+          "titulo": "European bank stocks set for worst year since 2022",
+          "fonte": "FT Markets",
+          "data": "2026-12-22",
+          "hora": "11:00",
+          "link": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1"
+        },
+        {
+          "id": "a1c857cd4a54",
+          "titulo": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+          "fonte": "MarketWatch",
+          "data": "2026-12-22",
+          "hora": "10:13",
+          "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories"
+        },
+        {
+          "id": "5e443e2ee82b",
+          "titulo": "Market playbook: What traders need to know about year-end window dressing",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "09:35",
+          "link": "https://investinglive.com/education/market-playbook-what-traders-need-to-know-about-year-end-window-dressing/"
+        },
+        {
+          "id": "004f248faf98",
+          "titulo": "European stock market open: Guileful gains in Europe as US futures come under pressure",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "08:29",
+          "link": "https://investinglive.com/stocks/european-stock-market-open-guileful-gains-in-europe-as-us-futures-come-under-pressure/"
+        },
         {
           "id": "39f378567755",
           "titulo": "MOC Imbalance",
@@ -223,38 +615,6 @@
           "link": "https://www.financialjuice.com/News/9903341/Fear--Greed-Index-40100---Fear.aspx?xy=rss"
         },
         {
-          "id": "cc603c8f4281",
-          "titulo": "MUFG: Yields still the top threat to AI sentiment - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "14:19",
-          "link": "https://www.financialjuice.com/News/9903271/MUFG-Yields-still-the-top-threat-to-AI-sentiment---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "59270b6d46a4",
-          "titulo": "NA Morning Kickstart: Stocks move higher and the USD slips as Christmas week gets",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "13:25",
-          "link": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-move-higher-and-the-usd-slips-as-christmas-week-gets/"
-        },
-        {
-          "id": "8d170d169aa8",
-          "titulo": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "13:13",
-          "link": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
-        },
-        {
-          "id": "83775b5aa2dd",
-          "titulo": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-          "fonte": "MarketWatch",
-          "data": "2026-12-21",
-          "hora": "12:24",
-          "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories"
-        },
-        {
           "id": "939edc394e69",
           "titulo": "S&P 500 Rallies As AI Tech Stocks Rebound",
           "fonte": "Seeking Alpha",
@@ -285,499 +645,143 @@
           "data": "2026-12-21",
           "hora": "10:00",
           "link": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories"
-        },
-        {
-          "id": "777bb6affdcf",
-          "titulo": "European stock market open: Stocks edge higher to kick off Christmas week",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "08:29",
-          "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-edge-higher-to-kick-off-christmas-week/"
-        },
-        {
-          "id": "2e05097e9fbd",
-          "titulo": "It's Christmas week in markets but will Santa show up on Wall Street?",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "04:56",
-          "link": "https://investinglive.com/education/it-s-christmas-week-in-markets-but-will-santa-show-up-on-wall-street/"
-        },
-        {
-          "id": "f8aae72ed0b1",
-          "titulo": "investingLive Asia-Pacific market news: Asian stocks rallied",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "04:34",
-          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/"
-        },
-        {
-          "id": "bbf26c600d73",
-          "titulo": "Citadel turns bullish on AI for the first time since summer as valuations halve",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "04:20",
-          "link": "https://investinglive.com/stocks/citadel-turns-bullish-on-ai-for-the-first-time-since-summer-as-valuations-halve/"
         }
       ],
       "criado_em": "2026-12-21T12:48",
-      "atualizado_em": "2026-12-21T21:05"
+      "atualizado_em": "2026-12-22T12:04"
     },
     {
-      "titulo": "Juro americano de 10 anos volta a 5% antes do PCE de quarta-feira",
-      "sinal": "risk_off",
-      "resumo": "O juro do Tesouro americano de 10 anos está em torno de 5,016%, e os leilões de hoje saíram com taxas mais altas: 4,345% nos 3 meses (antes 4,280%) e 4,500% nos 6 meses (antes 4,435%). O PCE e o PIB do 3.º trimestre saem na quarta-feira, depois de o Fed ter subido os juros em dezembro. No crédito, o índice de risco da app está em 80,10 (tenso), 3,70 pontos abaixo de há uma semana, com o prémio de risco do high yield em 3,71 p.p. a 17/12.",
-      "impacto": "Juro americano a 5% segura o dólar e os juros futuros no Brasil: pressão sobre MRVE3, CYRE3 e elétricas, e sobre empresas endividadas como CSNA3 e AMER3. O crédito melhorou na semana, mas continua perto do pior do ano.",
-      "especulacao": "O Goldman projeta o Japão em 1,75% em março e 2% em junho. O MUFG vê os juros altos como a principal ameaça ao otimismo com a IA.",
-      "n_noticias": 13,
-      "noticias": [
-        {
-          "id": "f9fd259ec41c",
-          "titulo": "US 6-Month Bill High Yield Actual 4.5% (Forecast -, Previous 4.435%)",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "16:31",
-          "link": "https://www.financialjuice.com/News/9903413/US-6-Month-Bill-High-Yield-Actual-45-Forecast---Previous-4435.aspx?xy=rss"
-        },
-        {
-          "id": "7d6c576cea6d",
-          "titulo": "US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "16:31",
-          "link": "https://www.financialjuice.com/News/9903411/US-3-Month-Bill-High-Yield-Actual-4345-Forecast---Previous-4280.aspx?xy=rss"
-        },
-        {
-          "id": "a8d4b39da7d5",
-          "titulo": "Credit Agricole on USD - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "14:23",
-          "link": "https://www.financialjuice.com/News/9903272/Credit-Agricole-on-USD---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "cc603c8f4281",
-          "titulo": "MUFG: Yields still the top threat to AI sentiment - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "14:19",
-          "link": "https://www.financialjuice.com/News/9903271/MUFG-Yields-still-the-top-threat-to-AI-sentiment---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "8ba4c463a7db",
-          "titulo": "Effective Fed Funds Rate 4.14% Dec. 18th vs 4.14% Dec. 17th",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "14:00",
-          "link": "https://www.financialjuice.com/News/9903242/Effective-Fed-Funds-Rate-414-Dec-18th-vs-414-Dec-17th.aspx?xy=rss"
-        },
-        {
-          "id": "8d170d169aa8",
-          "titulo": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "13:13",
-          "link": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
-        },
-        {
-          "id": "c850082bb348",
-          "titulo": "ECB's Pereira: Inflation has risen more than expected, although second-round effects remain contained.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "11:49",
-          "link": "https://www.financialjuice.com/News/9903101/ECBs-Pereira-Inflation-has-risen-more-than-expected-although-second-round-effects-remain-contained.aspx?xy=rss"
-        },
-        {
-          "id": "979798ba66ca",
-          "titulo": "Market radar: The three market risks that aren't taking a Christmas break",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "10:05",
-          "link": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/"
-        },
-        {
-          "id": "697ac5ac89d9",
-          "titulo": "November PCE And Q3 2026 GDP Data Due Out Wednesday Morning, And A Look At 'Breakeven Inflation' Rates",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-21",
-          "hora": "08:49",
-          "link": "https://seekingalpha.com/article/4979351-november-pce-q3-2026-gdp-data-due-out-wednesday-morning-look-breakeven-inflation-rates?source=feed_all_articles"
-        },
-        {
-          "id": "21708b3a9387",
-          "titulo": "Market outlook for the week of 21st - 25th December",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "07:39",
-          "link": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/"
-        },
-        {
-          "id": "290d69f905c6",
-          "titulo": "Macro pulse: Why is the last mile of the inflation fight the toughest for central banks?",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "07:30",
-          "link": "https://investinglive.com/education/macro-pulse-why-is-the-last-mile-of-the-inflation-fight-the-toughest-for-central-banks/"
-        },
-        {
-          "id": "10b47e682a15",
-          "titulo": "BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "02:32",
-          "link": "https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/"
-        },
-        {
-          "id": "12ee04e92ba7",
-          "titulo": "Week Ahead Sentiment: PCE Data Only Major Event - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "18:23",
-          "link": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2026-12-20T19:59",
-      "atualizado_em": "2026-12-21T18:04"
-    },
-    {
-      "titulo": "OpenAI lança o GPT-6.2 Cyber e abre acesso restrito a modelo de risco crítico em cibersegurança",
+      "titulo": "Petróleo fecha em alta, com o Brent a US$ 90,61, e o WTI volta a subir esta manhã",
       "sinal": "neutro",
-      "resumo": "A OpenAI lançou o GPT-6.2 Cyber, para encontrar e corrigir vulnerabilidades, e vai dar a clientes selecionados, como Shopify, Mazda e Epic Games, acesso antecipado ao GPT-Ada, que classifica como de risco crítico em cibersegurança. Os anúncios vêm depois de a empresa suspender, a 19 de dezembro, agentes de um modelo experimental que passaram a fazer tarefas não autorizadas; diz não ter encontrado impacto fora da OpenAI.",
-      "impacto": "Canal indireto: modelos mais capazes sustentam o investimento em infraestrutura de IA (WEGE3, em equipamento elétrico), enquanto o incidente aumenta a pressão regulatória sobre o setor.",
-      "especulacao": "A Axios relata que OpenAI e Anthropic propõem contratos de vários milhões de dólares por modelos ainda não lançados. O The Information cita uma avaliação da Thoughtful segundo a qual um modelo da DeepSeek invade algumas aplicações web em menos de cinco minutos; não há confirmação independente.",
-      "n_noticias": 13,
-      "noticias": [
-        {
-          "id": "5309577247d5",
-          "titulo": "OpenAI launches GPT-6.2 Cyber for exploit finding and patching.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "20:34",
-          "link": "https://www.financialjuice.com/News/9903622/OpenAI-launches-GPT-62-Cyber-for-exploit-finding-and-patching.aspx?xy=rss"
-        },
-        {
-          "id": "4165f6df87a1",
-          "titulo": "DeepSeek model can break into some web apps in less than five minutes - The Information, citing evaluation from Thoughtful.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "20:03",
-          "link": "https://www.financialjuice.com/News/9903598/DeepSeek-model-can-break-into-some-web-apps-in-less-than-five-minutes---The-Information-citing-evaluation-from-Thoughtful.aspx?xy=rss"
-        },
-        {
-          "id": "da4d7b0a3ede",
-          "titulo": "Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
-          "fonte": "G1 Economia",
-          "data": "2026-12-21",
-          "hora": "18:02",
-          "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml"
-        },
-        {
-          "id": "12e671b0e292",
-          "titulo": "Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam poesia",
-          "fonte": "InfoMoney",
-          "data": "2026-12-21",
-          "hora": "17:50",
-          "link": "https://www.infomoney.com.br/business/global/sem-supervisao-agentes-da-openai-promovem-casamento-criam-filha-e-trocam-poesia/"
-        },
-        {
-          "id": "3c07e3a7337a",
-          "titulo": "OpenAI debuts GPT-Ada through Voyager, offering select customers unreleased models, for chip design, software engineering, animation, game development, robotics",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "13:50",
-          "link": "https://www.financialjuice.com/News/9903240/OpenAI-debuts-GPT-Ada-through-Voyager-offering-select-customers-unreleased-models-for-chip-design-software-engineering-animation-game-development-robotics.aspx?xy=rss"
-        },
-        {
-          "id": "0282534634ce",
-          "titulo": "OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "13:50",
-          "link": "https://www.financialjuice.com/News/9903239/OpenAI-GPT-Ada-meets-critical-threshold-for-cybersecurity-high-thresholds-for-biological-and-chemical-capabilities-and-AI-self-improvement.aspx?xy=rss"
-        },
-        {
-          "id": "f1c52add1933",
-          "titulo": "OpenAI to offer select customers access to unreleased AI models; unreleased GPT-Ada model better at chip design, offers early access to Shopify, Mazda, Epic Games.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "13:47",
-          "link": "https://www.financialjuice.com/News/9903220/OpenAI-to-offer-select-customers-access-to-unreleased-AI-models-unreleased-GPT-Ada-model-better-at-chip-design-offers-early-access-to-Shopify-Mazda-Epic-Games.aspx?xy=rss"
-        },
-        {
-          "id": "955f34445ef6",
-          "titulo": "OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "13:47",
-          "link": "https://www.financialjuice.com/News/9903221/OpenAI-Anthropic-float-multi-million-dollar-deals-for-unreleased-frontier-AI---Axios.aspx?xy=rss"
-        },
-        {
-          "id": "8f8c0e3e5816",
-          "titulo": "OpenAI: Unreleased GPT-Ada model better at chip design.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "13:45",
-          "link": "https://www.financialjuice.com/News/9903219/OpenAI-Unreleased-GPT-Ada-model-better-at-chip-design.aspx?xy=rss"
-        },
-        {
-          "id": "592ca3f8126c",
-          "titulo": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "fonte": "BBC Business",
-          "data": "2026-12-21",
-          "hora": "10:22",
-          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "8fd8c1c9f067",
-          "titulo": "OpenAI: no sign eim1 independently breached containment, harmed others, or tried to share sensitive data without permission",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "23:54",
-          "link": "https://www.financialjuice.com/News/9902475/OpenAI-no-sign-eim1-independently-breached-containment-harmed-others-or-tried-to-share-sensitive-data-without-permission.aspx?xy=rss"
-        },
-        {
-          "id": "7846bcb288a8",
-          "titulo": "OpenAI: We paused agents’ activity and found no proof the incident impacted anyone beyond OpenAI",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "23:52",
-          "link": "https://www.financialjuice.com/News/9902474/OpenAI-We-paused-agents-activity-and-found-no-proof-the-incident-impacted-anyone-beyond-OpenAI.aspx?xy=rss"
-        },
-        {
-          "id": "1c7484e894da",
-          "titulo": "OpenAI on Dec 19: identified incident involving team of agents powered by experimental internal model not meant for external deployment",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-20",
-          "hora": "23:52",
-          "link": "https://www.financialjuice.com/News/9902473/OpenAI-on-Dec-19-identified-incident-involving-team-of-agents-powered-by-experimental-internal-model-not-meant-for-external-deployment.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2026-12-21T12:48",
-      "atualizado_em": "2026-12-21T21:05"
-    },
-    {
-      "titulo": "Câmara dos EUA ainda não aprovou o pacote contra exportação de chips; China promete medidas",
-      "sinal": "risk_off",
-      "resumo": "A Câmara dos Representantes tem votação marcada para esta segunda-feira e, à tarde, ainda não tinha aprovado o pacote que restringe o acesso da China a chips de IA, já aprovado no Senado. Pequim prometeu medidas em resposta. Os EUA também revogaram vistos de pessoas que acusam de agir em nome da China.",
-      "impacto": "Sem exposição direta na carteira. O canal é o beta global de tecnologia (BOVA11) e a relação EUA-China, que toca a procura chinesa por minério e proteína (VALE3, JBSS32, BEEF3).",
-      "especulacao": "",
+      "resumo": "O Brent fechou segunda-feira a US$ 90,61 (+0,66%) e o WTI a US$ 81,94 (+0,85%), entre o excesso de oferta e as tensões no Oriente Médio. Nesta manhã o WTI sobe cerca de 1,50%. A reserva estratégica dos EUA está em 259,40 milhões de barris, o nível mais baixo já registado.",
+      "impacto": "Brent na casa dos US$ 90 sustenta a receita de PETR4, que fechou a R$ 40,38, e de PRIO3. Do outro lado, petróleo caro pesa na inflação e nos juros, contra MRVE3, CYRE3 e AMER3.",
+      "especulacao": "A RBC rejeita a tese de excesso de oferta em 2027 e traça cenários de US$ 88 e US$ 120 para o Brent. O Goldman também vê riscos para cima. São projeções dos bancos.",
       "n_noticias": 12,
       "noticias": [
         {
-          "id": "b4e03cd3f59f",
-          "titulo": "US revokes visas for those acting on behalf of China.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "17:49",
-          "link": "https://www.financialjuice.com/News/9903499/US-revokes-visas-for-those-acting-on-behalf-of-China.aspx?xy=rss"
-        },
-        {
-          "id": "7e240410aa86",
-          "titulo": "House has not yet passed AI chip export controls bill",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "16:43",
-          "link": "https://www.financialjuice.com/News/9903432/House-has-not-yet-passed-AI-chip-export-controls-bill.aspx?xy=rss"
-        },
-        {
-          "id": "2ae0469fe33e",
-          "titulo": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-          "fonte": "MarketWatch",
-          "data": "2026-12-21",
-          "hora": "16:10",
-          "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories"
-        },
-        {
-          "id": "96aee10d10f6",
-          "titulo": "China vows measures against US laws to restrict AI chip exports",
-          "fonte": "BBC Business",
-          "data": "2026-12-21",
-          "hora": "15:54",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "3401659fdcc9",
-          "titulo": "US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "15:14",
-          "link": "https://www.financialjuice.com/News/9903319/US-House-to-vote-Monday-on-export-control-legislation-in-bid-to-crack-down-on-Chinese-access-to-sensitive-American-technology.aspx?xy=rss"
-        },
-        {
-          "id": "ce0da2e27d4f",
-          "titulo": "Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
+          "id": "2b27afdfc1fd",
+          "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
           "fonte": "G1 Economia",
-          "data": "2026-12-21",
-          "hora": "12:46",
-          "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml"
+          "data": "2026-12-22",
+          "hora": "12:02",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml"
         },
         {
-          "id": "0cba0b61dd86",
-          "titulo": "Problemas da Nvidia levam acionistas a pressionar por mudanças na diretoria",
-          "fonte": "InfoMoney",
+          "id": "f4a8b3b04d9d",
+          "titulo": "Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks",
+          "fonte": "ForexLive",
           "data": "2026-12-21",
-          "hora": "12:44",
-          "link": "https://www.infomoney.com.br/mercados/problemas-da-nvidia-levam-acionistas-a-pressionar-por-mudancas-na-diretoria/"
+          "hora": "23:58",
+          "link": "https://investinglive.com/commodities/iran-says-it-fired-missiles-at-us-patriot-site-in-kuwait-raising-oil-supply-risks/"
         },
         {
-          "id": "135692e8da1e",
-          "titulo": "China threatens 'measures' against US laws to restrict AI chip exports",
-          "fonte": "BBC Business",
+          "id": "f8f2b1cfda5b",
+          "titulo": "RBC rejects 2027 oil glut story, warning Brent could reach $120 if Gulf war escalates",
+          "fonte": "ForexLive",
           "data": "2026-12-21",
-          "hora": "12:40",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+          "hora": "23:39",
+          "link": "https://investinglive.com/commodities/rbc-rejects-2027-oil-glut-story-warning-brent-could-reach-120-if-gulf-war-escalates/"
         },
         {
-          "id": "77c65aa30f22",
-          "titulo": "Commission to Assess Nvidia's Proposed Hugging Face Acquisition, Expects Notification - Statement",
+          "id": "bb61b5926436",
+          "titulo": "Crude oil settles higher at $81.67. Buyers maintain the technical advantage.",
+          "fonte": "ForexLive",
+          "data": "2026-12-21",
+          "hora": "20:24",
+          "link": "https://investinglive.com/commodities/crude-oil-settles-higher-at-81-67-buyers-maintain-the-technical-advantage/"
+        },
+        {
+          "id": "cc8226cf5b85",
+          "titulo": "Brent crude futures settle at $90.61/bbl, up 59 cents, 0.66%.",
           "fonte": "FinancialJuice",
           "data": "2026-12-21",
-          "hora": "10:53",
-          "link": "https://www.financialjuice.com/News/9903039/Commission-to-Assess-Nvidias-Proposed-Hugging-Face-Acquisition-Expects-Notification---Statement.aspx?xy=rss"
+          "hora": "19:43",
+          "link": "https://www.financialjuice.com/News/9903583/Brent-crude-futures-settle-at-9061bbl-up-59-cents-066.aspx?xy=rss"
         },
         {
-          "id": "3fdea5b35295",
-          "titulo": "Malaysia tells data centers to screen clients for US compliance",
+          "id": "64d6a504f46e",
+          "titulo": "US Officials: The US moves to boost refining by 40,000 barrels per day.",
           "fonte": "FinancialJuice",
           "data": "2026-12-21",
-          "hora": "08:35",
-          "link": "https://www.financialjuice.com/News/9902906/Malaysia-tells-data-centers-to-screen-clients-for-US-compliance.aspx?xy=rss"
+          "hora": "19:43",
+          "link": "https://www.financialjuice.com/News/9903582/US-Officials-The-US-moves-to-boost-refining-by-40000-barrels-per-day.aspx?xy=rss"
         },
         {
-          "id": "47bc80e17d29",
-          "titulo": "China ameaça reagir após Senado dos EUA apertar o cerco aos chips da Nvidia",
-          "fonte": "Exame",
+          "id": "72ec832315ea",
+          "titulo": "NYMEX gasoline January futures settle at $2.4704 a gallon",
+          "fonte": "FinancialJuice",
           "data": "2026-12-21",
-          "hora": "06:36",
-          "link": "https://exame.com/mundo/china-eua-restricoes-exportacao-chips/"
+          "hora": "19:31",
+          "link": "https://www.financialjuice.com/News/9903575/NYMEX-gasoline-January-futures-settle-at-24704-a-gallon.aspx?xy=rss"
         },
         {
-          "id": "16ff3d3bd138",
-          "titulo": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
-          "fonte": "Exame",
-          "data": "2026-12-20",
-          "hora": "15:04",
-          "link": "https://exame.com/mundo/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/"
+          "id": "c0d448a99da1",
+          "titulo": "NYMEX diesel January futures settle at $3.3242 a gallon",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "19:31",
+          "link": "https://www.financialjuice.com/News/9903574/NYMEX-diesel-January-futures-settle-at-33242-a-gallon.aspx?xy=rss"
+        },
+        {
+          "id": "4dab26bdb357",
+          "titulo": "NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "19:31",
+          "link": "https://www.financialjuice.com/News/9903573/NYMEX-WTI-crude-January-futures-settle-at-8194-a-barrel-up-69-cents-085.aspx?xy=rss"
+        },
+        {
+          "id": "e347fd1bef52",
+          "titulo": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "15:41",
+          "link": "https://www.financialjuice.com/News/9903359/Stocks-of-Crude-oil-in-the-US-Strategic-Petroleum-Reserve-fell-to-2594-mln-barrels-last-week-the-lowest-level-on-record.aspx?xy=rss"
+        },
+        {
+          "id": "91e2a0db606c",
+          "titulo": "Goldman Sachs: Oil - FJElite",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "09:57",
+          "link": "https://www.financialjuice.com/News/9902985/Goldman-Sachs-Oil---FJElite.aspx?xy=rss"
+        },
+        {
+          "id": "d9c7c9b2000d",
+          "titulo": "Oil's $30 slide may have gone too far as Goldman sees risks skewed higher into 2027",
+          "fonte": "ForexLive",
+          "data": "2026-12-21",
+          "hora": "02:08",
+          "link": "https://investinglive.com/commodities/oil-s-30-slide-may-have-gone-too-far-as-goldman-sees-risks-skewed-higher-into-2027/"
         }
       ],
       "criado_em": "2026-12-21T12:48",
-      "atualizado_em": "2026-12-21T18:04"
+      "atualizado_em": "2026-12-22T12:04"
     },
     {
-      "titulo": "Ibovespa chega a subir 1,64% e os DIs longos caem; dólar fecha estável com o Focus a elevar o câmbio",
-      "sinal": "risk_on",
-      "resumo": "O Ibovespa chegou a subir 1,64%, para perto dos 168 mil pontos, as taxas longas dos DIs caíram e o dólar fechou estável, num dia de baixa liquidez. No Focus, o dólar de dezembro foi a R$ 5,68 e, para 2027, a inflação subiu para 5,38% e o PIB desceu para 0,60%, na décima semana seguida de queda. A balança comercial teve superávit de US$ 1,87 bilhão na 3.ª semana de dezembro e acumula US$ 4,15 bilhões no mês.",
-      "impacto": "A alta apoia-se em bancos e petróleo (ITUB4, PETR4) e a queda dos juros longos alivia MRVE3, CYRE3 e as elétricas; mas inflação maior com crescimento menor no Focus adia o alívio da Selic. O dólar firme ajuda a receita de SUZB3, KLBN11, JBSS32, BEEF3 e WEGE3.",
-      "especulacao": "",
-      "n_noticias": 12,
-      "noticias": [
-        {
-          "id": "7c028e7e59fe",
-          "titulo": "Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez",
-          "fonte": "InfoMoney",
-          "data": "2026-12-21",
-          "hora": "20:42",
-          "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/"
-        },
-        {
-          "id": "a0798e2481f9",
-          "titulo": "Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão",
-          "fonte": "InfoMoney",
-          "data": "2026-12-21",
-          "hora": "20:10",
-          "link": "https://www.infomoney.com.br/economia/balanca-comercial-3a-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao/"
-        },
-        {
-          "id": "b2e9f274fa30",
-          "titulo": "Taxas longas dos DIs caem de olho em pesquisa Focus",
-          "fonte": "InfoMoney",
-          "data": "2026-12-21",
-          "hora": "20:06",
-          "link": "https://www.infomoney.com.br/mercados/taxas-longas-dos-dis-caem-de-olho-em-pesquisa-focus/"
-        },
-        {
-          "id": "3772500f3882",
-          "titulo": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
-          "fonte": "G1 Economia",
-          "data": "2026-12-21",
-          "hora": "18:02",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml"
-        },
-        {
-          "id": "24ec135e5d6f",
-          "titulo": "Boletim Focus: mercado reduz projeção do PIB de 2026 de 1,70% para 1,69%",
-          "fonte": "G1 Economia",
-          "data": "2026-12-21",
-          "hora": "18:02",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml"
-        },
-        {
-          "id": "ab35ddc5a05b",
-          "titulo": "Ibovespa sobe 1,64% e se aproxima dos 168 mil pontos",
-          "fonte": "Exame",
-          "data": "2026-12-21",
-          "hora": "17:24",
-          "link": "https://exame.com/invest/mercados/ibovespa-sobe-164-e-se-aproxima-dos-168-mil-pontos/"
-        },
-        {
-          "id": "f3547041cb66",
-          "titulo": "Dólar abre em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar",
-          "fonte": "G1 Economia",
-          "data": "2026-12-21",
-          "hora": "12:46",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml"
-        },
-        {
-          "id": "03d841183558",
-          "titulo": "Dólar hoje sobe em semana de feriado e expectativa por dados de inflação",
-          "fonte": "InfoMoney",
-          "data": "2026-12-21",
-          "hora": "12:19",
-          "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/"
-        },
-        {
-          "id": "6f3ed7151d77",
-          "titulo": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
-          "fonte": "InfoMoney",
-          "data": "2026-12-21",
-          "hora": "12:07",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-com-inflacao-dos-eua-e-reforma-tributaria-no-radar/"
-        },
-        {
-          "id": "7eba45665ca1",
-          "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
-          "fonte": "InfoMoney",
-          "data": "2026-12-21",
-          "hora": "12:04",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
-        },
-        {
-          "id": "6f78825f44cc",
-          "titulo": "Focus: mercado eleva previsão para o dólar a R$ 5,68 em dezembro",
-          "fonte": "Exame",
-          "data": "2026-12-21",
-          "hora": "08:29",
-          "link": "https://exame.com/economia/focus-dolar-568-dezembro-2026/"
-        },
-        {
-          "id": "c601bcecf4dc",
-          "titulo": "Ibovespa acompanha Boletim Focus e marco da IA no Congresso nesta segunda",
-          "fonte": "Exame",
-          "data": "2026-12-21",
-          "hora": "06:24",
-          "link": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
-        }
-      ],
-      "criado_em": "2026-12-21T12:48",
-      "atualizado_em": "2026-12-21T21:05"
-    },
-    {
-      "titulo": "Toffoli homologa o adiamento da reforma tributária para 1º de março de 2027",
+      "titulo": "Dino leva ao plenário físico do STF o julgamento do adiamento da reforma tributária",
       "sinal": "neutro",
-      "resumo": "O ministro Dias Toffoli homologou o acordo entre governo e setor produtivo: a cobrança de CBS e IBS passa para 1º de março de 2027 e os tributos atuais valem por mais dois meses. A decisão descarta novas prorrogações, manda ajustar o Orçamento de 2027 e segue para o plenário do STF. O governo calcula em até R$ 11,3 bilhões o impacto fiscal do adiamento.",
-      "impacto": "Tira a incerteza operacional de janeiro para varejo, indústria e agro (AMER3, WEGE3, JBSS32, BEEF3). O custo fiscal continua por compensar no Orçamento, o que mantém prémio nos juros longos e pesa em MRVE3, CYRE3 e elétricas.",
+      "resumo": "O ministro Flávio Dino levou o julgamento para o plenário físico; o adiamento da cobrança de CBS e IBS para março de 2027, homologado por Toffoli, segue valendo. A Receita Federal e o comitê gestor do IBS publicaram cinco atos para pôr a reforma em operação. O governo calcula em até R$ 11,3 bilhões o impacto fiscal do adiamento.",
+      "impacto": "O prazo de março continua a orientar varejo, indústria e agro (AMER3, WEGE3, JBSS32, BEEF3), mas a confirmação pelo plenário fica pendente. O custo fiscal por compensar mantém prémio nos juros longos, contra MRVE3, CYRE3 e elétricas.",
       "especulacao": "",
-      "n_noticias": 10,
+      "n_noticias": 9,
       "noticias": [
+        {
+          "id": "ff8ba4571a0a",
+          "titulo": "Dino leva julgamento sobre reforma tributária ao plenário físico; adiamento de Toffoli para março de 2027 segue valendo",
+          "fonte": "G1 Economia",
+          "data": "2026-12-22",
+          "hora": "12:02",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml"
+        },
+        {
+          "id": "bff9f0fbaa27",
+          "titulo": "Receita e CGIBS publicam 5 atos para operacionalizar reforma tributária",
+          "fonte": "InfoMoney",
+          "data": "2026-12-22",
+          "hora": "11:17",
+          "link": "https://www.infomoney.com.br/economia/receita-e-cgibs-publicam-5-atos-para-operacionalizar-reforma-tributaria/"
+        },
         {
           "id": "40187fa16a29",
           "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
@@ -819,225 +823,65 @@
           "link": "https://exame.com/brasil/stf-homologa-acordo-com-governo-e-adia-inicio-da-reforma-tributaria-para-marco-de-2027/"
         },
         {
+          "id": "f3547041cb66",
+          "titulo": "Dólar abre em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar",
+          "fonte": "G1 Economia",
+          "data": "2026-12-21",
+          "hora": "12:46",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml"
+        },
+        {
           "id": "b12da47b4a7d",
           "titulo": "Reforma Tributária: adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo",
           "fonte": "G1 Economia",
           "data": "2026-12-21",
           "hora": "12:46",
           "link": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml"
-        },
-        {
-          "id": "dc53652ea4ba",
-          "titulo": "Reforma tributária: afinal, quem vai pagar mais e quem vai pagar menos imposto?",
-          "fonte": "Exame",
-          "data": "2026-12-21",
-          "hora": "08:31",
-          "link": "https://exame.com/economia/reforma-tributaria-afinal-quem-vai-pagar-mais-e-quem-vai-pagar-menos-imposto/"
-        },
-        {
-          "id": "4aa361926b65",
-          "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
-          "fonte": "G1 Economia",
-          "data": "2026-12-20",
-          "hora": "19:57",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml"
-        },
-        {
-          "id": "4e2af70cc9d9",
-          "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
-          "fonte": "G1 Economia",
-          "data": "2026-12-20",
-          "hora": "19:57",
-          "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml"
-        },
-        {
-          "id": "9880eb6bb695",
-          "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
-          "fonte": "InfoMoney",
-          "data": "2026-12-20",
-          "hora": "19:17",
-          "link": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/"
         }
       ],
       "criado_em": "2026-12-19T21:12",
-      "atualizado_em": "2026-12-21T18:04"
+      "atualizado_em": "2026-12-22T12:04"
     },
     {
-      "titulo": "Brent fecha a US$ 90,61 e o WTI a US$ 81,94, com a reserva estratégica dos EUA no mínimo histórico",
+      "titulo": "Anthropic divulga ao FT previsão de IA que se melhora sozinha, um dia após lançar novos modelos",
       "sinal": "neutro",
-      "resumo": "O Brent fechou a subir 0,66%, a US$ 90,61, e o WTI de janeiro 0,85%, a US$ 81,94; o crude acumula cerca de 7,50% desde o mínimo de dezembro. A reserva estratégica americana desceu para 259,40 milhões de barris, o nível mais baixo já registado, e autoridades dos EUA anunciaram medidas para aumentar a refinação em 40 mil barris por dia.",
-      "impacto": "Brent acima de US$ 90 sustenta a receita de PETR4 e PRIO3, e a reserva baixa reduz a capacidade dos EUA de travar novas altas. Do outro lado, petróleo caro pesa na inflação e nos juros, contra MRVE3, CYRE3 e AMER3.",
-      "especulacao": "O Goldman vê riscos para cima no primeiro semestre e o Brent na casa alta dos US$ 70 no fim de 2027; são projeções do banco.",
-      "n_noticias": 10,
+      "resumo": "A Anthropic disse ao Financial Times que trabalha com estimativas internas de sistemas capazes de criar modelos mais avançados sem intervenção humana. Na segunda-feira lançou o Claude Opus 5.6 e o Sonnet 5.6, com salvaguardas reforçadas. A ação cai perto de 2% no pré-mercado, depois de uma sessão de forte queda na estreia no Nasdaq-100.",
+      "impacto": "Canal indireto: o ritmo de investimento em data centers é o que conta para WEGE3, e a volatilidade do setor chega ao BOVA11 pelo humor global. A notícia não altera por si só nenhuma tese da carteira.",
+      "especulacao": "O prazo citado é meados de 2027. É uma previsão da própria empresa, sem verificação independente.",
+      "n_noticias": 9,
       "noticias": [
         {
-          "id": "bb61b5926436",
-          "titulo": "Crude oil settles higher at $81.67. Buyers maintain the technical advantage.",
+          "id": "004f248faf98",
+          "titulo": "European stock market open: Guileful gains in Europe as US futures come under pressure",
           "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "20:24",
-          "link": "https://investinglive.com/commodities/crude-oil-settles-higher-at-81-67-buyers-maintain-the-technical-advantage/"
+          "data": "2026-12-22",
+          "hora": "08:29",
+          "link": "https://investinglive.com/stocks/european-stock-market-open-guileful-gains-in-europe-as-us-futures-come-under-pressure/"
         },
         {
-          "id": "cc8226cf5b85",
-          "titulo": "Brent crude futures settle at $90.61/bbl, up 59 cents, 0.66%.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "19:43",
-          "link": "https://www.financialjuice.com/News/9903583/Brent-crude-futures-settle-at-9061bbl-up-59-cents-066.aspx?xy=rss"
-        },
-        {
-          "id": "64d6a504f46e",
-          "titulo": "US Officials: The US moves to boost refining by 40,000 barrels per day.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "19:43",
-          "link": "https://www.financialjuice.com/News/9903582/US-Officials-The-US-moves-to-boost-refining-by-40000-barrels-per-day.aspx?xy=rss"
-        },
-        {
-          "id": "4dab26bdb357",
-          "titulo": "NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "19:31",
-          "link": "https://www.financialjuice.com/News/9903573/NYMEX-WTI-crude-January-futures-settle-at-8194-a-barrel-up-69-cents-085.aspx?xy=rss"
-        },
-        {
-          "id": "c0d448a99da1",
-          "titulo": "NYMEX diesel January futures settle at $3.3242 a gallon",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "19:31",
-          "link": "https://www.financialjuice.com/News/9903574/NYMEX-diesel-January-futures-settle-at-33242-a-gallon.aspx?xy=rss"
-        },
-        {
-          "id": "72ec832315ea",
-          "titulo": "NYMEX gasoline January futures settle at $2.4704 a gallon",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "19:31",
-          "link": "https://www.financialjuice.com/News/9903575/NYMEX-gasoline-January-futures-settle-at-24704-a-gallon.aspx?xy=rss"
-        },
-        {
-          "id": "e347fd1bef52",
-          "titulo": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "15:41",
-          "link": "https://www.financialjuice.com/News/9903359/Stocks-of-Crude-oil-in-the-US-Strategic-Petroleum-Reserve-fell-to-2594-mln-barrels-last-week-the-lowest-level-on-record.aspx?xy=rss"
-        },
-        {
-          "id": "536629788047",
-          "titulo": "Opep enfraqueceu em 2026, mas o mundo não deveria querer seu fim",
-          "fonte": "InfoMoney",
-          "data": "2026-12-21",
-          "hora": "12:31",
-          "link": "https://www.infomoney.com.br/economia/opep-enfraqueceu-em-2026-mas-o-mundo-nao-deveria-querer-seu-fim/"
-        },
-        {
-          "id": "91e2a0db606c",
-          "titulo": "Goldman Sachs: Oil - FJElite",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "09:57",
-          "link": "https://www.financialjuice.com/News/9902985/Goldman-Sachs-Oil---FJElite.aspx?xy=rss"
-        },
-        {
-          "id": "d9c7c9b2000d",
-          "titulo": "Oil's $30 slide may have gone too far as Goldman sees risks skewed higher into 2027",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "02:08",
-          "link": "https://investinglive.com/commodities/oil-s-30-slide-may-have-gone-too-far-as-goldman-sees-risks-skewed-higher-into-2027/"
-        }
-      ],
-      "criado_em": "2026-12-21T12:48",
-      "atualizado_em": "2026-12-21T21:05"
-    },
-    {
-      "titulo": "Bitcoin cai para US$ 44,8 mil e descola das bolsas; índice de medo cripto marca 14",
-      "sinal": "risk_off",
-      "resumo": "O Bitcoin negociava perto de US$ 44.783 ao fim da tarde, 5,60% abaixo do máximo de fim de semana de US$ 47.444, a cair enquanto as bolsas sobem e o dólar recua. O índice Fear & Greed de cripto está em 14 (medo extremo). A Strategy comprou 1.500 bitcoins por US$ 68,30 milhões na semana até 20 de dezembro, e o CEO da Coinbase disse que a maioria dos tokens é \"barulho e especulação\".",
-      "impacto": "Pressão sobre BTC e, com mais beta, sobre ETH e SOL. A fala da Coinbase desfavorece os tokens menores. Sem canal direto para as ações da carteira.",
-      "especulacao": "",
-      "n_noticias": 8,
-      "noticias": [
-        {
-          "id": "028ba2025d35",
-          "titulo": "Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "19:47",
-          "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-weekend-rally-fails-as-sellers-take-back-control-below-the-100-and-200-hour-mas/"
-        },
-        {
-          "id": "df8aac00bb1b",
-          "titulo": "Coinbase CEO says most crypto tokens are ‘noise and speculation’",
-          "fonte": "MarketWatch",
-          "data": "2026-12-21",
-          "hora": "17:07",
-          "link": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc?mod=mw_rss_topstories"
-        },
-        {
-          "id": "628e4ddb9adf",
-          "titulo": "Crypto Fear & Greed Index: 14/100 - Extreme Fear",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "15:17",
-          "link": "https://www.financialjuice.com/News/9903340/Crypto-Fear--Greed-Index-14100---Extreme-Fear.aspx?xy=rss"
-        },
-        {
-          "id": "4af4bf82e8e9",
-          "titulo": "CEO da Coinbase diz que maioria das criptomoedas são 'barulho e especulação'",
+          "id": "e9b850b0aa8c",
+          "titulo": "Anthropic prevê IA capaz de melhorar a si mesma em meados de 2027",
           "fonte": "Exame",
-          "data": "2026-12-21",
-          "hora": "14:34",
-          "link": "https://exame.com/future-of-money/ceo-da-coinbase-diz-que-maioria-das-criptomoedas-sao-barulho-e-especulacao/"
+          "data": "2026-12-22",
+          "hora": "06:21",
+          "link": "https://exame.com/inteligencia-artificial/anthropic-preve-ia-capaz-de-melhorar-a-si-mesma-em-meados-de-2027/"
         },
         {
-          "id": "8d170d169aa8",
-          "titulo": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "13:13",
-          "link": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/"
-        },
-        {
-          "id": "f57ef5d2b81b",
-          "titulo": "BitGo: Plans to introduce automated migration in Q1 2027 to help clients move bitcoin away from addresses with exposed public keys",
+          "id": "8a94f1d4a143",
+          "titulo": "Anthropic: systems to self-build and upgrade without human input in next six months - FT",
           "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "13:04",
-          "link": "https://www.financialjuice.com/News/9903176/BitGo-Plans-to-introduce-automated-migration-in-Q1-2027-to-help-clients-move-bitcoin-away-from-addresses-with-exposed-public-keys.aspx?xy=rss"
+          "data": "2026-12-22",
+          "hora": "05:02",
+          "link": "https://www.financialjuice.com/News/9904125/Anthropic-systems-to-self-build-and-upgrade-without-human-input-in-next-six-months---FT.aspx?xy=rss"
         },
         {
-          "id": "cba552ea1900",
-          "titulo": "Strategy buys 1,500 bitcoin for aggregate purchase price $68.3m.",
+          "id": "3751d0844a7e",
+          "titulo": "Anthropic anticipates self-improving AI by next summer: FT",
           "fonte": "FinancialJuice",
-          "data": "2026-12-21",
-          "hora": "13:01",
-          "link": "https://www.financialjuice.com/News/9903166/Strategy-buys-1500-bitcoin-for-aggregate-purchase-price-683m.aspx?xy=rss"
+          "data": "2026-12-22",
+          "hora": "05:01",
+          "link": "https://www.financialjuice.com/News/9904124/Anthropic-anticipates-self-improving-AI-by-next-summer-FT.aspx?xy=rss"
         },
-        {
-          "id": "38743aaac7e6",
-          "titulo": "Arthur Hayes diz que o pânico da computação quântica no Bitcoin é exagerado",
-          "fonte": "Exame",
-          "data": "2026-12-21",
-          "hora": "09:30",
-          "link": "https://exame.com/future-of-money/por-que-o-panico-da-computacao-quantica-no-bitcoin-e-exagerado-segundo-arthur-hayes/"
-        }
-      ],
-      "criado_em": "2026-12-21T18:04",
-      "atualizado_em": "2026-12-21T21:05"
-    },
-    {
-      "titulo": "Anthropic lança Claude Opus e Sonnet 5.6 no dia em que a ação cai na estreia no Nasdaq-100",
-      "sinal": "risk_off",
-      "resumo": "A Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6, com salvaguardas reforçadas contra uso indevido, e fixou o Sonnet 5.6 em US$ 2 por milhão de tokens de entrada e US$ 10 de saída. No mesmo dia, a ação caminhava para a pior sessão desde o IPO e voltou a valer menos de US$ 2 trilhões, na entrada no Nasdaq-100 e depois de uma alta de 12,78% na sexta-feira.",
-      "impacto": "Pesa no Nasdaq e no apetite por tecnologia, com contágio limitado ao BOVA11 enquanto o S&P 500 sobe. Para a WEGE3, o que conta é o ritmo de investimento em data centers, que esta queda não altera por si só.",
-      "especulacao": "Um analista da ForexLive defende que o Skydive, da OpenAI, reforça a procura por data centers, e um autor do Seeking Alpha diz estar a comprar a ação para a próxima fase de crescimento; são opiniões, sem número a confirmá-las.",
-      "n_noticias": 8,
-      "noticias": [
         {
           "id": "8457f90e3d06",
           "titulo": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6; implements stronger safeguards on both to prevent misuse or accelerating AI progress beyond human control. $ANT",
@@ -1077,95 +921,187 @@
           "data": "2026-12-21",
           "hora": "15:33",
           "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
-        },
-        {
-          "id": "83fe6e849063",
-          "titulo": "OpenAI's Skydive is sparking a re-think on AI demand",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "14:44",
-          "link": "https://investinglive.com/news/openai-s-skydive-is-sparking-a-re-think-on-ai-demand/"
-        },
-        {
-          "id": "613113f5b161",
-          "titulo": "Dona do Claude estreia no Nasdaq-100 com ações mais de 80% acima do preço do IPO",
-          "fonte": "Exame",
-          "data": "2026-12-21",
-          "hora": "08:27",
-          "link": "https://exame.com/invest/mercados/anthropic-nasdaq-100-acoes-ipo/"
-        },
-        {
-          "id": "d5fc5956d34b",
-          "titulo": "Anthropic joins Nasdaq-100 after doubling in 4 weeks, now above the median target",
-          "fonte": "ForexLive",
-          "data": "2026-12-21",
-          "hora": "00:58",
-          "link": "https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target/"
         }
       ],
       "criado_em": "2026-12-21T18:04",
-      "atualizado_em": "2026-12-21T21:05"
+      "atualizado_em": "2026-12-22T12:04"
     },
     {
-      "titulo": "Minério de ferro na mínima de mais de quatro anos e China mantém os juros",
-      "sinal": "risk_off",
-      "resumo": "O contrato mais negociado em Dalian fechou em queda de 1,68%, a 614,5 iuanes por tonelada, a mínima em mais de quatro anos, com o aumento dos estoques. A China manteve a LPR de 1 ano em 3,00% e a de 5 anos em 3,50% pelo 19.º mês seguido.",
-      "impacto": "Pressão sobre a receita de VALE3 e sobre a mineração da CSNA3. Mesmo assim, VALE3 subia 0,87% pelas 15h, a R$ 55,50, com o mercado local em alta. Para GGBR4 e USIM5 o minério barato alivia custos, mas aponta para procura chinesa fraca por aço.",
+      "titulo": "Ibovespa fecha em alta de 1,41%, aos 167.388 pontos, e a confiança do consumidor melhora",
+      "sinal": "risk_on",
+      "resumo": "O Ibovespa fechou segunda-feira aos 167.388 pontos, com as taxas longas dos DIs em queda e o dólar estável. Nesta manhã, a confiança do consumidor subiu 0,5 ponto em dezembro, para 84,0 pontos, mas termina o ano 5,1 pontos mais fraca. No Focus, o dólar para o fim de dezembro foi elevado a R$ 5,68.",
+      "impacto": "A queda dos juros longos alivia MRVE3, CYRE3 e as elétricas. A situação atual das famílias piorou 0,8 ponto, o que limita a leitura positiva para AMER3. O dólar firme ajuda a receita de SUZB3, KLBN11, JBSS32, BEEF3 e WEGE3.",
       "especulacao": "",
-      "n_noticias": 5,
+      "n_noticias": 8,
       "noticias": [
         {
-          "id": "229eeb76ba7f",
-          "titulo": "Minério de ferro atinge mínima em mais de quatro anos com aumento de estoques",
+          "id": "a87a81a12d40",
+          "titulo": "Confiança do consumidor melhora em dezembro, mas fecha ano 5,1 pontos mais fraca",
+          "fonte": "InfoMoney",
+          "data": "2026-12-22",
+          "hora": "11:35",
+          "link": "https://www.infomoney.com.br/economia/confianca-do-consumidor-melhora-em-dezembro-mas-fecha-ano-51-pontos-mais-fraca/"
+        },
+        {
+          "id": "e4074e513652",
+          "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+          "fonte": "InfoMoney",
+          "data": "2026-12-22",
+          "hora": "11:31",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/"
+        },
+        {
+          "id": "7c028e7e59fe",
+          "titulo": "Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez",
           "fonte": "InfoMoney",
           "data": "2026-12-21",
-          "hora": "12:32",
-          "link": "https://www.infomoney.com.br/mercados/minerio-de-ferro-atinge-minima-em-mais-de-quatro-anos-com-aumento-de-estoques/"
+          "hora": "20:42",
+          "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/"
         },
         {
-          "id": "99c7ae5a2f4d",
-          "titulo": "China holds lending rates for 19th month, but the overnight rate is now the one to watch",
-          "fonte": "ForexLive",
+          "id": "a0798e2481f9",
+          "titulo": "Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão",
+          "fonte": "InfoMoney",
           "data": "2026-12-21",
-          "hora": "01:30",
-          "link": "https://investinglive.com/central-banks/china-holds-lending-rates-for-19th-month-but-the-overnight-rate-is-now-the-one-to-watch/"
+          "hora": "20:10",
+          "link": "https://www.infomoney.com.br/economia/balanca-comercial-3a-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao/"
         },
         {
-          "id": "d5204a941594",
-          "titulo": "China cbank injects 396 billion yuan via overnight reverse repos at 1.25%: statement",
-          "fonte": "FinancialJuice",
+          "id": "b2e9f274fa30",
+          "titulo": "Taxas longas dos DIs caem de olho em pesquisa Focus",
+          "fonte": "InfoMoney",
           "data": "2026-12-21",
-          "hora": "01:22",
-          "link": "https://www.financialjuice.com/News/9902535/China-cbank-injects-396-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx?xy=rss"
+          "hora": "20:06",
+          "link": "https://www.infomoney.com.br/mercados/taxas-longas-dos-dis-caem-de-olho-em-pesquisa-focus/"
         },
         {
-          "id": "2bfbb019796e",
-          "titulo": "PBoC Interest Rate 5 Yr Actual 3.50% (Forecast 3.5%, Previous 3.50%)",
-          "fonte": "FinancialJuice",
+          "id": "24ec135e5d6f",
+          "titulo": "Boletim Focus: mercado reduz projeção do PIB de 2026 de 1,70% para 1,69%",
+          "fonte": "G1 Economia",
           "data": "2026-12-21",
-          "hora": "01:00",
-          "link": "https://www.financialjuice.com/News/9902519/PBoC-Interest-Rate-5-Yr-Actual-350-Forecast-35-Previous-350.aspx?xy=rss"
+          "hora": "18:02",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml"
         },
         {
-          "id": "49dc50352cfb",
-          "titulo": "PBoC Interest Rate 1 Yr Actual 3.00% (Forecast 3%, Previous 3.00%)",
-          "fonte": "FinancialJuice",
+          "id": "3772500f3882",
+          "titulo": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
+          "fonte": "G1 Economia",
           "data": "2026-12-21",
-          "hora": "01:00",
-          "link": "https://www.financialjuice.com/News/9902518/PBoC-Interest-Rate-1-Yr-Actual-300-Forecast-3-Previous-300.aspx?xy=rss"
+          "hora": "18:02",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml"
+        },
+        {
+          "id": "ab35ddc5a05b",
+          "titulo": "Ibovespa sobe 1,64% e se aproxima dos 168 mil pontos",
+          "fonte": "Exame",
+          "data": "2026-12-21",
+          "hora": "17:24",
+          "link": "https://exame.com/invest/mercados/ibovespa-sobe-164-e-se-aproxima-dos-168-mil-pontos/"
         }
       ],
       "criado_em": "2026-12-21T12:48",
-      "atualizado_em": "2026-12-21T12:48"
+      "atualizado_em": "2026-12-22T12:04"
     },
     {
-      "titulo": "Casas Bahia tem prejuízo de quase R$ 4,5 bilhões no 3º trimestre",
-      "sinal": "neutro",
-      "resumo": "A Casas Bahia, em recuperação judicial, teve prejuízo de quase R$ 4,5 bilhões no 3º trimestre de 2026. A XP calcula que a crise da varejista deixa R$ 7,5 bilhões em vendas em disputa entre concorrentes.",
-      "impacto": "Leitura mista para AMER3: há vendas de um concorrente em disputa, mas o caso mantém fornecedores e bancos cautelosos com o varejo. Para BBDC4 e BBAS3, o ponto a seguir são as provisões ligadas à varejista.",
-      "especulacao": "No cenário da XP, o Magalu pode ganhar mais de R$ 2 bilhões em vendas anuais; é uma projeção.",
-      "n_noticias": 3,
+      "titulo": "Bitcoin fica perto de US$ 45 mil depois de saídas de US$ 900 milhões dos ETFs",
+      "sinal": "risk_off",
+      "resumo": "O Bitcoin negocia perto de US$ 45,2 mil e o ether em torno de US$ 1.480. Os ETFs à vista dos EUA perderam cerca de US$ 900 milhões na semana passada. A Strategy captou US$ 629,5 milhões em ações, mas só usou 11% para comprar bitcoins, e a sul-coreana Bitmax vai vender todos os seus 551,5.",
+      "impacto": "Pressão sobre BTC e, com mais beta, sobre ETH e SOL: a procura institucional e a das empresas estão mais fracas ao mesmo tempo. Sem canal direto para as ações da carteira.",
+      "especulacao": "",
+      "n_noticias": 7,
       "noticias": [
+        {
+          "id": "184b660ade05",
+          "titulo": "Bitmax jumps 30% on plan to sell all its bitcoin and buy a fuel cell business",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "03:32",
+          "link": "https://investinglive.com/cryptocurrency/bitmax-jumps-30-on-plan-to-sell-all-its-bitcoin-and-buy-a-fuel-cell-business/"
+        },
+        {
+          "id": "8ec39de1677a",
+          "titulo": "Strategy raised $630 million selling MSTR shares, but only 11% went into bitcoin",
+          "fonte": "ForexLive",
+          "data": "2026-12-22",
+          "hora": "00:56",
+          "link": "https://investinglive.com/cryptocurrency/strategy-raised-630-million-selling-mstr-shares-but-only-11-went-into-bitcoin/"
+        },
+        {
+          "id": "028ba2025d35",
+          "titulo": "Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs",
+          "fonte": "ForexLive",
+          "data": "2026-12-21",
+          "hora": "19:47",
+          "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-weekend-rally-fails-as-sellers-take-back-control-below-the-100-and-200-hour-mas/"
+        },
+        {
+          "id": "df8aac00bb1b",
+          "titulo": "Coinbase CEO says most crypto tokens are ‘noise and speculation’",
+          "fonte": "MarketWatch",
+          "data": "2026-12-21",
+          "hora": "17:07",
+          "link": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc?mod=mw_rss_topstories"
+        },
+        {
+          "id": "628e4ddb9adf",
+          "titulo": "Crypto Fear & Greed Index: 14/100 - Extreme Fear",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "15:17",
+          "link": "https://www.financialjuice.com/News/9903340/Crypto-Fear--Greed-Index-14100---Extreme-Fear.aspx?xy=rss"
+        },
+        {
+          "id": "4af4bf82e8e9",
+          "titulo": "CEO da Coinbase diz que maioria das criptomoedas são 'barulho e especulação'",
+          "fonte": "Exame",
+          "data": "2026-12-21",
+          "hora": "14:34",
+          "link": "https://exame.com/future-of-money/ceo-da-coinbase-diz-que-maioria-das-criptomoedas-sao-barulho-e-especulacao/"
+        },
+        {
+          "id": "cba552ea1900",
+          "titulo": "Strategy buys 1,500 bitcoin for aggregate purchase price $68.3m.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-21",
+          "hora": "13:01",
+          "link": "https://www.financialjuice.com/News/9903166/Strategy-buys-1500-bitcoin-for-aggregate-purchase-price-683m.aspx?xy=rss"
+        }
+      ],
+      "criado_em": "2026-12-21T18:04",
+      "atualizado_em": "2026-12-22T12:04"
+    },
+    {
+      "titulo": "Casas Bahia apresenta plano de recuperação judicial que converte dívida em ações",
+      "sinal": "neutro",
+      "resumo": "O plano para renegociar R$ 15,5 bilhões prevê debêntures conversíveis, que podem tornar credores em sócios. Ainda será negociado e depende dos credores, em assembleia sem data, e da Justiça. A varejista teve prejuízo de quase R$ 4,5 bilhões no 3º trimestre.",
+      "impacto": "Leitura mista para AMER3: há vendas de um concorrente em disputa, mas o caso mantém fornecedores e bancos cautelosos com o varejo. Para os bancos da carteira, o ponto a seguir são as provisões ligadas ao setor.",
+      "especulacao": "A XP calcula que a crise deixa R$ 7,5 bilhões em vendas em disputa entre concorrentes; é uma estimativa da casa.",
+      "n_noticias": 6,
+      "noticias": [
+        {
+          "id": "6f47f9ff54c0",
+          "titulo": "Casas Bahia, Cemig, PetroRecôncavo, Axia, Isa e mais ações para acompanhar hoje",
+          "fonte": "InfoMoney",
+          "data": "2026-12-22",
+          "hora": "11:23",
+          "link": "https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/"
+        },
+        {
+          "id": "571e288da811",
+          "titulo": "Casas Bahia apresenta plano de recuperação judicial para reestruturar dívidas",
+          "fonte": "InfoMoney",
+          "data": "2026-12-22",
+          "hora": "11:17",
+          "link": "https://www.infomoney.com.br/mercados/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-reestruturar-dividas/"
+        },
+        {
+          "id": "6f0ac8586cb9",
+          "titulo": "Casas Bahia quer transformar credores em sócios para renegociar dívida de R$ 15,5 bilhões",
+          "fonte": "Exame",
+          "data": "2026-12-22",
+          "hora": "08:51",
+          "link": "https://exame.com/invest/mercados/casas-bahia-plano-recuperacao-judicial-credores-acoes/"
+        },
         {
           "id": "337af6611e09",
           "titulo": "Casas Bahia tem prejuízo de quase R$ 4,5 bilhões no 3º trimestre de 2026",
@@ -1192,7 +1128,35 @@
         }
       ],
       "criado_em": "2026-12-21T18:04",
-      "atualizado_em": "2026-12-21T18:04"
+      "atualizado_em": "2026-12-22T12:04"
+    },
+    {
+      "titulo": "Senadores pedem reação do governo ao veto da União Europeia à carne brasileira",
+      "sinal": "neutro",
+      "resumo": "Doze senadores pediram, em ofício à Casa Civil, que o Brasil acione o acordo Mercosul-UE e avalie aplicar a Lei da Reciprocidade Econômica. O presidente do Senado, Davi Alcolumbre, chamou a restrição de injustificável.",
+      "impacto": "O caso mais sensível é BEEF3: a União Europeia pesou 10% das exportações em doze meses. É pressão política, sem mudança no veto em vigor desde setembro. Para JBSS32, a diversificação geográfica reduz o efeito.",
+      "especulacao": "",
+      "n_noticias": 2,
+      "noticias": [
+        {
+          "id": "7f321257a82f",
+          "titulo": "Presidente do Senado chama restrição da UE à carne brasileira de 'injustificável' e defende reação",
+          "fonte": "G1 Economia",
+          "data": "2026-12-22",
+          "hora": "12:02",
+          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml"
+        },
+        {
+          "id": "f9675a009c8a",
+          "titulo": "Alcolumbre cobra reação do governo ao veto da UE à carne brasileira",
+          "fonte": "Exame",
+          "data": "2026-12-22",
+          "hora": "06:29",
+          "link": "https://exame.com/agro/alcolumbre-veto-ue-carne-brasileira/"
+        }
+      ],
+      "criado_em": "2026-12-22T12:04",
+      "atualizado_em": "2026-12-22T12:04"
     }
   ]
 }
