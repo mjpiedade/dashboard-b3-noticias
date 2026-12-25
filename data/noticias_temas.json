@@ -1,15 +1,259 @@
 {
-  "atualizado_em": "2026-12-23T22:12",
-  "total_feed": 460,
+  "atualizado_em": "2026-12-25T12:26",
+  "total_feed": 233,
   "temas": [
     {
-      "titulo": "EUA e China prorrogam a trégua comercial até 10 de julho de 2027; lei dos chips segue por assinar",
-      "sinal": "risk_on",
-      "resumo": "Bessent anunciou a extensão de seis meses do acordo de Busan, que expirava a 10 de janeiro. Trump disse que a China aceitou comprar mais produtos agrícolas. Sobre a lei que aperta a exportação de chips, respondeu “vamos ver”; tem até 1º de janeiro para decidir.",
-      "impacto": "Retira por seis meses o risco de novas tarifas entre os dois países: apoio à procura chinesa por minério e celulose (VALE3, SUZB3, KLBN11). Mais compras agrícolas dos EUA pela China podem competir com a exportação brasileira. A lei dos chips continua a ser o ponto de fricção.",
-      "especulacao": "A Reuters relata, com base em fontes e sem confirmação oficial, que a China estuda limitar ou proibir a exportação de terras raras se a lei dos chips avançar.",
-      "n_noticias": 26,
+      "titulo": "Inflação de Tóquio passa de 3% pela primeira vez desde junho de 2025, e Japão aprova orçamento recorde",
+      "sinal": "risk_off",
+      "resumo": "O núcleo da inflação ao consumidor de Tóquio subiu para 3,1% em 12 meses em dezembro, de 2,9% em novembro e abaixo dos 3,2% esperados; o índice cheio também ficou em 3,1%. O gabinete aprovou um orçamento recorde de ¥151,7 trilhões para o ano fiscal de 2027. O Banco do Japão subiu o juro para 1,50% em 18 de dezembro, e Ueda disse na quinta-feira que as altas continuam conforme a economia e os preços.",
+      "impacto": "Juro japonês a subir encarece o financiamento em iene das aplicações em países de juro alto, como o Brasil: risco para o real e para o fluxo estrangeiro no BOVA11. O núcleo abaixo do esperado reduz a urgência de uma nova alta.",
+      "especulacao": "Muitos analistas não esperam mudança na reunião de 21 e 22 de janeiro, segundo o investingLive.",
+      "n_noticias": 19,
       "noticias": [
+        {
+          "id": "c2963b03fc8f",
+          "titulo": "Japan finmin Katayama: uncertain if government will maintain new debt issuance near 40 trillion yen in FY2028",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "02:07",
+          "link": "https://www.financialjuice.com/News/9907845/Japan-finmin-Katayama-uncertain-if-government-will-maintain-new-debt-issuance-near-40-trillion-yen-in-FY2028.aspx?xy=rss"
+        },
+        {
+          "id": "f064b1b31b42",
+          "titulo": "Japan finmin Katayama: we plan to proceed with Japan's version of doge expenditure review",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "02:02",
+          "link": "https://www.financialjuice.com/News/9907844/Japan-finmin-Katayama-we-plan-to-proceed-with-Japans-version-of-doge-expenditure-review.aspx?xy=rss"
+        },
+        {
+          "id": "1ca5838044d1",
+          "titulo": "Japan finmin katayama: hopes expanded jgb lineup for retail investors will broaden investor base",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "01:55",
+          "link": "https://www.financialjuice.com/News/9907775/Japan-finmin-katayama-hopes-expanded-jgb-lineup-for-retail-investors-will-broaden-investor-base.aspx?xy=rss"
+        },
+        {
+          "id": "e3cce3347762",
+          "titulo": "Japan finance minister Katayama: FY2027 budget balances investment for economic growth and fiscal sustainability",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "01:51",
+          "link": "https://www.financialjuice.com/News/9907774/Japan-finance-minister-Katayama-FY2027-budget-balances-investment-for-economic-growth-and-fiscal-sustainability.aspx?xy=rss"
+        },
+        {
+          "id": "3d99949d072f",
+          "titulo": "Japan cabinet approves record ¥151.7 trillion budget for fiscal 2027",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "00:18",
+          "link": "https://www.financialjuice.com/News/9907757/Japan-cabinet-approves-record-1517-trillion-budget-for-fiscal-2027.aspx?xy=rss"
+        },
+        {
+          "id": "78f939e6ce48",
+          "titulo": "Tokyo overall consumer prices rise by more than 3% for first time since June 2025",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "00:08",
+          "link": "https://www.financialjuice.com/News/9907754/Tokyo-overall-consumer-prices-rise-by-more-than-3-for-first-time-since-June-2025.aspx?xy=rss"
+        },
+        {
+          "id": "34311f8af6dd",
+          "titulo": "Tokyo core inflation tops 3% in December but falls just short of forecast",
+          "fonte": "ForexLive",
+          "data": "2026-12-24",
+          "hora": "23:34",
+          "link": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
+        },
+        {
+          "id": "8a51612bdd13",
+          "titulo": "Tokyo core CPI climbs over 3% for first time since June 2025",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:31",
+          "link": "https://www.financialjuice.com/News/9907750/Tokyo-core-CPI-climbs-over-3-for-first-time-since-June-2025.aspx?xy=rss"
+        },
+        {
+          "id": "cc6843e481ac",
+          "titulo": "Japanese Unemployment Rate Actual 2.5% (Forecast 2.4%, Previous 2.4%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907749/Japanese-Unemployment-Rate-Actual-25-Forecast-24-Previous-24.aspx?xy=rss"
+        },
+        {
+          "id": "a8314e8cc509",
+          "titulo": "Tokyo area December CPI excluding fresh food, energy prices rises 2.6% yr/yr: govt",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907748/Tokyo-area-December-CPI-excluding-fresh-food-energy-prices-rises-26-yryr-govt.aspx?xy=rss"
+        },
+        {
+          "id": "e71a0da638a5",
+          "titulo": "Tokyo area December overall CPI rises 3.1% year on year: govt",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907747/Tokyo-area-December-overall-CPI-rises-31-year-on-year-govt.aspx?xy=rss"
+        },
+        {
+          "id": "9f635a6c016a",
+          "titulo": "Japan Nov seasonally adjusted unemployment rate 2.5%: govt (Poll: 2.4%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907746/Japan-Nov-seasonally-adjusted-unemployment-rate-25-govt-Poll-24.aspx?xy=rss"
+        },
+        {
+          "id": "0a59e0e3ce1b",
+          "titulo": "Tokyo area December core CPI rises 3.1% yr/yr, govt: Poll forecast 3.2%",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907745/Tokyo-area-December-core-CPI-rises-31-yryr-govt-Poll-forecast-32.aspx?xy=rss"
+        },
+        {
+          "id": "a2c15b523736",
+          "titulo": "Japan Nov jobs-applicants ratio rises to 1.20 from 1.19 in Oct: govt",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907744/Japan-Nov-jobs-applicants-ratio-rises-to-120-from-119-in-Oct-govt.aspx?xy=rss"
+        },
+        {
+          "id": "3751f0f719f6",
+          "titulo": "Tokyo CPI Overall Actual 3.1% (Forecast 3.1%, Previous 2.8%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907743/Tokyo-CPI-Overall-Actual-31-Forecast-31-Previous-28.aspx?xy=rss"
+        },
+        {
+          "id": "b9c398b6345a",
+          "titulo": "Tokyo Core CPI YoY Actual 3.1% (Forecast 3.2%, Previous 2.9%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907742/Tokyo-Core-CPI-YoY-Actual-31-Forecast-32-Previous-29.aspx?xy=rss"
+        },
+        {
+          "id": "c0686a43864d",
+          "titulo": "Japanese Jobs/Applicants Ratio Actual 1.2 (Forecast 1.19, Previous 1.19)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "23:30",
+          "link": "https://www.financialjuice.com/News/9907741/Japanese-JobsApplicants-Ratio-Actual-12-Forecast-119-Previous-119.aspx?xy=rss"
+        },
+        {
+          "id": "ff6177863680",
+          "titulo": "Japan is open on 25 December 2026, Tokyo CPI data is due",
+          "fonte": "ForexLive",
+          "data": "2026-12-24",
+          "hora": "21:24",
+          "link": "https://investinglive.com/central-banks/japan-is-open-on-25-december-2026-tokyo-cpi-data-is-due/"
+        },
+        {
+          "id": "24e4f1f0e09d",
+          "titulo": "BOJ Gov. Ueda says AI is now a key factor in how fast the BOJ raises rates",
+          "fonte": "ForexLive",
+          "data": "2026-12-24",
+          "hora": "03:57",
+          "link": "https://investinglive.com/central-banks/boj-gov-ueda-says-ai-is-now-a-key-factor-in-how-fast-the-boj-raises-rates/"
+        }
+      ],
+      "criado_em": "2026-12-25T12:26",
+      "atualizado_em": "2026-12-25T12:26"
+    },
+    {
+      "titulo": "China promete contramedidas à lei dos chips que Trump diz que vai sancionar",
+      "sinal": "risk_off",
+      "resumo": "O Ministério do Comércio da China declarou nesta sexta-feira que se opõe firmemente à lei americana de controle de exportações e prometeu contramedidas decididas. Trump disse à NBC, na quinta-feira, que vai sancionar o texto, aprovado por unanimidade no Congresso, que restringe a venda à China dos chips de IA mais avançados. O atrito surge dias depois de os dois países prorrogarem a trégua comercial até 10 de julho de 2027.",
+      "impacto": "Uma retaliação chinesa pesaria sobre o apetite por emergentes e sobre o câmbio, com VALE3 e as siderúrgicas (CSNA3, GGBR4, USIM5) expostas pela via da China. A trégua ainda em vigor limita o dano ao comércio de bens.",
+      "especulacao": "A imprensa relata que a China estuda restringir as vendas de terras raras em resposta; Pequim não anunciou nenhuma medida concreta.",
+      "n_noticias": 12,
+      "noticias": [
+        {
+          "id": "93bc825069b0",
+          "titulo": "China commerce ministry: U.S. should assume full responsibility for effects of export control laws",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "11:53",
+          "link": "https://www.financialjuice.com/News/9907991/China-commerce-ministry-US-should-assume-full-responsibility-for-effects-of-export-control-laws.aspx?xy=rss"
+        },
+        {
+          "id": "f66fa54d13d2",
+          "titulo": "China commerce ministry: U.S. law would trigger major disruptions and turmoil in global supply chains",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "11:52",
+          "link": "https://www.financialjuice.com/News/9907990/China-commerce-ministry-US-law-would-trigger-major-disruptions-and-turmoil-in-global-supply-chains.aspx?xy=rss"
+        },
+        {
+          "id": "85876b976c26",
+          "titulo": "China commerce ministry: strongly opposes U.S. 2026 export control modernization act, vows decisive countermeasures",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "11:52",
+          "link": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss"
+        },
+        {
+          "id": "fbd39b3bcdec",
+          "titulo": "China foreign ministry on Trump planning to sign chip bill into law: urges US not to enact legislation or China will firmly respond",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "07:08",
+          "link": "https://www.financialjuice.com/News/9907910/China-foreign-ministry-on-Trump-planning-to-sign-chip-bill-into-law-urges-US-not-to-enact-legislation-or-China-will-firmly-respond.aspx?xy=rss"
+        },
+        {
+          "id": "9be91a82eb56",
+          "titulo": "China foreign ministry: urges US to stop politicising and weaponising economic, trade, scientific and technological issues over Trump chip bill plan",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "07:08",
+          "link": "https://www.financialjuice.com/News/9907909/China-foreign-ministry-urges-US-to-stop-politicising-and-weaponising-economic-trade-scientific-and-technological-issues-over-Trump-chip-bill-plan.aspx?xy=rss"
+        },
+        {
+          "id": "17e079ab46b9",
+          "titulo": "China foreign ministry: no one benefits from Trump signing chip bill into law, even US",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "07:07",
+          "link": "https://www.financialjuice.com/News/9907908/China-foreign-ministry-no-one-benefits-from-Trump-signing-chip-bill-into-law-even-US.aspx?xy=rss"
+        },
+        {
+          "id": "84a3758ad47a",
+          "titulo": "China repeats call for US to stop 'politicizing and weaponizing' trade and tech issues and halt the legislation process - Chinese Embassy in Washington",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "19:54",
+          "link": "https://www.financialjuice.com/News/9907691/China-repeats-call-for-US-to-stop-politicizing-and-weaponizing-trade-and-tech-issues-and-halt-the-legislation-process---Chinese-Embassy-in-Washington.aspx?xy=rss"
+        },
+        {
+          "id": "835251bd2dc0",
+          "titulo": "Trump says he will sign sweeping chip export controls. US stocks move lower",
+          "fonte": "ForexLive",
+          "data": "2026-12-24",
+          "hora": "17:58",
+          "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/"
+        },
+        {
+          "id": "55cc5dae2080",
+          "titulo": "Trump diz que sancionará lei que restringe venda de chips de IA à China",
+          "fonte": "Exame",
+          "data": "2026-12-24",
+          "hora": "17:24",
+          "link": "https://exame.com/mundo/trump-diz-que-sancionara-lei-que-restringe-venda-de-chips-de-ia-a-china/"
+        },
+        {
+          "id": "ee52dd7a3124",
+          "titulo": "US and China agree to extend trade truce by six months",
+          "fonte": "BBC Business",
+          "data": "2026-12-24",
+          "hora": "14:25",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "id": "c807a6786a56",
           "titulo": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
@@ -25,1406 +269,394 @@
           "data": "2026-12-23",
           "hora": "22:03",
           "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-        },
-        {
-          "id": "112349c63e7e",
-          "titulo": "Bessent anuncia que EUA e China concordaram em estender trégua comercial de Busan",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "21:53",
-          "link": "https://www.infomoney.com.br/politica/bessent-anuncia-que-eua-e-china-concordaram-em-estender-tregua-comercial-de-busan/"
-        },
-        {
-          "id": "28251670f92c",
-          "titulo": "Trump: We'll be exporting chips at a little lower level",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "21:45",
-          "link": "https://www.financialjuice.com/News/9906633/Trump-Well-be-exporting-chips-at-a-little-lower-level.aspx?xy=rss"
-        },
-        {
-          "id": "35c24eec826c",
-          "titulo": "Trump: Both sides will avoid further escalation during six-month US-China trade truce extension.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "21:38",
-          "link": "https://www.financialjuice.com/News/9906631/Trump-Both-sides-will-avoid-further-escalation-during-six-month-US-China-trade-truce-extension.aspx?xy=rss"
-        },
-        {
-          "id": "e44a338e98f8",
-          "titulo": "Trump on China Agreement: We will have some positive \"increases\".",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "21:38",
-          "link": "https://www.financialjuice.com/News/9906632/Trump-on-China-Agreement-We-will-have-some-positive-increases.aspx?xy=rss"
-        },
-        {
-          "id": "3d5f9d4c2824",
-          "titulo": "Trump: China has agreed to more purchases of farm products",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "21:24",
-          "link": "https://www.financialjuice.com/News/9906615/Trump-China-has-agreed-to-more-purchases-of-farm-products.aspx?xy=rss"
-        },
-        {
-          "id": "eba1f385735d",
-          "titulo": "US Treasury Secretary Bessent: Extending truce avoids unneeded disruption to the economy.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "20:53",
-          "link": "https://www.financialjuice.com/News/9906588/US-Treasury-Secretary-Bessent-Extending-truce-avoids-unneeded-disruption-to-the-economy.aspx?xy=rss"
-        },
-        {
-          "id": "3607e5ec9f6f",
-          "titulo": "US Treasury's Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "20:51",
-          "link": "https://www.financialjuice.com/News/9906586/US-Treasurys-Bessent-US-and-China-have-agreed-to-a-six-month-extension-of-the-Busan-agreement-to-July-10th-2027.aspx?xy=rss"
-        },
-        {
-          "id": "f481810998f5",
-          "titulo": "EUA e China prorrogam trégua comercial por seis meses, diz Bessent",
-          "fonte": "Exame",
-          "data": "2026-12-23",
-          "hora": "18:20",
-          "link": "https://exame.com/mundo/eua-e-china-prorrogam-tregua-comercial-por-seis-meses-diz-bessent/"
-        },
-        {
-          "id": "592e80383088",
-          "titulo": "Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "17:18",
-          "link": "https://www.financialjuice.com/News/9906400/Senator-asks-if-Nvidia-received-tax-breaks-on-Megaspeed-sales-NVDA.aspx?xy=rss"
-        },
-        {
-          "id": "a395ecb5bb19",
-          "titulo": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-          "fonte": "MarketWatch",
-          "data": "2026-12-23",
-          "hora": "11:19",
-          "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories"
-        },
-        {
-          "id": "b9d87d3ff39e",
-          "titulo": "Why new US chip controls will be all but impossible to enforce",
-          "fonte": "BBC Business",
-          "data": "2026-12-23",
-          "hora": "09:57",
-          "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2e16e9a8a277",
-          "titulo": "Trump: Chip exports legislation would “likely cause a large-scale trade war, and worse.” - WSJ.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "09:17",
-          "link": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss"
-        },
-        {
-          "id": "879aebcdbab9",
-          "titulo": "Trump: US should only be shielding Blackwell, and future elite chips; should sell China everything else - WSJ.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "09:16",
-          "link": "https://www.financialjuice.com/News/9905867/Trump-US-should-only-be-shielding-Blackwell-and-future-elite-chips-should-sell-China-everything-else---WSJ.aspx?xy=rss"
-        },
-        {
-          "id": "a1773a77b50c",
-          "titulo": "China weighs rare earth export curbs as US-China chip war threatens to escalate",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "08:52",
-          "link": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/"
-        },
-        {
-          "id": "2a3250077ae0",
-          "titulo": "China has floated asserting jurisdiction over foreign-made chipmaking equipment containing Chinese rare earths - Source.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "08:36",
-          "link": "https://www.financialjuice.com/News/9905831/China-has-floated-asserting-jurisdiction-over-foreign-made-chipmaking-equipment-containing-Chinese-rare-earths---Source.aspx?xy=rss"
-        },
-        {
-          "id": "bebc13dc438a",
-          "titulo": "Possible Chinese retaliatory measures include a total ban on exports of rare earths - Source.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "08:36",
-          "link": "https://www.financialjuice.com/News/9905830/Possible-Chinese-retaliatory-measures-include-a-total-ban-on-exports-of-rare-earths---Source.aspx?xy=rss"
-        },
-        {
-          "id": "dbafcf3b0741",
-          "titulo": "China weighs rare earth export curbs in retaliation for us chip legislation - Sources.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "08:35",
-          "link": "https://www.financialjuice.com/News/9905829/China-weighs-rare-earth-export-curbs-in-retaliation-for-us-chip-legislation---Sources.aspx?xy=rss"
-        },
-        {
-          "id": "f967c7d539a5",
-          "titulo": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "04:12",
-          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/"
-        },
-        {
-          "id": "3d2f0be1f44a",
-          "titulo": "Intel's $20 billion China AI chip opening comes with three locks on it",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "01:32",
-          "link": "https://investinglive.com/stocks/intel-s-20-billion-china-ai-chip-opening-comes-with-three-locks-on-it/"
-        },
-        {
-          "id": "a86a8e296af7",
-          "titulo": "China chip group urges sanctions over US export bill, then removes its statement",
-          "fonte": "ForexLive",
-          "data": "2026-12-22",
-          "hora": "23:21",
-          "link": "https://investinglive.com/stocks/china-chip-group-urges-sanctions-over-us-export-bill-then-removes-its-statement/"
-        },
-        {
-          "id": "a35141cc7cac",
-          "titulo": "China and EU criticise US move to restrict AI chip exports",
-          "fonte": "BBC Business",
-          "data": "2026-12-22",
-          "hora": "14:38",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "699d3c76ab13",
-          "titulo": "Morning Kickstart: Nasdaq futures tumble as Congress passes tighter chip export controls",
-          "fonte": "ForexLive",
-          "data": "2026-12-22",
-          "hora": "13:18",
-          "link": "https://investinglive.com/technical-analysis/morning-kickstart-nasdaq-futures-tumble-as-congress-passes-tighter-chip-export-controls/"
-        },
-        {
-          "id": "f419ae105f47",
-          "titulo": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-          "fonte": "MarketWatch",
-          "data": "2026-12-22",
-          "hora": "13:11",
-          "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
-        },
-        {
-          "id": "860c5041f429",
-          "titulo": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "fonte": "BBC Business",
-          "data": "2026-12-22",
-          "hora": "11:42",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "criado_em": "2026-12-22T12:04",
-      "atualizado_em": "2026-12-23T22:12"
+      "criado_em": "2026-12-25T12:26",
+      "atualizado_em": "2026-12-25T12:26"
     },
     {
-      "titulo": "Núcleo da inflação PCE dos EUA sobe para 3,4% em 12 meses, o maior nível em três anos",
-      "sinal": "risk_off",
-      "resumo": "O núcleo subiu 0,2% no mês, em linha com o esperado; o índice cheio ficou em 3,8% em 12 meses. O PIB do 3º trimestre cresceu 4,3%, mas o modelo do Fed de Atlanta cortou a estimativa do 4º trimestre de 1,5% para 0,8%. As vendas de casas novas caíram 11,1% em novembro.",
-      "impacto": "Inflação alta mantém o Fed (4,00%-4,25%) sem espaço para aliviar e segura os DIs longos: pressão sobre MRVE3, CYRE3, CSNA3 e AMER3. O índice de risco de crédito da app está em 76,50 (tenso), embora 12,30 pontos abaixo de há uma semana; o prémio de risco das empresas mais frágeis (13,42 p.p., dado de 21/12) segue perto do pior nível do ano.",
-      "especulacao": "A mediana das projeções do próprio Fed implica mais duas altas até o fim de 2027; o G1 noticia expectativa de uma nova alta já em janeiro.",
-      "n_noticias": 23,
-      "noticias": [
-        {
-          "id": "35e09230f15d",
-          "titulo": "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "21:45",
-          "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/"
-        },
-        {
-          "id": "8a12bf60a43e",
-          "titulo": "November PCE: The Fed Is Walking Into A Trap",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-23",
-          "hora": "21:33",
-          "link": "https://seekingalpha.com/article/4980040-november-pce-the-fed-is-walking-into-a-trap?source=feed_all_articles"
-        },
-        {
-          "id": "260248b75946",
-          "titulo": "Second Wave Of Inflation: Core Services PCE Price Index Keeps Surging As Inflation Infests The Broad Economy",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-23",
-          "hora": "20:30",
-          "link": "https://seekingalpha.com/article/4980037-second-wave-of-inflation-core-services-pce-price-index-keeps-surging-inflation-infests-broad-economy?source=feed_all_articles"
-        },
-        {
-          "id": "280ac650d217",
-          "titulo": "New Home Sales Trending Down After Downward Revisions",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-23",
-          "hora": "19:40",
-          "link": "https://seekingalpha.com/article/4980034-new-home-sales-trending-down-after-downward-revisions?source=feed_all_articles"
-        },
-        {
-          "id": "0ca22110185b",
-          "titulo": "Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "19:02",
-          "link": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/"
-        },
-        {
-          "id": "d5268c12c4e4",
-          "titulo": "New Home Sales Unexpectedly Plunge To 4-Year Low",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-23",
-          "hora": "18:50",
-          "link": "https://seekingalpha.com/article/4980028-new-home-sales-unexpectedly-plunge-to-4-year-low?source=feed_all_articles"
-        },
-        {
-          "id": "ee4ed0d34061",
-          "titulo": "Real Disposable Income Per Capita Jumps 0.3% In November",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-23",
-          "hora": "18:35",
-          "link": "https://seekingalpha.com/article/4980026-real-disposable-income-per-capita-jumps-0-3-percent-in-november?source=feed_all_articles"
-        },
-        {
-          "id": "518af75cb64e",
-          "titulo": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "18:13",
-          "link": "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/"
-        },
-        {
-          "id": "7b8ab863e642",
-          "titulo": "US November new home sales 562K vs 650K expected",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "15:00",
-          "link": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/"
-        },
-        {
-          "id": "9b9389fe3c5d",
-          "titulo": "US November core PCE price index 3.4% y/y vs 3.4% expected",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "13:32",
-          "link": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/"
-        },
-        {
-          "id": "d37884cc1542",
-          "titulo": "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "13:32",
-          "link": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/"
-        },
-        {
-          "id": "e398c0d04e2a",
-          "titulo": "US Initial jobless claims 181K vs 190K estimate",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "13:30",
-          "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/"
-        },
-        {
-          "id": "548f59e10f49",
-          "titulo": "Morning Kickstart: USD strengthens as stocks rebound ahead of a holiday-week data dump",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "13:17",
-          "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-strengthens-as-stocks-rebound-ahead-of-a-holiday-week-data-dump/"
-        },
-        {
-          "id": "bba355d7d63a",
-          "titulo": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "12:37",
-          "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/"
-        },
-        {
-          "id": "72acf96dcd31",
-          "titulo": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "10:40",
-          "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-how-long-can-usd-jpy-buyers-keep-tempting-fate-near-162/"
-        },
-        {
-          "id": "a1631fff63ff",
-          "titulo": "Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "09:23",
-          "link": "https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026/"
-        },
-        {
-          "id": "8f2222828725",
-          "titulo": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "08:49",
-          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/"
-        },
-        {
-          "id": "e2b15d98579c",
-          "titulo": "Answers To 3 Key Questions About Yields, The Fed, And AI Debt",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-23",
-          "hora": "08:45",
-          "link": "https://seekingalpha.com/article/4979882-answers-to-3-key-questions-about-yields-fed-ai-debt?source=feed_all_articles"
-        },
-        {
-          "id": "3486545d11e0",
-          "titulo": "Fed Interest Rate Probabilities",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "06:32",
-          "link": "https://www.financialjuice.com/News/9905710/Fed-Interest-Rate-Probabilities.aspx?xy=rss"
-        },
-        {
-          "id": "87d99c39246c",
-          "titulo": "Inflação no Brasil e nos EUA e PIB americano: o que move os mercados antes do Natal",
-          "fonte": "Exame",
-          "data": "2026-12-23",
-          "hora": "06:24",
-          "link": "https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/"
-        },
-        {
-          "id": "d789f1d7d942",
-          "titulo": "US PCE inflation is the final data hurdle before markets call it a year",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "04:49",
-          "link": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/"
-        },
-        {
-          "id": "659d6017993e",
-          "titulo": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "02:19",
-          "link": "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/"
-        },
-        {
-          "id": "576a8d8b8bbf",
-          "titulo": "US CB Consumer Confidence Actual 92.2 (Forecast 101.8, Previous 103.3)",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "15:00",
-          "link": "https://www.financialjuice.com/News/9904807/US-CB-Consumer-Confidence-Actual-922-Forecast-1018-Previous-1033.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2026-12-23T22:12",
-      "atualizado_em": "2026-12-23T22:12"
-    },
-    {
-      "titulo": "Banco do Japão: ata mostra acordo para subir mais os juros, e Ueda discursa nesta quinta-feira",
-      "sinal": "risk_off",
-      "resumo": "Na reunião de outubro, os membros concordaram em continuar a subir a taxa, mas divergiram no ritmo. O juro foi a 1,50% na sexta-feira passada e o iene enfraqueceu mesmo assim, para perto de 162 por dólar. O presidente do banco fala ao empresariado em Tóquio no dia 24, sem hora confirmada.",
-      "impacto": "Juro japonês mais alto encarece o financiamento em iene usado em posições em emergentes: risco para o fluxo estrangeiro no BOVA11, nos bancos (ITUB4, BBDC4, BBAS3) e para o real. O iene fraco adia esse efeito.",
-      "especulacao": "A Daiwa projeta alta para 1,75% em março e depois 2%. Com o câmbio perto de 162, analistas alertam para uma intervenção no iene.",
-      "n_noticias": 21,
-      "noticias": [
-        {
-          "id": "15f02fae0713",
-          "titulo": "Economic and event calendar in Asia Thursday, December 24, 2026: BOJ Gov Ueda speaks",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "21:26",
-          "link": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/"
-        },
-        {
-          "id": "72acf96dcd31",
-          "titulo": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "10:40",
-          "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-how-long-can-usd-jpy-buyers-keep-tempting-fate-near-162/"
-        },
-        {
-          "id": "712ae2487a81",
-          "titulo": "Japan said to use 3.9% rate to calculate debt-servicing costs.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "08:20",
-          "link": "https://www.financialjuice.com/News/9905808/Japan-said-to-use-39-rate-to-calculate-debt-servicing-costs.aspx?xy=rss"
-        },
-        {
-          "id": "e1a314c084ad",
-          "titulo": "Japan to reduce 2-year JGB issuance from January.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "07:38",
-          "link": "https://www.financialjuice.com/News/9905776/Japan-to-reduce-2-year-JGB-issuance-from-January.aspx?xy=rss"
-        },
-        {
-          "id": "40f9a00cf11d",
-          "titulo": "Japan's debt-servicing costs said to hit record ¥34.7 trillion.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "07:33",
-          "link": "https://www.financialjuice.com/News/9905774/Japans-debt-servicing-costs-said-to-hit-record-347-trillion.aspx?xy=rss"
-        },
-        {
-          "id": "ce610bf24e6a",
-          "titulo": "Japan to compile second supplementary budget of ¥14.1 trillion.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "07:33",
-          "link": "https://www.financialjuice.com/News/9905775/Japan-to-compile-second-supplementary-budget-of-141-trillion.aspx?xy=rss"
-        },
-        {
-          "id": "ace40154c32f",
-          "titulo": "Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027 - Sources.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "07:00",
-          "link": "https://www.financialjuice.com/News/9905742/Japan-to-cap-long-term-and-super-long-bond-issuance-at-current-levels-in-fiscal-2027---Sources.aspx?xy=rss"
-        },
-        {
-          "id": "18a1ac2db02a",
-          "titulo": "Japan government raises fy2027 real growth forecast to 1.4% from 1.1% in July.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "06:19",
-          "link": "https://www.financialjuice.com/News/9905700/Japan-government-raises-fy2027-real-growth-forecast-to-14-from-11-in-July.aspx?xy=rss"
-        },
-        {
-          "id": "b2ae0e52c37d",
-          "titulo": "Japan government expects food sales tax cut to lower consumer inflation by 1.5 percentage points in fy2027.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "06:19",
-          "link": "https://www.financialjuice.com/News/9905699/Japan-government-expects-food-sales-tax-cut-to-lower-consumer-inflation-by-15-percentage-points-in-fy2027.aspx?xy=rss"
-        },
-        {
-          "id": "a56a1a47e8c1",
-          "titulo": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "02:59",
-          "link": "https://investinglive.com/news/japan-finds-3-5-trillion-yen-down-the-back-of-the-sofa-but-may-have-to-put-it-back/"
-        },
-        {
-          "id": "ab75ca9b68cb",
-          "titulo": "BOJ rate hikes won't stop at 1.75%, says Daiwa: March next, then 2%",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "01:16",
-          "link": "https://investinglive.com/central-banks/boj-rate-hikes-won-t-stop-at-1-75-says-daiwa-march-next-then-2/"
-        },
-        {
-          "id": "0d9617785044",
-          "titulo": "BOJ minutes: one member says neutral rate probably well above 1%",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:55",
-          "link": "https://www.financialjuice.com/News/9905355/BOJ-minutes-one-member-says-neutral-rate-probably-well-above-1.aspx?xy=rss"
-        },
-        {
-          "id": "934739f49c03",
-          "titulo": "BOJ minutes: one member said Bank of Japan's estimated neutral rate band may have a downward bias",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:55",
-          "link": "https://www.financialjuice.com/News/9905354/BOJ-minutes-one-member-said-Bank-of-Japans-estimated-neutral-rate-band-may-have-a-downward-bias.aspx?xy=rss"
-        },
-        {
-          "id": "6441675428ad",
-          "titulo": "BOJ minutes: some members urge swift increase of policy rate to neutral levels",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:54",
-          "link": "https://www.financialjuice.com/News/9905353/BOJ-minutes-some-members-urge-swift-increase-of-policy-rate-to-neutral-levels.aspx?xy=rss"
-        },
-        {
-          "id": "aacf641c8979",
-          "titulo": "BOJ minutes: board united on more rate hikes in October, but split on how fast to go",
-          "fonte": "ForexLive",
-          "data": "2026-12-22",
-          "hora": "23:53",
-          "link": "https://investinglive.com/central-banks/boj-minutes-board-united-on-more-rate-hikes-in-october-but-split-on-how-fast-to-go/"
-        },
-        {
-          "id": "fcbb529927c5",
-          "titulo": "BOJ minutes: one member says policy rate now within estimated neutral range, must consider risk future hikes could impact underlying inflation",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:53",
-          "link": "https://www.financialjuice.com/News/9905350/BOJ-minutes-one-member-says-policy-rate-now-within-estimated-neutral-range-must-consider-risk-future-hikes-could-impact-underlying-inflation.aspx?xy=rss"
-        },
-        {
-          "id": "b2ff19771c2b",
-          "titulo": "BOJ minutes: members shared view future timing, pace of rate increases should be based on assessing probability of baseline scenario unfolding and risks",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:53",
-          "link": "https://www.financialjuice.com/News/9905351/BOJ-minutes-members-shared-view-future-timing-pace-of-rate-increases-should-be-based-on-assessing-probability-of-baseline-scenario-unfolding-and-risks.aspx?xy=rss"
-        },
-        {
-          "id": "c6aea602044f",
-          "titulo": "BOJ minutes: members agree central bank should keep raising interest rates",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:52",
-          "link": "https://www.financialjuice.com/News/9905349/BOJ-minutes-members-agree-central-bank-should-keep-raising-interest-rates.aspx?xy=rss"
-        },
-        {
-          "id": "df9736df3df1",
-          "titulo": "Olj minutes: some members said suitable to hold policy rate steady at this meeting to confirm effect of past rate hikes on economic, price outlook",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:52",
-          "link": "https://www.financialjuice.com/News/9905348/Olj-minutes-some-members-said-suitable-to-hold-policy-rate-steady-at-this-meeting-to-confirm-effect-of-past-rate-hikes-on-economic-price-outlook.aspx?xy=rss"
-        },
-        {
-          "id": "0ee551183d8e",
-          "titulo": "BOJ minutes: some members see no need for consecutive rate hikes as risk of wage-inflation spiral rising is limited",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:51",
-          "link": "https://www.financialjuice.com/News/9905347/BOJ-minutes-some-members-see-no-need-for-consecutive-rate-hikes-as-risk-of-wage-inflation-spiral-rising-is-limited.aspx?xy=rss"
-        },
-        {
-          "id": "4c4dcf2e1518",
-          "titulo": "BOJ oct meeting minutes: several members say more time needed to examine economic, price risks and financial conditions",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:51",
-          "link": "https://www.financialjuice.com/News/9905346/BOJ-oct-meeting-minutes-several-members-say-more-time-needed-to-examine-economic-price-risks-and-financial-conditions.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2026-12-23T09:35",
-      "atualizado_em": "2026-12-23T22:12"
-    },
-    {
-      "titulo": "Trump diz que “não há nada urgente” sobre atacar o Irã, e EUA e Israel retomam o fórum estratégico",
-      "sinal": "neutro",
-      "resumo": "A declaração foi dada ao canal israelense N12, que noticia também a visita de um enviado de Israel a Washington nas próximas semanas. Mais tarde, Trump disse que o Irã está “no fim da linha”. A comissão iraquiana que investiga os ataques a petroleiros concluiu que não partiram do território do Iraque.",
-      "impacto": "Menor risco de escalada imediata retira parte do prémio do petróleo (PETR4, PRIO3). Os ataques a navios mantêm caros o frete e o seguro para VALE3, SUZB3, JBSS32 e BEEF3.",
-      "especulacao": "O Irã afirma que dois petroleiros bateram em minas perto de Ormuz (Press TV); não há, nas notícias lidas, confirmação independente.",
-      "n_noticias": 19,
-      "noticias": [
-        {
-          "id": "bffd097d2dab",
-          "titulo": "Trump: Taking out more oil from the Hormuz Strait than before the war",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "21:48",
-          "link": "https://www.financialjuice.com/News/9906646/Trump-Taking-out-more-oil-from-the-Hormuz-Strait-than-before-the-war.aspx?xy=rss"
-        },
-        {
-          "id": "5246f1ca9630",
-          "titulo": "Trump: Iran is at the ‘end of the line’.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "21:23",
-          "link": "https://www.financialjuice.com/News/9906614/Trump-Iran-is-at-the-end-of-the-line.aspx?xy=rss"
-        },
-        {
-          "id": "6cda6d353867",
-          "titulo": "Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there - Israel's N12 News",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "18:55",
-          "link": "https://www.financialjuice.com/News/9906501/Senior-Israeli-official-Parties-intend-to-formulate-a-joint-action-plan-and-move-forward-from-there---Israels-N12-News.aspx?xy=rss"
-        },
-        {
-          "id": "34bfb1ef3719",
-          "titulo": "National Security Advisor Allon will arrive in Washington in the coming weeks for talks with his counterparts - Israel's N12 News",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "18:54",
-          "link": "https://www.financialjuice.com/News/9906500/National-Security-Advisor-Allon-will-arrive-in-Washington-in-the-coming-weeks-for-talks-with-his-counterparts---Israels-N12-News.aspx?xy=rss"
-        },
-        {
-          "id": "2123743e1359",
-          "titulo": "Israel and US agree after meeting to resume discussions at the Israeli-American Strategic Forum on Iran - Israel's N12 News",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "18:53",
-          "link": "https://www.financialjuice.com/News/9906499/Israel-and-US-agree-after-meeting-to-resume-discussions-at-the-Israeli-American-Strategic-Forum-on-Iran---Israels-N12-News.aspx?xy=rss"
-        },
-        {
-          "id": "ca85f0b3b8b7",
-          "titulo": "Trump on attack on Iran: \"There is nothing urgent\" - Israel's N12 News",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "18:51",
-          "link": "https://www.financialjuice.com/News/9906498/Trump-on-attack-on-Iran-There-is-nothing-urgent---Israels-N12-News.aspx?xy=rss"
-        },
-        {
-          "id": "f2e5e3ac47f4",
-          "titulo": "Trump to Israel's N12 News: Israel's PM Eisenkot is the same as Bibi when it comes to Iran.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "18:50",
-          "link": "https://www.financialjuice.com/News/9906497/Trump-to-Israels-N12-News-Israels-PM-Eisenkot-is-the-same-as-Bibi-when-it-comes-to-Iran.aspx?xy=rss"
-        },
-        {
-          "id": "f2328321687d",
-          "titulo": "Oil export operations through Iraq's southern terminals continue despite attacks on tankers - Oil and Port Sources",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "18:19",
-          "link": "https://www.financialjuice.com/News/9906459/Oil-export-operations-through-Iraqs-southern-terminals-continue-despite-attacks-on-tankers---Oil-and-Port-Sources.aspx?xy=rss"
-        },
-        {
-          "id": "f64b4e14baf1",
-          "titulo": "Iraqi investigative committee: Established that the attacks on tankers were not launched from within Iraqi territory - State News Agency.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "17:27",
-          "link": "https://www.financialjuice.com/News/9906402/Iraqi-investigative-committee-Established-that-the-attacks-on-tankers-were-not-launched-from-within-Iraqi-territory---State-News-Agency.aspx?xy=rss"
-        },
-        {
-          "id": "1647058c338c",
-          "titulo": "Iraq's Deputy Oil Minister for Gas: Iraq exported 3.8m b/d of crude oil in November. Attacks on oil tankers at Iraq's ports affect oil revenues.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "17:13",
-          "link": "https://www.financialjuice.com/News/9906377/Iraqs-Deputy-Oil-Minister-for-Gas-Iraq-exported-38m-bd-of-crude-oil-in-November-Attacks-on-oil-tankers-at-Iraqs-ports-affect-oil-revenues.aspx?xy=rss"
-        },
-        {
-          "id": "d26b88321a6b",
-          "titulo": "Oil chart of the day: WTI crude gets a Christmas lift but can buyers make it stick?",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "07:44",
-          "link": "https://investinglive.com/commodities/oil-chart-of-the-day-wti-crude-gets-a-christmas-lift-but-can-buyers-make-it-stick/"
-        },
-        {
-          "id": "3cec6afa4379",
-          "titulo": "Iran claims two oil tankers hit mines near Hormuz - Press TV.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "07:41",
-          "link": "https://www.financialjuice.com/News/9905777/Iran-claims-two-oil-tankers-hit-mines-near-Hormuz---Press-TV.aspx?xy=rss"
-        },
-        {
-          "id": "70db71d46960",
-          "titulo": "Trump diz que EUA não têm plano imediato para novos ataques ao Irã",
-          "fonte": "Exame",
-          "data": "2026-12-23",
-          "hora": "06:47",
-          "link": "https://exame.com/mundo/trump-diz-que-eua-nao-tem-plano-imediato-para-novos-ataques-ao-ira/"
-        },
-        {
-          "id": "f967c7d539a5",
-          "titulo": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "04:12",
-          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/"
-        },
-        {
-          "id": "6b20edd5de3c",
-          "titulo": "Trump: will back Israel if it acts against Hamas for failing to disarm",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:39",
-          "link": "https://www.financialjuice.com/News/9905331/Trump-will-back-Israel-if-it-acts-against-Hamas-for-failing-to-disarm.aspx?xy=rss"
-        },
-        {
-          "id": "21afdd248ac3",
-          "titulo": "Trump: believes Saudi Arabia is near joining Abraham Accords",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "23:36",
-          "link": "https://www.financialjuice.com/News/9905327/Trump-believes-Saudi-Arabia-is-near-joining-Abraham-Accords.aspx?xy=rss"
-        },
-        {
-          "id": "bf950cd10ac7",
-          "titulo": "Adviser to Iran's Supreme Leader: 'Terrorist' attack on Iranian nationals and interests in Iraq will not go unanswered - State Media",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "13:41",
-          "link": "https://www.financialjuice.com/News/9904701/Adviser-to-Irans-Supreme-Leader-Terrorist-attack-on-Iranian-nationals-and-interests-in-Iraq-will-not-go-unanswered---State-Media.aspx?xy=rss"
-        },
-        {
-          "id": "53faeaf7c343",
-          "titulo": "Iran's IRGC claims 4 tankers caught fire in Hormuz today - IRNA.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-22",
-          "hora": "12:59",
-          "link": "https://www.financialjuice.com/News/9904633/Irans-IRGC-claims-4-tankers-caught-fire-in-Hormuz-today---IRNA.aspx?xy=rss"
-        },
-        {
-          "id": "b57ea6f91342",
-          "titulo": "Irã condena “ataque dos EUA” no Iraque que matou três iranianos",
-          "fonte": "InfoMoney",
-          "data": "2026-12-22",
-          "hora": "11:57",
-          "link": "https://www.infomoney.com.br/mundo/ira-condena-ataque-dos-eua-no-iraque-que-matou-tres-iranianos/"
-        }
-      ],
-      "criado_em": "2026-12-20T19:59",
-      "atualizado_em": "2026-12-23T22:12"
-    },
-    {
-      "titulo": "Wall Street fecha em alta, com Nasdaq a subir 1,14% e Nvidia a recuperar 4,36%",
+      "titulo": "Banco central da China reafirma política moderadamente frouxa e fixa o yuan no nível mais forte desde julho de 2022",
       "sinal": "risk_on",
-      "resumo": "O S&P 500 ganhou 0,82% e o Dow Jones 0,65%, com a recuperação das ações de chips depois da queda de terça-feira e com o petróleo em baixa. Quase quatro ações subiram por cada uma que caiu no S&P 500. O DAX avançou 1,41%.",
-      "impacto": "Humor externo favorável ao BOVA11, que não negocia nos dias 24 e 25. As bolsas dos EUA abrem na quinta-feira, com fechamento antecipado às 15h de Brasília, e a B3 só ajusta a esse movimento na segunda-feira.",
+      "resumo": "O PBoC afirmou nesta sexta-feira que mantém a política monetária moderadamente frouxa, usando juros, compulsório e operações de mercado aberto para garantir liquidez, e que reforçará o mecanismo de estabilização do mercado de capitais. A taxa de referência do yuan foi fixada no nível mais forte desde 11 de julho de 2022. Do lado fraco, o investimento estrangeiro direto na China caiu 4,6% em yuans de janeiro a novembro.",
+      "impacto": "Liquidez farta e yuan forte favorecem o poder de compra chinês de commodities: leitura positiva para VALE3 e, por tabela, para CSNA3, e para a celulose de SUZB3 e KLBN11. É reafirmação de postura, sem corte novo de juros ou de compulsório.",
       "especulacao": "",
-      "n_noticias": 16,
-      "noticias": [
-        {
-          "id": "07a0c1bb604f",
-          "titulo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "21:52",
-          "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/"
-        },
-        {
-          "id": "35e09230f15d",
-          "titulo": "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "21:45",
-          "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/"
-        },
-        {
-          "id": "46fa953cdbe3",
-          "titulo": "The Great Sector Rotation - Has The Switch Been Flipped?",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-23",
-          "hora": "21:30",
-          "link": "https://seekingalpha.com/article/4980043-great-sector-rotation-has-switch-been-flipped?source=feed_all_articles"
-        },
-        {
-          "id": "76c8655e5a40",
-          "titulo": "US stocks close higher as AI shares rebound, but the rally lacks fireworks",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "21:28",
-          "link": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/"
-        },
-        {
-          "id": "8ceafa460a49",
-          "titulo": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
-          "fonte": "MarketWatch",
-          "data": "2026-12-23",
-          "hora": "21:22",
-          "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
-        },
-        {
-          "id": "e99996927a5c",
-          "titulo": "MOC Imbalance",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "20:50",
-          "link": "https://www.financialjuice.com/News/9906585/MOC-Imbalance.aspx?xy=rss"
-        },
-        {
-          "id": "d28dc407c8e5",
-          "titulo": "European stocks rally ahead of Christmas. Crude oil gives back yesterday's gains",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "17:54",
-          "link": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
-        },
-        {
-          "id": "63a9c31b714c",
-          "titulo": "Nasdaq 100 moves higher. Can buyers reclaim the key 27,734 swing level?",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "17:31",
-          "link": "https://investinglive.com/stocks/nasdaq-100-moves-higher-can-buyers-reclaim-the-key-27-734-swing-level/"
-        },
-        {
-          "id": "10db3df3485a",
-          "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:42",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
-        },
-        {
-          "id": "8f2222828725",
-          "titulo": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "08:49",
-          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/"
-        },
-        {
-          "id": "2c2d5a98e4a4",
-          "titulo": "European stock market open: A little more Christmas cheer for European equities",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "08:33",
-          "link": "https://investinglive.com/stocks/european-stock-market-open-a-little-more-christmas-cheer-for-european-equities/"
-        },
-        {
-          "id": "35a981b13038",
-          "titulo": "Capex is set to slow. That is a potential warning sign for earnings",
-          "fonte": "FT Markets",
-          "data": "2026-12-23",
-          "hora": "05:00",
-          "link": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4"
-        },
-        {
-          "id": "ee61ada44cf9",
-          "titulo": "S&P 500 futures analysis today: Sellers are losing momentum, but can buyers regain control?",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "04:48",
-          "link": "https://investinglive.com/technical-analysis/s-p-500-futures-analysis-today-sellers-are-losing-momentum-but-can-buyers-regain-control/"
-        },
-        {
-          "id": "f967c7d539a5",
-          "titulo": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "04:12",
-          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/"
-        },
-        {
-          "id": "4e8675f879a9",
-          "titulo": "Chinese investors pile back into US stocks",
-          "fonte": "FT Markets",
-          "data": "2026-12-23",
-          "hora": "04:07",
-          "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1"
-        },
-        {
-          "id": "cf3c5d06866e",
-          "titulo": "Nvidia wants to be a landlord: why Huang's plan to rent out AI chips matters",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "03:26",
-          "link": "https://investinglive.com/stocks/nvidia-wants-to-be-a-landlord-why-huang-s-plan-to-rent-out-ai-chips-matters/"
-        }
-      ],
-      "criado_em": "2026-12-23T09:35",
-      "atualizado_em": "2026-12-23T22:12"
-    },
-    {
-      "titulo": "Brent cai 3,46%, para US$ 90,65, e interrompe quatro sessões de alta",
-      "sinal": "risk_on",
-      "resumo": "O WTI recuou 3,62%, para US$ 81,29, depois de Trump afastar uma ação militar imediata contra o Irã. O dólar mais forte e o aumento dos estoques nos EUA também pesaram. Fontes do setor dizem que a exportação pelos terminais do sul do Iraque continua, apesar dos ataques a petroleiros.",
-      "impacto": "Petróleo mais baixo alivia inflação e juros (MRVE3, CYRE3, AMER3), mas reduz a receita das petroleiras: PRIO3 caiu 0,39%, para R$ 56,53. PETR4 resistiu e subiu 0,59%, para R$ 41,04.",
-      "especulacao": "A RBC admite o Brent a US$ 120 se a guerra no Golfo escalar; é uma projeção.",
-      "n_noticias": 15,
-      "noticias": [
-        {
-          "id": "bffd097d2dab",
-          "titulo": "Trump: Taking out more oil from the Hormuz Strait than before the war",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "21:48",
-          "link": "https://www.financialjuice.com/News/9906646/Trump-Taking-out-more-oil-from-the-Hormuz-Strait-than-before-the-war.aspx?xy=rss"
-        },
-        {
-          "id": "499e7d40923d",
-          "titulo": "PRIO e Brava caem com baixa do petróleo, mas longe das mínimas; Petrobras sobe",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "21:32",
-          "link": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/"
-        },
-        {
-          "id": "f1d74f35666f",
-          "titulo": "Crude oil settles down 3.62%. Sellers regain the upper hand below the 100-hour MA.",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "20:00",
-          "link": "https://investinglive.com/commodities/crude-oil-settles-down-3-62-sellers-regain-the-upper-hand-below-the-100-hour-ma/"
-        },
-        {
-          "id": "827332138aa7",
-          "titulo": "Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "19:42",
-          "link": "https://www.financialjuice.com/News/9906538/Brent-crude-futures-settle-at-9065bbl-down-325-346.aspx?xy=rss"
-        },
-        {
-          "id": "d779d34e96fe",
-          "titulo": "NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "19:30",
-          "link": "https://www.financialjuice.com/News/9906523/NYMEX-WTI-crude-futures-settle-at-8129-a-barrel-down-305-362.aspx?xy=rss"
-        },
-        {
-          "id": "f2328321687d",
-          "titulo": "Oil export operations through Iraq's southern terminals continue despite attacks on tankers - Oil and Port Sources",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "18:19",
-          "link": "https://www.financialjuice.com/News/9906459/Oil-export-operations-through-Iraqs-southern-terminals-continue-despite-attacks-on-tankers---Oil-and-Port-Sources.aspx?xy=rss"
-        },
-        {
-          "id": "19e2f2e1f49e",
-          "titulo": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 476)",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "18:00",
-          "link": "https://www.financialjuice.com/News/9906434/US-Baker-Hughes-Oil-Rig-Count-Actual-477-Forecast---Previous-476.aspx?xy=rss"
-        },
-        {
-          "id": "28030b8adc28",
-          "titulo": "Libya's NOC Chairman: Hamada oil field operations resumed.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "17:59",
-          "link": "https://www.financialjuice.com/News/9906427/Libyas-NOC-Chairman-Hamada-oil-field-operations-resumed.aspx?xy=rss"
-        },
-        {
-          "id": "1647058c338c",
-          "titulo": "Iraq's Deputy Oil Minister for Gas: Iraq exported 3.8m b/d of crude oil in November. Attacks on oil tankers at Iraq's ports affect oil revenues.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "17:13",
-          "link": "https://www.financialjuice.com/News/9906377/Iraqs-Deputy-Oil-Minister-for-Gas-Iraq-exported-38m-bd-of-crude-oil-in-November-Attacks-on-oil-tankers-at-Iraqs-ports-affect-oil-revenues.aspx?xy=rss"
-        },
-        {
-          "id": "d26b88321a6b",
-          "titulo": "Oil chart of the day: WTI crude gets a Christmas lift but can buyers make it stick?",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "07:44",
-          "link": "https://investinglive.com/commodities/oil-chart-of-the-day-wti-crude-gets-a-christmas-lift-but-can-buyers-make-it-stick/"
-        },
-        {
-          "id": "670a7866ba9d",
-          "titulo": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
-          "fonte": "FT Markets",
-          "data": "2026-12-23",
-          "hora": "05:00",
-          "link": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1"
-        },
-        {
-          "id": "f967c7d539a5",
-          "titulo": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "04:12",
-          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/"
-        },
-        {
-          "id": "c545efdbebe2",
-          "titulo": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "01:54",
-          "link": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/"
-        },
-        {
-          "id": "87a47b0bad28",
-          "titulo": "Oil prices jump as Houthis attack Saudi energy and Iran renews shipping attacks",
-          "fonte": "ForexLive",
-          "data": "2026-12-22",
-          "hora": "13:23",
-          "link": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
-        },
-        {
-          "id": "2b27afdfc1fd",
-          "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
-          "fonte": "G1 Economia",
-          "data": "2026-12-22",
-          "hora": "12:02",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml"
-        }
-      ],
-      "criado_em": "2026-12-21T12:48",
-      "atualizado_em": "2026-12-23T22:12"
-    },
-    {
-      "titulo": "IPCA-15 acelera para 0,67% em dezembro e fecha o ano em 5,08%, acima do teto da meta",
-      "sinal": "risk_off",
-      "resumo": "A prévia da inflação tinha subido 0,22% em novembro; a expectativa era de 0,66%. Alimentação e bebidas avançou 1,34% e foi o maior impacto. O acumulado passou de 5% pela primeira vez desde setembro de 2025, e o teto da meta é 4,5%. O IPC-S também acelerou, para 0,82%.",
-      "impacto": "A Selic está em 13,75% e a próxima reunião do Copom é a 26 e 27 de janeiro: inflação acima do teto reduz o espaço para cortes, contra MRVE3, CYRE3, AMER3 e elétricas. O número veio quase em linha, e MRVE3 (+1,50%) e CYRE3 (+1,60%) fecharam em alta.",
-      "especulacao": "O Itaú avalia que a composição do índice aponta para pressões mais persistentes nos próximos meses; é uma projeção.",
-      "n_noticias": 13,
-      "noticias": [
-        {
-          "id": "840419125a49",
-          "titulo": "Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63%",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "22:09",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml"
-        },
-        {
-          "id": "94f05acbfcd6",
-          "titulo": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "22:09",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml"
-        },
-        {
-          "id": "06c8f6508dd9",
-          "titulo": "Ibovespa sobe com equipe de Trabuco e chega ao Natal perto dos 167 mil pontos",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "21:34",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
-        },
-        {
-          "id": "090b86dea9d6",
-          "titulo": "IPC-S acelera para alta de 0,82% na 3ª quadrissemana de dezembro",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:54",
-          "link": "https://www.infomoney.com.br/economia/ipc-s-acelera-para-alta-de-082-na-3a-quadrissemana-de-dezembro/"
-        },
-        {
-          "id": "10db3df3485a",
-          "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:42",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
-        },
-        {
-          "id": "07dc76f9ab4f",
-          "titulo": "Confiança da construção volta a cair em dezembro e é a mais baixa desde 2021",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:22",
-          "link": "https://www.infomoney.com.br/economia/confianca-da-construcao-volta-a-cair-em-dezembro-e-e-a-mais-baixa-desde-2021/"
-        },
-        {
-          "id": "3695ba836f04",
-          "titulo": "Dólar fecha em leve queda, a R$ 5,655, com reforma tributária no radar; Ibovespa recua 0,98%",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "09:33",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml"
-        },
-        {
-          "id": "a1631fff63ff",
-          "titulo": "Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "09:23",
-          "link": "https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026/"
-        },
-        {
-          "id": "408d18ca5bd0",
-          "titulo": "Vendas em bares e restaurantes têm em novembro a maior queda desde julho de 2024",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "09:00",
-          "link": "https://www.infomoney.com.br/economia/vendas-em-bares-e-restaurantes-tem-em-novembro-a-maior-queda-desde-julho-de-2024/"
-        },
-        {
-          "id": "87d99c39246c",
-          "titulo": "Inflação no Brasil e nos EUA e PIB americano: o que move os mercados antes do Natal",
-          "fonte": "Exame",
-          "data": "2026-12-23",
-          "hora": "06:24",
-          "link": "https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/"
-        },
-        {
-          "id": "adaa18ab308b",
-          "titulo": "Por que o desemprego segue no menor nível da história mesmo com a economia perdendo força?",
-          "fonte": "Exame",
-          "data": "2026-12-23",
-          "hora": "06:00",
-          "link": "https://exame.com/brasil/por-que-o-desemprego-segue-no-menor-nivel-da-historia-mesmo-com-a-economia-perdendo-forca/"
-        },
-        {
-          "id": "c3a5922c112f",
-          "titulo": "Dólar sobe a R$ 5,67 com adiamento da reforma tributária e inflação no radar; Ibovespa cai mais de 1%",
-          "fonte": "G1 Economia",
-          "data": "2026-12-22",
-          "hora": "15:02",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml"
-        },
-        {
-          "id": "a87a81a12d40",
-          "titulo": "Confiança do consumidor melhora em dezembro, mas fecha ano 5,1 pontos mais fraca",
-          "fonte": "InfoMoney",
-          "data": "2026-12-22",
-          "hora": "11:35",
-          "link": "https://www.infomoney.com.br/economia/confianca-do-consumidor-melhora-em-dezembro-mas-fecha-ano-51-pontos-mais-fraca/"
-        }
-      ],
-      "criado_em": "2026-12-21T12:48",
-      "atualizado_em": "2026-12-23T22:12"
-    },
-    {
-      "titulo": "Trabuco anuncia Salto no Tesouro e Pessôa na Política Econômica, e o Ibovespa sobe 0,63%",
-      "sinal": "risk_on",
-      "resumo": "O futuro ministro da Fazenda também nomeou Laura Carvalho para Reformas Econômicas e George Santoro como secretário-executivo. O Ibovespa fechou em 166.987 pontos (+1,17% na semana) e o dólar em R$ 5,6476. Lula confirmou ainda mais dez ministros, entre eles Rui Costa em Minas e Energia. A B3 só reabre na segunda-feira, 28.",
-      "impacto": "Alívio para BOVA11 e bancos: ITUB4 subiu 0,95% e BBDC4 1,14%, mas BBAS3 caiu 0,41%. Os juros futuros curtos caíram e os longos subiram: o mercado gostou dos nomes, sem dar ainda o ajuste fiscal por garantido. A troca em Minas e Energia interessa a PETR4, AXIA3 e CMIG4.",
-      "especulacao": "Salto defendeu em artigo de setembro um superávit estrutural de 2% do PIB e uma meta de inflação de 4%; não há anúncio de que o governo vá adotar a proposta.",
       "n_noticias": 11,
       "noticias": [
         {
-          "id": "840419125a49",
-          "titulo": "Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63%",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "22:09",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml"
+          "id": "4da3deb571f3",
+          "titulo": "PBoC: to enhance capital market stabilization system, offer ample liquidity support",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:13",
+          "link": "https://www.financialjuice.com/News/9907951/PBoC-to-enhance-capital-market-stabilization-system-offer-ample-liquidity-support.aspx?xy=rss"
         },
         {
-          "id": "aebdfc86891e",
-          "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "22:09",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml"
+          "id": "30eceeccf761",
+          "titulo": "PBoC: to maintain yuan essentially stable at reasonable, balanced level",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:13",
+          "link": "https://www.financialjuice.com/News/9907950/PBoC-to-maintain-yuan-essentially-stable-at-reasonable-balanced-level.aspx?xy=rss"
         },
         {
-          "id": "0122d0d00de9",
-          "titulo": "Quem é Laura Carvalho, economista anunciada para a equipe de Trabuco na Fazenda",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "22:09",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml"
+          "id": "57a5e213a175",
+          "titulo": "PBoC: to monitor, evaluate bond market from macroprudential view, track irrational trading by major investors",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:13",
+          "link": "https://www.financialjuice.com/News/9907949/PBoC-to-monitor-evaluate-bond-market-from-macroprudential-view-track-irrational-trading-by-major-investors.aspx?xy=rss"
         },
         {
-          "id": "53d76b95f623",
-          "titulo": "Quem é Samuel Pessôa, economista do BTG escolhido para a equipe de Trabuco",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "22:09",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml"
+          "id": "e3d2b25423aa",
+          "titulo": "PBoC: to gauge intensity, speed and timing of policy execution based on domestic and international conditions",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:13",
+          "link": "https://www.financialjuice.com/News/9907948/PBoC-to-gauge-intensity-speed-and-timing-of-policy-execution-based-on-domestic-and-international-conditions.aspx?xy=rss"
         },
         {
-          "id": "2704817c2d3d",
-          "titulo": "Quem é Felipe Salto, especialista em contas públicas anunciado para a equipe de Trabuco",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "22:09",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-especialista-em-contas-publicas-anunciado-para-a-equipe-de-trabuco.ghtml"
+          "id": "49ebbe0adfe1",
+          "titulo": "PBoC: to maintain social financing expenses at low level",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:13",
+          "link": "https://www.financialjuice.com/News/9907947/PBoC-to-maintain-social-financing-expenses-at-low-level.aspx?xy=rss"
         },
         {
-          "id": "06c8f6508dd9",
-          "titulo": "Ibovespa sobe com equipe de Trabuco e chega ao Natal perto dos 167 mil pontos",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "21:34",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+          "id": "0bc5a0a2484b",
+          "titulo": "PBoC: to use combination of policy rate, reserve requirement ratio, open market operations to maintain liquidity",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:12",
+          "link": "https://www.financialjuice.com/News/9907946/PBoC-to-use-combination-of-policy-rate-reserve-requirement-ratio-open-market-operations-to-maintain-liquidity.aspx?xy=rss"
         },
         {
-          "id": "f1077ce5d597",
-          "titulo": "Ibovespa sobe após anúncio de membros da equipe econômica e avança 1,2% na semana",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "21:18",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/"
+          "id": "ffe1511f1fdd",
+          "titulo": "PBoC: to keep pursuing moderately loose monetary policy",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:12",
+          "link": "https://www.financialjuice.com/News/9907945/PBoC-to-keep-pursuing-moderately-loose-monetary-policy.aspx?xy=rss"
         },
         {
-          "id": "ead2bfe85c3a",
-          "titulo": "Boulos, Gleisi Hoffmann e mais: veja os 18 ministros anunciados por Lula para 2027",
-          "fonte": "Exame",
-          "data": "2026-12-23",
-          "hora": "17:27",
-          "link": "https://exame.com/brasil/boulos-gleisi-hoffmann-e-mais-veja-os-18-ministros-anunciados-por-lula-para-2027/"
+          "id": "1ecf1e5dff00",
+          "titulo": "FDI into China falls 4.6% y/y in yuan terms in Jan-Nov: commerce ministry",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "09:01",
+          "link": "https://www.financialjuice.com/News/9907930/FDI-into-China-falls-46-yy-in-yuan-terms-in-Jan-Nov-commerce-ministry.aspx?xy=rss"
         },
         {
-          "id": "bd3eb85b8cb0",
-          "titulo": "Lula anuncia dez ministros para novo mandato, com Camilo na Casa Civil",
-          "fonte": "Exame",
-          "data": "2026-12-23",
-          "hora": "16:38",
-          "link": "https://exame.com/brasil/lula-anuncia-dez-ministros-para-novo-mandato-com-camilo-na-casa-civil/"
+          "id": "10ff2ea6ae6e",
+          "titulo": "China central bank injects 18 billion yuan via overnight reverse repos at 1.25%: statement",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "01:21",
+          "link": "https://www.financialjuice.com/News/9907768/China-central-bank-injects-18-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx?xy=rss"
         },
         {
-          "id": "4d297bea4af7",
-          "titulo": "Trabuco pode anunciar equipe do Ministério da Fazenda na quarta",
-          "fonte": "G1 Economia",
-          "data": "2026-12-23",
-          "hora": "09:33",
-          "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/22/trabuco-deve-anunciar-equipe-do-ministerio-da-fazenda-na-quarta.ghtml"
+          "id": "467209b8ed02",
+          "titulo": "PBOC sets yuan mid-point at strongest level since July 11, 2022",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "01:16",
+          "link": "https://www.financialjuice.com/News/9907765/PBOC-sets-yuan-mid-point-at-strongest-level-since-July-11-2022.aspx?xy=rss"
         },
         {
-          "id": "b171ac463b50",
-          "titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
-          "fonte": "G1 Economia",
-          "data": "2026-12-22",
-          "hora": "12:02",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml"
+          "id": "22475387e3c0",
+          "titulo": "China PBOC expected to fix yuan midpoint at 6.6754 per dollar: estimate",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "00:22",
+          "link": "https://www.financialjuice.com/News/9907758/China-PBOC-expected-to-fix-yuan-midpoint-at-66754-per-dollar-estimate.aspx?xy=rss"
         }
       ],
-      "criado_em": "2026-12-23T22:12",
-      "atualizado_em": "2026-12-23T22:12"
+      "criado_em": "2026-12-25T12:26",
+      "atualizado_em": "2026-12-25T12:26"
     },
     {
-      "titulo": "Altman diz que a OpenAI abrandou o avanço dos seus modelos e pede uma agência que limite a IA",
-      "sinal": "neutro",
-      "resumo": "O presidente da OpenAI afirmou que a decisão foi da própria empresa, por segurança, sem quantificar o abrandamento nem falar em cortar investimento. Defende uma agência federal com poder para limitar os sistemas mais avançados. As ações da Anthropic subiram 10%.",
-      "impacto": "Sem exposição direta na carteira. O canal é o investimento em IA: um abrandamento prolongado pesaria nas ações de chips e centros de dados e, pelo humor global, no BOVA11.",
-      "especulacao": "O The Information relata que a OpenAI teria de pagar pelo menos US$ 90 bilhões em computação em 2027; a imprensa discute se isso apressa a abertura de capital.",
+      "titulo": "Ataque aéreo atinge navio em porto do Iêmen e coalizão saudita abate drone; Brent fechou a US$ 90,80",
+      "sinal": "risk_off",
+      "resumo": "Um ataque aéreo atingiu um navio que tentava descarregar combustível sem autorização no porto iemenita de Ras Isa, segundo duas fontes militares, e a coalizão liderada pela Arábia Saudita disse ter abatido um drone houthi lançado contra a região de Riad. Na quinta-feira, o secretário do Tesouro dos EUA, Scott Bessent, afirmou que o Estreito de Ormuz está aberto a todos, menos ao Irã. O Brent subiu 0,17% na quinta-feira, para US$ 90,80, depois de cair 3,46% na véspera.",
+      "impacto": "Petróleo perto de US$ 90 sustenta a receita de PETR4 e PRIO3, mas mantém a pressão sobre a inflação e os juros no Brasil. O mercado quase não reagiu aos ataques, sinal de que ainda não vê perda de oferta.",
+      "especulacao": "Os houthis dizem ter atingido as refinarias sauditas de Yanbu e de Riad; não há confirmação de danos.",
+      "n_noticias": 9,
+      "noticias": [
+        {
+          "id": "e2fd18687b4f",
+          "titulo": "Airstrike hits ship trying to unload fuel at Yemen's Ras Isa port without authorization: two military sources",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "11:52",
+          "link": "https://www.financialjuice.com/News/9907988/Airstrike-hits-ship-trying-to-unload-fuel-at-Yemens-Ras-Isa-port-without-authorization-two-military-sources.aspx?xy=rss"
+        },
+        {
+          "id": "27e557d896f4",
+          "titulo": "Iran labels Australian navy a terrorist organization after Australia’s similar action against IRGC: foreign ministry",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "11:30",
+          "link": "https://www.financialjuice.com/News/9907974/Iran-labels-Australian-navy-a-terrorist-organization-after-Australias-similar-action-against-IRGC-foreign-ministry.aspx?xy=rss"
+        },
+        {
+          "id": "43d980073e23",
+          "titulo": "Saudi-led coalition: intercepted and destroyed Houthi drone launched towards Riyadh region",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "07:41",
+          "link": "https://www.financialjuice.com/News/9907915/Saudi-led-coalition-intercepted-and-destroyed-Houthi-drone-launched-towards-Riyadh-region.aspx?xy=rss"
+        },
+        {
+          "id": "58b9e1914f78",
+          "titulo": "Energy-importing countries paid $680bn extra for fuel in 2026",
+          "fonte": "FT Markets",
+          "data": "2026-12-25",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+        },
+        {
+          "id": "7b645f5fbac8",
+          "titulo": "US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "19:31",
+          "link": "https://www.financialjuice.com/News/9907682/US-Treasury-Secretary-Bessent-The-Strait-of-Hormuz-is-open-for-all-except-Iran.aspx?xy=rss"
+        },
+        {
+          "id": "085866b531e0",
+          "titulo": "US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "19:29",
+          "link": "https://www.financialjuice.com/News/9907681/US-Treasury-Secretary-Bessent-Iran-is-lying-about-tankers-hitting-mines-in-Hormuz.aspx?xy=rss"
+        },
+        {
+          "id": "a1262810d175",
+          "titulo": "ICE Brent crude futures settle at $90.80/bbl, up 15 cents, 0.17%",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-24",
+          "hora": "18:42",
+          "link": "https://www.financialjuice.com/News/9907655/ICE-Brent-crude-futures-settle-at-9080bbl-up-15-cents-017.aspx?xy=rss"
+        },
+        {
+          "id": "2f322ff18b82",
+          "titulo": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
+          "fonte": "ForexLive",
+          "data": "2026-12-24",
+          "hora": "03:50",
+          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/"
+        },
+        {
+          "id": "62a888102894",
+          "titulo": "Houthis claim hits on two Saudi oil refineries, but Brent barely moves",
+          "fonte": "ForexLive",
+          "data": "2026-12-24",
+          "hora": "02:42",
+          "link": "https://investinglive.com/commodities/houthis-claim-hits-on-two-saudi-oil-refineries-but-brent-barely-moves/"
+        }
+      ],
+      "criado_em": "2026-12-25T12:26",
+      "atualizado_em": "2026-12-25T12:26"
+    },
+    {
+      "titulo": "Finlândia diz ter abatido provável míssil russo com explosivos no seu espaço aéreo, e Otan declara apoio",
+      "sinal": "risk_off",
+      "resumo": "O presidente finlandês, Alexander Stubb, disse que o objeto abatido na quarta-feira no espaço aéreo do país era provavelmente um míssil russo com explosivos, e que não há base para crer num ato intencional contra a Finlândia. O governo convocou o embaixador russo. O secretário-geral da Otan, Mark Rutte, declarou unidade total com o aliado e reforço das defesas no flanco leste.",
+      "impacto": "Mais prêmio de risco geopolítico na Europa, com efeito indireto no BOVA11 pela aversão ao risco e em PETR4 e PRIO3 pela energia. A leitura finlandesa de que não foi intencional contém a escalada.",
+      "especulacao": "",
       "n_noticias": 8,
       "noticias": [
         {
-          "id": "47cd5e1da6e8",
-          "titulo": "Altman says OpenAI has slowed its AI progress, wants US agency to cap how smart AI gets",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "21:54",
-          "link": "https://investinglive.com/stocks/altman-says-openai-has-slowed-its-ai-progress-wants-us-agency-to-cap-how-smart-ai-gets/"
-        },
-        {
-          "id": "3dc848ce1744",
-          "titulo": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-          "fonte": "MarketWatch",
-          "data": "2026-12-23",
-          "hora": "21:44",
-          "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"
-        },
-        {
-          "id": "51f027205087",
-          "titulo": "OpenAI's Altman: Eventually, agency will have to place limits on AI.",
+          "id": "36fc5b840b4f",
+          "titulo": "Finland's foreign minister: summoned Russian ambassador, reiterated demand for explanation over serious airspace violation",
           "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "21:00",
-          "link": "https://www.financialjuice.com/News/9906590/OpenAIs-Altman-Eventually-agency-will-have-to-place-limits-on-AI.aspx?xy=rss"
+          "data": "2026-12-25",
+          "hora": "12:18",
+          "link": "https://www.financialjuice.com/News/9907995/Finlands-foreign-minister-summoned-Russian-ambassador-reiterated-demand-for-explanation-over-serious-airspace-violation.aspx?xy=rss"
         },
         {
-          "id": "42800222eecb",
-          "titulo": "OpenAI's Sam Altman: OpenAI's commitment to safety does not depend on whether or how governments regulate AI",
+          "id": "bb62531b4134",
+          "titulo": "Nato's Rutte: Nato stands in complete unity with ally Finland",
           "fonte": "FinancialJuice",
-          "data": "2026-12-23",
-          "hora": "20:57",
-          "link": "https://www.financialjuice.com/News/9906589/OpenAIs-Sam-Altman-OpenAIs-commitment-to-safety-does-not-depend-on-whether-or-how-governments-regulate-AI.aspx?xy=rss"
+          "data": "2026-12-25",
+          "hora": "11:36",
+          "link": "https://www.financialjuice.com/News/9907981/Natos-Rutte-Nato-stands-in-complete-unity-with-ally-Finland.aspx?xy=rss"
         },
         {
-          "id": "8030bb3e963b",
-          "titulo": "OpenAI's $90 billion computing bill may force its IPO. Will the market have another case of indigestion?",
-          "fonte": "ForexLive",
-          "data": "2026-12-23",
-          "hora": "20:11",
-          "link": "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/"
+          "id": "0c921f9ae8a1",
+          "titulo": "Nato's Rutte: we will keep bolstering defenses along eastern flank",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "11:36",
+          "link": "https://www.financialjuice.com/News/9907980/Natos-Rutte-we-will-keep-bolstering-defenses-along-eastern-flank.aspx?xy=rss"
         },
         {
-          "id": "85a1968d98d4",
-          "titulo": "Sam Altman quer que os EUA limitem o quanto a IA pode superar a inteligência humana",
-          "fonte": "Exame",
-          "data": "2026-12-23",
-          "hora": "19:07",
-          "link": "https://exame.com/inteligencia-artificial/sam-altman-quer-que-os-eua-limitem-o-quanto-a-ia-pode-superar-a-inteligencia-humana/"
+          "id": "ba933ed21a82",
+          "titulo": "Nato's Rutte on Wednesday Incident: Another perilous episode stemming from Russia's war on Ukraine",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "11:36",
+          "link": "https://www.financialjuice.com/News/9907979/Natos-Rutte-on-Wednesday-Incident-Another-perilous-episode-stemming-from-Russias-war-on-Ukraine.aspx?xy=rss"
         },
         {
-          "id": "13033d920eb7",
-          "titulo": "Microsoft: OpenAI's Problem Is Your Opportunity",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-23",
-          "hora": "18:33",
-          "link": "https://seekingalpha.com/article/4980011-microsoft-openai-problem-is-your-opportunity?source=feed_all_articles"
+          "id": "35940b726ad3",
+          "titulo": "Nato's Rutte: I've maintained close contact with Finland's president",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "11:36",
+          "link": "https://www.financialjuice.com/News/9907978/Natos-Rutte-Ive-maintained-close-contact-with-Finlands-president.aspx?xy=rss"
         },
         {
-          "id": "d9e7fbaa8d09",
-          "titulo": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-          "fonte": "MarketWatch",
-          "data": "2026-12-23",
-          "hora": "10:58",
-          "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories"
+          "id": "6c541f9b3b09",
+          "titulo": "Finland's President Stubb: in contact with allies and Nato Secretary General Mark Rutte",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:47",
+          "link": "https://www.financialjuice.com/News/9907961/Finlands-President-Stubb-in-contact-with-allies-and-Nato-Secretary-General-Mark-Rutte.aspx?xy=rss"
+        },
+        {
+          "id": "523e35a3b74d",
+          "titulo": "Finland's President Stubb: No basis to believe this was intentional act against Finland",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:46",
+          "link": "https://www.financialjuice.com/News/9907960/Finlands-President-Stubb-No-basis-to-believe-this-was-intentional-act-against-Finland.aspx?xy=rss"
+        },
+        {
+          "id": "0ffb5c616b85",
+          "titulo": "Finland's President Stubb: Object shot down Wednesday in Finnish airspace likely a Russian missile with explosives",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "10:45",
+          "link": "https://www.financialjuice.com/News/9907959/Finlands-President-Stubb-Object-shot-down-Wednesday-in-Finnish-airspace-likely-a-Russian-missile-with-explosives.aspx?xy=rss"
         }
       ],
-      "criado_em": "2026-12-23T22:12",
-      "atualizado_em": "2026-12-23T22:12"
+      "criado_em": "2026-12-25T12:26",
+      "atualizado_em": "2026-12-25T12:26"
     },
     {
-      "titulo": "S&P e Fitch cortam a nota de crédito da CSN por queima de caixa e risco de quebra de cláusulas da dívida",
-      "sinal": "risk_off",
-      "resumo": "A S&P baixou a CSN de B- para CCC+, com perspectiva negativa, e a Fitch de CCC+ para CCC. A Fitch chama a estrutura de capital de insustentável e diz que as vendas de ativos já acertadas não bastam sem nova injeção de capital próprio. Depois dos cortes, a ação fechou esta quarta-feira a R$ 2,97 (+0,34%).",
-      "impacto": "CSNA3 é o ativo diretamente atingido: nota mais baixa encarece a rolagem da dívida e aumenta a pressão por um aumento de capital, que diluiria o acionista. A venda da CSN Cimentos (R$ 12,70 bilhões) ainda depende da ANEEL e dos reguladores chineses.",
-      "especulacao": "A Fitch projeta que, sem capital novo, a alavancagem líquida suba para cerca de 6 vezes e fique elevada pelo menos até o primeiro semestre de 2028.",
-      "n_noticias": 3,
-      "noticias": [
-        {
-          "id": "100a1d50d8ce",
-          "titulo": "CSN, Petrobras, Sabesp, Axia, Banrisul e mais ações para acompanhar hoje",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:57",
-          "link": "https://www.infomoney.com.br/mercados/csn-petrobras-sabesp-axia-banrisul-e-mais-acoes-para-acompanhar-hoje/"
-        },
-        {
-          "id": "15d4f545819c",
-          "titulo": "CSN (CSNA3) tem notas crédito rebaixadas por S&P e Fitch",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:56",
-          "link": "https://www.infomoney.com.br/mercados/csn-csna3-tem-notas-credito-rebaixadas-por-sp-e-fitch/"
-        },
-        {
-          "id": "a64a7e17f6e1",
-          "titulo": "Maior baixa do Ibovespa em 2026, ação da CSN (CSNA3) volta a patamares de 2016",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:50",
-          "link": "https://www.infomoney.com.br/mercados/maior-baixa-do-ibovespa-em-2026-acao-da-csn-csna3-volta-a-patamares-de-2016/"
-        }
-      ],
-      "criado_em": "2026-12-23T12:00",
-      "atualizado_em": "2026-12-23T12:00"
-    },
-    {
-      "titulo": "Axia aprova resgatar as últimas ações preferenciais classe C por R$ 2,2 bilhões",
+      "titulo": "Rússia acusa Ucrânia de 3.210 violações da trégua de Natal, mas Kremlin diz que o cessar-fogo funciona",
       "sinal": "neutro",
-      "resumo": "O conselho aprovou o resgate de 44,5 milhões de ações PNC a R$ 49,97 cada. A data de corte é 28 de dezembro, e os papéis ficam ex-direitos no dia 29. Quem preferir pode converter em ordinárias, na proporção de uma para uma, entre 4 e 6 de janeiro.",
-      "impacto": "AXIA3 fechou a R$ 49,85 (+1,53%), quase igual ao valor do resgate, o que deixa a escolha entre dinheiro e conversão equilibrada. A segunda-feira, 28, é o único pregão até a data de corte.",
-      "especulacao": "",
-      "n_noticias": 3,
+      "resumo": "O Ministério da Defesa russo acusou a Ucrânia de violar o cessar-fogo 3.210 vezes em 24 horas e disse que as suas tropas cumprem a trégua. O Kremlin afirmou, ainda assim, que o cessar-fogo está em vigor e que espera êxito em pausas futuras. A trégua de 48 horas começou na quarta-feira à noite.",
+      "impacto": "Uma pausa duradoura tiraria prêmio de risco do petróleo (PETR4, PRIO3) e ajudaria os ativos de risco em geral; por agora, as acusações deixam a direção em aberto.",
+      "especulacao": "A Ucrânia propôs ao governo Trump estender o cessar-fogo para além de 8 de janeiro, segundo a Axios; não há acordo anunciado.",
+      "n_noticias": 7,
       "noticias": [
         {
-          "id": "100a1d50d8ce",
-          "titulo": "CSN, Petrobras, Sabesp, Axia, Banrisul e mais ações para acompanhar hoje",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:57",
-          "link": "https://www.infomoney.com.br/mercados/csn-petrobras-sabesp-axia-banrisul-e-mais-acoes-para-acompanhar-hoje/"
+          "id": "4d6c83543f9c",
+          "titulo": "Kremlin on Russia's defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "09:45",
+          "link": "https://www.financialjuice.com/News/9907937/Kremlin-on-Russias-defense-ministry-accusing-Ukraine-of-multiple-ceasefire-breaches-ceasefire-is-effective-hopes-future-pauses-in-fighting-succeed.aspx?xy=rss"
         },
         {
-          "id": "1a41afe430a4",
-          "titulo": "Axia Energia (AXIA3) aprova resgate de R$ 2,2 bilhões em ações preferenciais",
-          "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "11:22",
-          "link": "https://www.infomoney.com.br/mercados/axia-energia-axia3-aprova-resgate-de-r-22-bilhoes-em-acoes-preferenciais/"
+          "id": "284e9f87dd2c",
+          "titulo": "Russian forces respond appropriately to all Ukrainian ceasefire breaches - RIA",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "09:03",
+          "link": "https://www.financialjuice.com/News/9907935/Russian-forces-respond-appropriately-to-all-Ukrainian-ceasefire-breaches---RIA.aspx?xy=rss"
         },
         {
-          "id": "6f47f9ff54c0",
-          "titulo": "Casas Bahia, Cemig, PetroRecôncavo, Axia, Isa e mais ações para acompanhar hoje",
-          "fonte": "InfoMoney",
-          "data": "2026-12-22",
-          "hora": "11:23",
-          "link": "https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/"
+          "id": "35856bfe9db1",
+          "titulo": "Russian defense ministry: Ukrainian forces continue attacks despite ceasefire - RIA",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "09:02",
+          "link": "https://www.financialjuice.com/News/9907934/Russian-defense-ministry-Ukrainian-forces-continue-attacks-despite-ceasefire---RIA.aspx?xy=rss"
+        },
+        {
+          "id": "2be9878db91a",
+          "titulo": "Russian defence ministry: Ukraine breached ceasefire 3,210 times in past 24 hours",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "09:02",
+          "link": "https://www.financialjuice.com/News/9907931/Russian-defence-ministry-Ukraine-breached-ceasefire-3210-times-in-past-24-hours.aspx?xy=rss"
+        },
+        {
+          "id": "f529a1f0595b",
+          "titulo": "Russian Defence Ministry: Russian troops strictly comply with ceasefire",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-25",
+          "hora": "09:00",
+          "link": "https://www.financialjuice.com/News/9907929/Russian-Defence-Ministry-Russian-troops-strictly-comply-with-ceasefire.aspx?xy=rss"
+        },
+        {
+          "id": "c8e5bebbf510",
+          "titulo": "Russia and Ukraine start a 48-hour holiday truce",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-23",
+          "hora": "21:02",
+          "link": "https://www.financialjuice.com/News/9906592/Russia-and-Ukraine-start-a-48-hour-holiday-truce.aspx?xy=rss"
+        },
+        {
+          "id": "f3116696e70c",
+          "titulo": "Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8 - Axios",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-23",
+          "hora": "19:23",
+          "link": "https://www.financialjuice.com/News/9906521/Zelenskiy-Ukraine-has-proposed-to-Trump-administration-extending-Ukraine-Russia-ceasefire-beyond-January-8---Axios.aspx?xy=rss"
         }
       ],
-      "criado_em": "2026-12-23T12:00",
-      "atualizado_em": "2026-12-23T12:00"
+      "criado_em": "2026-12-25T12:26",
+      "atualizado_em": "2026-12-25T12:26"
     },
     {
-      "titulo": "PRIO aprova R$ 1,15 bilhão em dividendos e recompra de até 74,3 milhões de ações",
-      "sinal": "risk_on",
-      "resumo": "O dividendo é de cerca de R$ 1,46 por ação, com pagamento a 21 de janeiro. Tem direito quem estiver posicionado a 30 de dezembro; a ação fica ex-dividendo a 4 de janeiro. A empresa cancela cerca de 82,5 milhões de ações em tesouraria, e a recompra pode chegar a 10% dos papéis em circulação.",
-      "impacto": "PRIO3: o dividendo equivale a cerca de 2,58% do fechamento de R$ 56,53, e a recompra dá suporte ao papel. O anúncio saiu depois do fechamento, por isso a reação só aparece na segunda-feira, 28. A 4 de janeiro o preço desconta o provento: não será queda real.",
-      "especulacao": "",
+      "titulo": "Banco Central prevê crescimento de apenas 0,7% em 2027, com crédito caro e Bolsa mais dependente do estrangeiro",
+      "sinal": "risk_off",
+      "resumo": "As empresas brasileiras entram em 2027 com menos demanda, crédito caro e pressão de custos, e o Banco Central projeta crescimento de apenas 0,7%, segundo o InfoMoney. Os juros elevados e a saída de investidores locais aumentaram o peso do capital externo no Ibovespa. A Selic está em 13,75%, mantida pelo Copom em 9 de dezembro.",
+      "impacto": "Demanda fraca e juro alto pesam sobre CYRE3, MRVE3 e AMER3 e sobre a inadimplência de BBAS3, BBDC4 e ITUB4; menos investidor local pesa sobre o giro de B3SA3. O BOVA11 fica mais sensível ao fluxo externo.",
+      "especulacao": "O InfoMoney antecipa mais volatilidade no Ibovespa em 2027 por causa dessa dependência; é uma projeção.",
       "n_noticias": 2,
       "noticias": [
         {
-          "id": "df0a20d8b11f",
-          "titulo": "PRIO (PRIO3) aprova recompra de até 74,3 milhões de ações e dividendos de R$ 1,15 bi",
+          "id": "075ba2f55443",
+          "titulo": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
           "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "21:46",
-          "link": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi/"
+          "data": "2026-12-25",
+          "hora": "10:00",
+          "link": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/"
         },
         {
-          "id": "499e7d40923d",
-          "titulo": "PRIO e Brava caem com baixa do petróleo, mas longe das mínimas; Petrobras sobe",
+          "id": "6004d0461843",
+          "titulo": "Empresas entram em 2027 com menos demanda, crédito caro e pressão sobre custos",
           "fonte": "InfoMoney",
-          "data": "2026-12-23",
-          "hora": "21:32",
-          "link": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/"
+          "data": "2026-12-25",
+          "hora": "08:00",
+          "link": "https://www.infomoney.com.br/business/empresas-entram-em-2027-com-menos-demanda-credito-caro-e-pressao-sobre-custos/"
         }
       ],
-      "criado_em": "2026-12-23T22:12",
-      "atualizado_em": "2026-12-23T22:12"
+      "criado_em": "2026-12-25T12:26",
+      "atualizado_em": "2026-12-25T12:26"
+    },
+    {
+      "titulo": "Lula prepara o quarto mandato com um Congresso mais à direita e admite custo de vida alto",
+      "sinal": "neutro",
+      "resumo": "A menos de duas semanas da posse, Lula reconheceu que o custo de vida está alto e prometeu impedir a volta das bets. O Congresso que toma posse em 2027 é mais à direita do que o atual.",
+      "impacto": "A base no Congresso condiciona o ajuste das contas públicas, que mexe com os juros longos, o real e o BOVA11, e com mais força com as estatais PETR4 e BBAS3.",
+      "especulacao": "O InfoMoney prevê embates com a oposição e dificuldade para aprovar propostas do governo.",
+      "n_noticias": 2,
+      "noticias": [
+        {
+          "id": "00a2c8c93210",
+          "titulo": "Lula terá um Congresso mais à direita: quais os riscos para 2027?",
+          "fonte": "InfoMoney",
+          "data": "2026-12-25",
+          "hora": "10:00",
+          "link": "https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/"
+        },
+        {
+          "id": "e2b9b5d52143",
+          "titulo": "Lula defende combate às facções, admite custo de vida alto e promete impedir volta das bets",
+          "fonte": "Exame",
+          "data": "2026-12-25",
+          "hora": "08:58",
+          "link": "https://exame.com/brasil/lula-defende-combate-as-faccoes-admite-custo-de-vida-alto-e-promete-impedir-volta-das-bets/"
+        }
+      ],
+      "criado_em": "2026-12-25T12:26",
+      "atualizado_em": "2026-12-25T12:26"
     }
   ]
 }
