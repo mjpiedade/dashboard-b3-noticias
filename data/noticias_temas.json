@@ -1,15 +1,363 @@
 {
-  "atualizado_em": "2026-12-30T18:04",
-  "total_feed": 363,
+  "atualizado_em": "2026-12-30T21:05",
+  "total_feed": 420,
   "temas": [
     {
-      "titulo": "Petróleo volta a cair com alta inesperada dos estoques americanos; navio-tanque é atingido em Jazan",
-      "sinal": "neutro",
-      "resumo": "Os estoques de petróleo dos EUA subiram 4,96 milhões de barris na semana, acima do esperado, e os de destilados cresceram 4,38 milhões. O WTI recuava cerca de 2%, para perto de US$ 77. O número de sondas de petróleo ativas nos EUA ficou estável, em 477. A agência marítima britânica UKMTO informou que um navio-tanque foi atingido por um projétil junto à refinaria saudita de Jazan, com a tripulação a salvo.",
-      "impacto": "PETR4 caía 0,85% e PRIO3 subia 0,13% por volta das 15h. Barril mais barato alivia a inflação e o diesel, mas reduz a receita das duas. Atenção à cotação do Brent: a referência passa de fevereiro para março, cerca de US$ 2 mais barato, e essa diferença não é queda do mercado.",
-      "especulacao": "O Axios relata que Trump ainda avalia retomar operações de combate no Irã; não há decisão anunciada. O ataque dos Houthis a instalações da Aramco segue como reivindicação do grupo, sem confirmação saudita no feed.",
-      "n_noticias": 30,
+      "titulo": "Ata do Fed: quase todos os dirigentes veem novas altas de juros como apropriadas",
+      "sinal": "risk_off",
+      "resumo": "Todos apoiaram a alta de 0,25 ponto de dezembro, que levou o juro à faixa de 4,00% a 4,25%. A maioria avaliou que o avanço rumo à meta de 2% de inflação parou, e dois ou três admitiram altas maiores que 0,25 ponto se isso não mudar. Depois da divulgação, as bolsas dos EUA ampliaram as perdas, mas os juros dos Treasuries e o dólar recuaram um pouco. O título de 10 anos caminha para fechar o ano acima de 5%, o que não acontece desde 2001.",
+      "impacto": "Juro americano alto por mais tempo encarece o capital e pesa sobre endividadas como CSNA3 e BEEF3, além de reduzir o prêmio do Brasil para o estrangeiro. No crédito, o prêmio de risco do high yield (o juro a mais que essas empresas pagam acima do Tesouro) era de 3,52 p.p. em 28/12, alta de 0,29 p.p. em 30 dias. O índice de risco de crédito do app está em 75,90 (tenso).",
+      "especulacao": "O mercado atribui cerca de 85% de chance a nova alta em janeiro. O Goldman Sachs projeta só mais essa e o primeiro corte em novembro de 2027. São apostas e projeções.",
+      "n_noticias": 36,
       "noticias": [
+        {
+          "id": "a04c7dd4c50f",
+          "titulo": "Event calendar in Asia Thursday, Dec. 31, 2026: China PMIs after impactful FOMC minutes",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "20:54",
+          "link": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/"
+        },
+        {
+          "id": "f0fd0477d3e3",
+          "titulo": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+          "fonte": "MarketWatch",
+          "data": "2026-12-30",
+          "hora": "19:42",
+          "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+        },
+        {
+          "id": "bcbd428ae45e",
+          "titulo": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+          "fonte": "MarketWatch",
+          "data": "2026-12-30",
+          "hora": "19:41",
+          "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
+        },
+        {
+          "id": "5a5b5209d1cc",
+          "titulo": "Maioria do Fed considerou que novas altas de juros seriam apropriadas, diz ata",
+          "fonte": "InfoMoney",
+          "data": "2026-12-30",
+          "hora": "19:20",
+          "link": "https://www.infomoney.com.br/mercados/maioria-do-fed-considerou-que-novas-altas-de-juros-seriam-apropriadas-diz-ata/"
+        },
+        {
+          "id": "9476b35b86f6",
+          "titulo": "Fed minutes: Almost all participants see further rate hikes as appropriate",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "19:05",
+          "link": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
+        },
+        {
+          "id": "b2cf92711794",
+          "titulo": "Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:02",
+          "link": "https://www.financialjuice.com/News/9912019/Fed-staff-inflation-forecast-was-higher-than-the-one-prepared-for-October-meeting-outlook-for-GDP-growth-in-2026-and-2027-was-a-little-stronger.aspx"
+        },
+        {
+          "id": "48745b43aef4",
+          "titulo": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:02",
+          "link": "https://www.financialjuice.com/News/9912017/Fed-Minutes-Many-participants-observed-financial-conditions-had-tightened-somewhat-but-on-balance-were-not-restraining-aggregate-demand.aspx"
+        },
+        {
+          "id": "86592d409cff",
+          "titulo": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:01",
+          "link": "https://www.financialjuice.com/News/9912016/Fed-Minutes-Several-participants-noted-that-recent-price-pressures-had-become-more-widespread-across-sectors.aspx"
+        },
+        {
+          "id": "610f496deb1c",
+          "titulo": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:01",
+          "link": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx"
+        },
+        {
+          "id": "0819cbbe7d3d",
+          "titulo": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:01",
+          "link": "https://www.financialjuice.com/News/9912014/Fed-Minutes-A-number-of-participants-noted-cybersecurity-incidents-could-exacerbate-downside-risks.aspx"
+        },
+        {
+          "id": "492be0b02b54",
+          "titulo": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:01",
+          "link": "https://www.financialjuice.com/News/9912013/Fed-Minutes-A-few-participants-noted-that-a-policy-stance-sufficiently-restrictive-to-achieve-the-2-inflation-goal-may-be-associated-with-softening-labor-market-conditions.aspx"
+        },
+        {
+          "id": "df192e56ac69",
+          "titulo": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:01",
+          "link": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx"
+        },
+        {
+          "id": "81db96d665fb",
+          "titulo": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:01",
+          "link": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx"
+        },
+        {
+          "id": "3b6a15c4c484",
+          "titulo": "Fed Minutes: Almost all participants at December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:00",
+          "link": "https://www.financialjuice.com/News/9912010/Fed-Minutes-Almost-all-participants-at-December-8-9-meeting-judged-further-rate-hikes-would-likely-be-appropriate-under-their-baseline-outlooks.aspx"
+        },
+        {
+          "id": "52a17538a40d",
+          "titulo": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:00",
+          "link": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx"
+        },
+        {
+          "id": "f734435d1c82",
+          "titulo": "Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:00",
+          "link": "https://www.financialjuice.com/News/9912008/Fed-Minutes-Some-participants-raised-their-rate-path-outlook-relative-to-September-projections-citing-stronger-economic-activity-broader-and-more-persistent-inflation-and-upside-risks-to-inflation.aspx"
+        },
+        {
+          "id": "f6a7a8065b66",
+          "titulo": "Fed Minutes: All participants supported a 25-basis-point rate hike",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:00",
+          "link": "https://www.financialjuice.com/News/9912007/Fed-Minutes-All-participants-supported-a-25-basis-point-rate-hike.aspx"
+        },
+        {
+          "id": "185d8432802b",
+          "titulo": "FOMC meeting minutes ahead. Stocks under pressure and near the lows for the day.",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "18:55",
+          "link": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/"
+        },
+        {
+          "id": "8cac87809136",
+          "titulo": "Fed alerta para pressão da IA na inflação dos EUA e sinaliza alta de juros em 2027",
+          "fonte": "Exame",
+          "data": "2026-12-30",
+          "hora": "16:44",
+          "link": "https://exame.com/invest/mercados/fed-alerta-para-pressao-da-ia-na-inflacao-dos-eua-e-sinaliza-alta-de-juros-em-2027/"
+        },
+        {
+          "id": "3ad64ba7b786",
+          "titulo": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+          "fonte": "MarketWatch",
+          "data": "2026-12-30",
+          "hora": "16:41",
+          "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+        },
+        {
+          "id": "e1a70559a21f",
+          "titulo": "Effective Fed Funds Rate 4.14% Dec. 29 vs 4.14% Dec. 28",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "13:59",
+          "link": "https://www.financialjuice.com/News/9911729/Effective-Fed-Funds-Rate-414-Dec-29-vs-414-Dec-28.aspx?xy=rss"
+        },
+        {
+          "id": "4de9703123cc",
+          "titulo": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "13:22",
+          "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/"
+        },
+        {
+          "id": "a30dda4efd21",
+          "titulo": "Secured overnight financing rate 4.21% Dec. 29th vs 4.22% December 28th",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "13:00",
+          "link": "https://www.financialjuice.com/News/9911682/Secured-overnight-financing-rate-421-Dec-29th-vs-422-December-28th.aspx?xy=rss"
+        },
+        {
+          "id": "d6bb3378befd",
+          "titulo": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "11:06",
+          "link": "https://investinglive.com/news/investinglive-european-session-wrap-markets-in-a-quiet-mood-as-the-year-winds-down/"
+        },
+        {
+          "id": "5e9f9b2d87a1",
+          "titulo": "Fed Interest Rate Probabilities",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "06:30",
+          "link": "https://www.financialjuice.com/News/9911382/Fed-Interest-Rate-Probabilities.aspx?xy=rss"
+        },
+        {
+          "id": "eb5658e55c1f",
+          "titulo": "Gold's December seasonality looks set to fall flat, will January suffer the same fate?",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "06:15",
+          "link": "https://investinglive.com/commodities/gold-s-december-seasonality-looks-set-to-fall-flat-will-january-suffer-the-same-fate/"
+        },
+        {
+          "id": "afa67a6edcf4",
+          "titulo": "Is the Santa Claus rally already running out of Christmas cheer?",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "05:40",
+          "link": "https://investinglive.com/stocks/is-the-santa-claus-rally-already-running-out-of-christmas-cheer/"
+        },
+        {
+          "id": "0ef67eee247f",
+          "titulo": "The US economy looks fine. That may not protect your shares",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "02:08",
+          "link": "https://investinglive.com/stocks/the-us-economy-looks-fine-that-may-not-protect-your-shares/"
+        },
+        {
+          "id": "404e3ed38b21",
+          "titulo": "US 7-Year Note Auction",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-29",
+          "hora": "18:02",
+          "link": "https://www.financialjuice.com/News/9910739/US-7-Year-Note-Auction.aspx?xy=rss"
+        },
+        {
+          "id": "51654b890449",
+          "titulo": "US 7-Year Bid-to-Cover Actual 2.3 (Forecast -, Previous 2.430)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-29",
+          "hora": "18:01",
+          "link": "https://www.financialjuice.com/News/9910738/US-7-Year-Bid-to-Cover-Actual-23-Forecast---Previous-2430.aspx?xy=rss"
+        },
+        {
+          "id": "5a5c213f9f71",
+          "titulo": "US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-29",
+          "hora": "18:01",
+          "link": "https://www.financialjuice.com/News/9910737/US-7-Year-High-Yield-Actual-4985-Forecast---Previous-4708.aspx?xy=rss"
+        },
+        {
+          "id": "40031b68f92f",
+          "titulo": "Treasury WI 7y yield 4.970% before the $44 billion auction",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-29",
+          "hora": "18:00",
+          "link": "https://www.financialjuice.com/News/9910735/Treasury-WI-7y-yield-4970-before-the-44-billion-auction.aspx?xy=rss"
+        },
+        {
+          "id": "04c7217301c6",
+          "titulo": "How weak U.S. Treasury auctions are leading global bond markets lower",
+          "fonte": "MarketWatch",
+          "data": "2026-12-29",
+          "hora": "12:36",
+          "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories"
+        },
+        {
+          "id": "10ba9428a68a",
+          "titulo": "Fed Interest Rate Probabilities",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-29",
+          "hora": "06:27",
+          "link": "https://www.financialjuice.com/News/9910146/Fed-Interest-Rate-Probabilities.aspx?xy=rss"
+        },
+        {
+          "id": "6fac3291ed0d",
+          "titulo": "Connecting the dots: Why weak Treasury auctions could become a problem for Wall Street",
+          "fonte": "ForexLive",
+          "data": "2026-12-29",
+          "hora": "05:35",
+          "link": "https://investinglive.com/education/connecting-the-dots-why-weak-treasury-auctions-could-become-a-problem-for-wall-street/"
+        },
+        {
+          "id": "6a0133f8fe9c",
+          "titulo": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
+          "fonte": "ForexLive",
+          "data": "2026-12-29",
+          "hora": "00:39",
+          "link": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/"
+        }
+      ],
+      "criado_em": "2026-12-29T14:19",
+      "atualizado_em": "2026-12-30T21:05"
+    },
+    {
+      "titulo": "Petróleo cai pela quinta sessão seguida e WTI fecha a US$ 76,36",
+      "sinal": "neutro",
+      "resumo": "O WTI recuou 3,26%. O Brent para março caiu 3,28%, a US$ 84,32, e o contrato de fevereiro terminou a US$ 87,03, queda de 2,62%. O InfoMoney atribui o movimento ao excesso de oferta e à alta dos estoques dos EUA, que subiram 4,96 milhões de barris na semana. A queda veio apesar do navio-tanque atingido junto à refinaria saudita de Jazan.",
+      "impacto": "PETR4 fechou em queda de 0,33% e PRIO3 em alta de 0,67%, resistindo ao tombo do barril. Se a baixa durar, reduz a receita das duas, mas alivia a inflação e o diesel. Atenção à cotação do Brent: a passagem de fevereiro para março muda a referência em quase US$ 3, e essa diferença não é queda do mercado.",
+      "especulacao": "Os Houthis reivindicam ataques a instalações da Aramco; o feed não traz confirmação saudita.",
+      "n_noticias": 33,
+      "noticias": [
+        {
+          "id": "0923ca4266c0",
+          "titulo": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
+          "fonte": "InfoMoney",
+          "data": "2026-12-30",
+          "hora": "20:15",
+          "link": "https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/"
+        },
+        {
+          "id": "36770aad752b",
+          "titulo": "Brent crude futures settle at $87.03/bbl, down $2.34, 2.62%",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:43",
+          "link": "https://www.financialjuice.com/News/9912055/Brent-crude-futures-settle-at-8703bbl-down-234-262.aspx"
+        },
+        {
+          "id": "dbd3cd53e781",
+          "titulo": "NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:31",
+          "link": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx"
+        },
+        {
+          "id": "d22e6873e673",
+          "titulo": "NYMEX diesel Jan. futures settle at $2.9876 a gallon",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:31",
+          "link": "https://www.financialjuice.com/News/9912043/NYMEX-diesel-Jan-futures-settle-at-29876-a-gallon.aspx"
+        },
+        {
+          "id": "9a3090ee8b19",
+          "titulo": "NYMEX gasoline Jan. futures settle at $2.3985 a gallon",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "19:31",
+          "link": "https://www.financialjuice.com/News/9912042/NYMEX-gasoline-Jan-futures-settle-at-23985-a-gallon.aspx"
+        },
+        {
+          "id": "05ca37a31f72",
+          "titulo": "Gasoline Prices End 2026 At 10-Month Low",
+          "fonte": "Seeking Alpha",
+          "data": "2026-12-30",
+          "hora": "18:15",
+          "link": "https://seekingalpha.com/article/4981148-gasoline-prices-end-2026-10-month-low?source=feed_all_articles"
+        },
         {
           "id": "2d871aa167f4",
           "titulo": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 477)",
@@ -179,30 +527,6 @@
           "link": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss"
         },
         {
-          "id": "4132292d1227",
-          "titulo": "Trump is still weighing combat ops in Iran in the next few weeks - Axios.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-29",
-          "hora": "15:54",
-          "link": "https://www.financialjuice.com/News/9910648/Trump-is-still-weighing-combat-ops-in-Iran-in-the-next-few-weeks---Axios.aspx?xy=rss"
-        },
-        {
-          "id": "bfe98fd4ad30",
-          "titulo": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-29",
-          "hora": "15:52",
-          "link": "https://www.financialjuice.com/News/9910647/US-VP-Vance-and-Israels-Alon-to-discuss-way-forward-in-Iran-war---Axios.aspx?xy=rss"
-        },
-        {
-          "id": "b9f4bbc7f084",
-          "titulo": "Vance to meet Israeli National Security Adviser on Tuesday - Axios.",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-29",
-          "hora": "15:51",
-          "link": "https://www.financialjuice.com/News/9910644/Vance-to-meet-Israeli-National-Security-Adviser-on-Tuesday---Axios.aspx?xy=rss"
-        },
-        {
           "id": "5433050088fc",
           "titulo": "UKMTO gets report of incident in Hormuz on December 28th",
           "fonte": "FinancialJuice",
@@ -252,16 +576,32 @@
         }
       ],
       "criado_em": "2026-12-28T08:23",
-      "atualizado_em": "2026-12-30T18:04"
+      "atualizado_em": "2026-12-30T21:05"
     },
     {
-      "titulo": "Euro rompe o piso de dezembro e vai a US$ 1,0595; iene oscila forte com temor de intervenção",
+      "titulo": "Euro rompe o piso de dezembro e toca US$ 1,0595; iene oscila forte",
       "sinal": "neutro",
-      "resumo": "O euro perdeu o suporte de 1,0662, testado cinco vezes no mês, e era negociado perto de 1,0606. O dólar caiu de 162,79 para 162,05 ienes em pouco tempo na madrugada e depois se recuperou em parte. O Ministério das Finanças do Japão informou que não interveio no câmbio entre 27 de novembro e 28 de dezembro. O ouro rondava US$ 3.545.",
-      "impacto": "Dólar forte favorece a receita de SUZB3, KLBN11 e JBSS32 e pressiona o real, que perdia 0,79% no dia. Uma alta brusca do iene poderia forçar desmonte de posições em emergentes.",
+      "resumo": "O euro perdeu o suporte de 1,0662, testado cinco vezes no mês. O dólar australiano também caiu, para perto de US$ 0,6470. O iene se valorizou de repente e devolveu parte do ganho. O Ministério das Finanças do Japão informou que não interveio no câmbio entre 27 de novembro e 28 de dezembro. Depois da ata do Fed, o dólar recuou ligeiramente.",
+      "impacto": "Dólar forte favorece a receita de SUZB3, KLBN11 e JBSS32 e pressiona o real. Uma alta brusca do iene poderia forçar o desmonte de posições em emergentes.",
       "especulacao": "O movimento do iene alimentou a suspeita de intervenção de Tóquio nesta quarta; não há confirmação. O investingLive vê risco de o ouro testar US$ 3.500.",
-      "n_noticias": 25,
+      "n_noticias": 27,
       "noticias": [
+        {
+          "id": "47fba886ad1c",
+          "titulo": "Thursday FX Options Expiries",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "20:22",
+          "link": "https://www.financialjuice.com/News/9912107/Thursday-FX-Options-Expiries.aspx"
+        },
+        {
+          "id": "e86d0d045b06",
+          "titulo": "AUDUSD Technicals: AUDUSD sellers take back control",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "20:04",
+          "link": "https://investinglive.com/technical-analysis/audusd-technicals-audusd-sellers-take-back-control/"
+        },
         {
           "id": "5cdd0ab91387",
           "titulo": "USDCHF moves above key hourly moving averages. Stay above keeps the buyers in control.",
@@ -464,164 +804,40 @@
         }
       ],
       "criado_em": "2026-12-28T08:23",
-      "atualizado_em": "2026-12-30T17:51"
+      "atualizado_em": "2026-12-30T21:05"
     },
     {
-      "titulo": "Ata do Fed sai às 16h de Brasília com o juro americano de 10 anos em 5,06%",
-      "sinal": "risk_off",
-      "resumo": "O documento detalha a reunião de 8 e 9 de dezembro, em que o Fed endureceu o tom sobre até onde pode subir os juros. A taxa de 10 anos seguia perto de 5,06%, depois do leilão fraco de títulos de 7 anos na terça. No crédito, o prêmio de risco do high yield (o juro a mais que essas empresas pagam acima do Tesouro) era de 3,52 p.p. em 28/12, alta de 0,29 p.p. em 30 dias.",
-      "impacto": "Treasury acima de 5% encarece o capital e pesa sobre endividadas como CSNA3 e BEEF3, além de reduzir o prêmio relativo do Brasil para o estrangeiro. O índice de risco de crédito do app está em 72,40 (tenso), embora tenha recuado 3,60 pontos em sete dias.",
-      "especulacao": "O mercado aposta em nova alta do Fed em janeiro. O Goldman Sachs projeta só mais essa e o primeiro corte em novembro de 2027. São projeções.",
-      "n_noticias": 17,
-      "noticias": [
-        {
-          "id": "3ad64ba7b786",
-          "titulo": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-          "fonte": "MarketWatch",
-          "data": "2026-12-30",
-          "hora": "16:41",
-          "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
-        },
-        {
-          "id": "e1a70559a21f",
-          "titulo": "Effective Fed Funds Rate 4.14% Dec. 29 vs 4.14% Dec. 28",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-30",
-          "hora": "13:59",
-          "link": "https://www.financialjuice.com/News/9911729/Effective-Fed-Funds-Rate-414-Dec-29-vs-414-Dec-28.aspx?xy=rss"
-        },
-        {
-          "id": "4de9703123cc",
-          "titulo": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "13:22",
-          "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/"
-        },
-        {
-          "id": "a30dda4efd21",
-          "titulo": "Secured overnight financing rate 4.21% Dec. 29th vs 4.22% December 28th",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-30",
-          "hora": "13:00",
-          "link": "https://www.financialjuice.com/News/9911682/Secured-overnight-financing-rate-421-Dec-29th-vs-422-December-28th.aspx?xy=rss"
-        },
-        {
-          "id": "d6bb3378befd",
-          "titulo": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "11:06",
-          "link": "https://investinglive.com/news/investinglive-european-session-wrap-markets-in-a-quiet-mood-as-the-year-winds-down/"
-        },
-        {
-          "id": "5e9f9b2d87a1",
-          "titulo": "Fed Interest Rate Probabilities",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-30",
-          "hora": "06:30",
-          "link": "https://www.financialjuice.com/News/9911382/Fed-Interest-Rate-Probabilities.aspx?xy=rss"
-        },
-        {
-          "id": "eb5658e55c1f",
-          "titulo": "Gold's December seasonality looks set to fall flat, will January suffer the same fate?",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "06:15",
-          "link": "https://investinglive.com/commodities/gold-s-december-seasonality-looks-set-to-fall-flat-will-january-suffer-the-same-fate/"
-        },
-        {
-          "id": "afa67a6edcf4",
-          "titulo": "Is the Santa Claus rally already running out of Christmas cheer?",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "05:40",
-          "link": "https://investinglive.com/stocks/is-the-santa-claus-rally-already-running-out-of-christmas-cheer/"
-        },
-        {
-          "id": "0ef67eee247f",
-          "titulo": "The US economy looks fine. That may not protect your shares",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "02:08",
-          "link": "https://investinglive.com/stocks/the-us-economy-looks-fine-that-may-not-protect-your-shares/"
-        },
-        {
-          "id": "404e3ed38b21",
-          "titulo": "US 7-Year Note Auction",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-29",
-          "hora": "18:02",
-          "link": "https://www.financialjuice.com/News/9910739/US-7-Year-Note-Auction.aspx?xy=rss"
-        },
-        {
-          "id": "51654b890449",
-          "titulo": "US 7-Year Bid-to-Cover Actual 2.3 (Forecast -, Previous 2.430)",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-29",
-          "hora": "18:01",
-          "link": "https://www.financialjuice.com/News/9910738/US-7-Year-Bid-to-Cover-Actual-23-Forecast---Previous-2430.aspx?xy=rss"
-        },
-        {
-          "id": "5a5c213f9f71",
-          "titulo": "US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-29",
-          "hora": "18:01",
-          "link": "https://www.financialjuice.com/News/9910737/US-7-Year-High-Yield-Actual-4985-Forecast---Previous-4708.aspx?xy=rss"
-        },
-        {
-          "id": "40031b68f92f",
-          "titulo": "Treasury WI 7y yield 4.970% before the $44 billion auction",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-29",
-          "hora": "18:00",
-          "link": "https://www.financialjuice.com/News/9910735/Treasury-WI-7y-yield-4970-before-the-44-billion-auction.aspx?xy=rss"
-        },
-        {
-          "id": "04c7217301c6",
-          "titulo": "How weak U.S. Treasury auctions are leading global bond markets lower",
-          "fonte": "MarketWatch",
-          "data": "2026-12-29",
-          "hora": "12:36",
-          "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories"
-        },
-        {
-          "id": "10ba9428a68a",
-          "titulo": "Fed Interest Rate Probabilities",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-29",
-          "hora": "06:27",
-          "link": "https://www.financialjuice.com/News/9910146/Fed-Interest-Rate-Probabilities.aspx?xy=rss"
-        },
-        {
-          "id": "6fac3291ed0d",
-          "titulo": "Connecting the dots: Why weak Treasury auctions could become a problem for Wall Street",
-          "fonte": "ForexLive",
-          "data": "2026-12-29",
-          "hora": "05:35",
-          "link": "https://investinglive.com/education/connecting-the-dots-why-weak-treasury-auctions-could-become-a-problem-for-wall-street/"
-        },
-        {
-          "id": "6a0133f8fe9c",
-          "titulo": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
-          "fonte": "ForexLive",
-          "data": "2026-12-29",
-          "hora": "00:39",
-          "link": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/"
-        }
-      ],
-      "criado_em": "2026-12-29T14:19",
-      "atualizado_em": "2026-12-30T17:51"
-    },
-    {
-      "titulo": "Google confirma roubo de código de IA em invasão no Natal; Congresso dos EUA ouvirá chefes do setor em fevereiro",
+      "titulo": "Google confirma roubo de código do Gemini 4, e Musk diz que partiu dele o corte da Anthropic",
       "sinal": "neutro",
-      "resumo": "O Google informou que um invasor copiou código de seus modelos Gemini a partir de um ambiente de testes em nuvem, nos dias 24 e 25. Segundo o Financial Times, o FBI investiga o caso. Musk, Zuckerberg, Altman, Pichai e Amodei vão depor no Congresso em 9 de fevereiro.",
+      "resumo": "A Alphabet informou ao regulador que um invasor copiou código de dois modelos Gemini 4 em um ambiente de testes, nos dias 24 e 25. A empresa não encontrou sinais de acesso a dados de clientes. Musk afirmou que foi ele quem suspendeu por alguns dias o uso da Anthropic na SpaceX e na Tesla. Os chefes do setor vão depor no Congresso dos EUA em 9 de fevereiro.",
       "impacto": "Efeito direto nulo nos ativos da carteira. O risco é regulatório: regras mais duras para IA nos EUA atingiriam as empresas que mais pesam nos índices globais, com reflexo em BOVA11 pelo humor externo.",
-      "especulacao": "O New York Times relata que a SpaceX usou o Claude em segredo para treinar o Grok e que a Anthropic cortou o acesso da SpaceX e da Tesla no mês passado. O feed não traz confirmação das empresas.",
-      "n_noticias": 10,
+      "especulacao": "O New York Times relata versão diferente: a Anthropic é que teria cortado o acesso, após a SpaceX usar o Claude em segredo para treinar o Grok. Uma fonte diz que a Anthropic também foi alvo de tentativa de invasão, sem sucesso. Não se sabe se os parâmetros dos modelos do Google foram levados.",
+      "n_noticias": 13,
       "noticias": [
+        {
+          "id": "e2d58069ecc3",
+          "titulo": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "19:39",
+          "link": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/"
+        },
+        {
+          "id": "144bdc2291c0",
+          "titulo": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "18:32",
+          "link": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx"
+        },
+        {
+          "id": "ea8a7905716e",
+          "titulo": "Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over \"tainted data\" dispute. $TSLA $SPCX $ANT",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "18:18",
+          "link": "https://www.financialjuice.com/News/9911988/Musk-I-was-the-one-who-briefly-cut-Anthropic-usage-off-at-SpaceX-and-Tesla-over-tainted-data-dispute-TSLA-SPCX-ANT.aspx"
+        },
         {
           "id": "16815eff04ba",
           "titulo": "Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA",
@@ -704,16 +920,48 @@
         }
       ],
       "criado_em": "2026-12-30T17:51",
-      "atualizado_em": "2026-12-30T17:51"
+      "atualizado_em": "2026-12-30T21:05"
     },
     {
-      "titulo": "Ibovespa oscila perto da estabilidade e dólar sobe a R$ 5,72 no último pregão do ano; juros prefixados caem",
+      "titulo": "Dólar encerra 2026 a R$ 5,72, com alta de 4,34%, e Ibovespa também sobe mais de 4% no ano",
       "sinal": "neutro",
-      "resumo": "O índice recuava 0,28%, aos 168.131 pontos, por volta das 15h, depois de ter avançado mais cedo. O dólar subia 0,79% à espera da ata do Fed. No Tesouro Direto, o prefixado 2029 foi de 13,45% para 13,24% ao ano.",
-      "impacto": "JBSS32 era o destaque da carteira, com alta de 5,68%, seguida de BEEF3 (+4,70%) e MRVE3 (+1,51%); o feed não traz notícia que explique o movimento da JBS. CSNA3 (-1,56%) e PETR4 (-0,85%) pesavam. Juro menor ajuda CYRE3 e MRVE3.",
+      "resumo": "A moeda variou entre R$ 4,89 e R$ 5,97 em 2026. O real perdeu 8,74% só no quarto trimestre, a maior queda trimestral desde o fim de 2024, segundo a Elos Ayta. Nos juros, o DI para janeiro de 2028 caiu 5 pontos-base, a 13,365%, e o de 2035 ficou estável.",
+      "impacto": "BOVA11 perdeu 0,59% no último pregão. Na carteira, JBSS32 (+4,94%) e BEEF3 (+4,12%) foram os destaques, sem notícia no feed que explique o movimento; CSNA3 (-3,67%) e BBAS3 (-1,86%) lideraram as quedas. Dólar mais caro ajuda SUZB3, KLBN11 e JBSS32 e atrapalha a inflação.",
       "especulacao": "",
-      "n_noticias": 8,
+      "n_noticias": 12,
       "noticias": [
+        {
+          "id": "3fc5f0130f52",
+          "titulo": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72; Ibovespa também avança acima de 4% no ano",
+          "fonte": "G1 Economia",
+          "data": "2026-12-30",
+          "hora": "21:03",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml"
+        },
+        {
+          "id": "34795bd06d87",
+          "titulo": "Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal",
+          "fonte": "InfoMoney",
+          "data": "2026-12-30",
+          "hora": "20:21",
+          "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/"
+        },
+        {
+          "id": "84e739596622",
+          "titulo": "DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed",
+          "fonte": "InfoMoney",
+          "data": "2026-12-30",
+          "hora": "20:06",
+          "link": "https://www.infomoney.com.br/mercados/dis-fecham-ultima-sessao-do-ano-em-leve-baixa-apos-caged-fraco-e-ata-do-fed/"
+        },
+        {
+          "id": "7deae96f4549",
+          "titulo": "Dólar opera em alta de olho em ata do Fed; Ibovespa avança",
+          "fonte": "G1 Economia",
+          "data": "2026-12-30",
+          "hora": "17:48",
+          "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml"
+        },
         {
           "id": "0673edac2b88",
           "titulo": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
@@ -723,12 +971,12 @@
           "link": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml"
         },
         {
-          "id": "7deae96f4549",
-          "titulo": "Dólar opera em alta de olho em ata do Fed; Ibovespa avança",
-          "fonte": "G1 Economia",
+          "id": "72c3adaf0f52",
+          "titulo": "Dólar vai de R$ 4,89 a R$ 5,97 em 2026 e fecha ano com alta de 4,4%",
+          "fonte": "Exame",
           "data": "2026-12-30",
-          "hora": "17:48",
-          "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml"
+          "hora": "17:06",
+          "link": "https://exame.com/invest/mercados/dolar-vai-de-r-489-a-r-597-em-2026-e-fecha-ano-com-alta-de-44/"
         },
         {
           "id": "ee3fc029f544",
@@ -780,12 +1028,104 @@
         }
       ],
       "criado_em": "2026-12-28T15:05",
-      "atualizado_em": "2026-12-30T17:51"
+      "atualizado_em": "2026-12-30T21:05"
     },
     {
-      "titulo": "Bitcoin caminha para o pior ano desde o colapso da FTX, perto de US$ 48,5 mil",
+      "titulo": "Bolsas dos EUA ampliam perdas após a ata e Dow volta a ficar abaixo dos 50 mil pontos",
+      "sinal": "risk_off",
+      "resumo": "Antes da ata, o S&P 500 já caía 0,85% e o Russell 2000, de empresas menores, liderava as baixas, com chips e IA sob pressão. A Europa fechou em leve alta, com o DAX subindo 0,35%, em meio à rotação para fora da tecnologia americana cara. O VIX, índice de volatilidade, está no menor nível desde outubro, segundo o MarketWatch.",
+      "impacto": "Queda puxada por tecnologia pesa em BOVA11 pelo humor externo. Se a rotação para fora dos EUA continuar, bolsas mais baratas como a brasileira podem receber parte do fluxo. WEGE3 é o nome da carteira mais exposto ao investimento em energia e data centers.",
+      "especulacao": "O MarketWatch lê o VIX baixo como sinal de complacência que pode anteceder problemas no início do ano; é interpretação.",
+      "n_noticias": 10,
+      "noticias": [
+        {
+          "id": "a04c7dd4c50f",
+          "titulo": "Event calendar in Asia Thursday, Dec. 31, 2026: China PMIs after impactful FOMC minutes",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "20:54",
+          "link": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/"
+        },
+        {
+          "id": "9bc17e6c6f8d",
+          "titulo": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+          "fonte": "MarketWatch",
+          "data": "2026-12-30",
+          "hora": "20:21",
+          "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories"
+        },
+        {
+          "id": "62568b6fdfd9",
+          "titulo": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+          "fonte": "MarketWatch",
+          "data": "2026-12-30",
+          "hora": "19:01",
+          "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories"
+        },
+        {
+          "id": "185d8432802b",
+          "titulo": "FOMC meeting minutes ahead. Stocks under pressure and near the lows for the day.",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "18:55",
+          "link": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/"
+        },
+        {
+          "id": "c5222a427eb3",
+          "titulo": "European stocks rise as US stocks slide",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "17:11",
+          "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/"
+        },
+        {
+          "id": "6a72c92706f5",
+          "titulo": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+          "fonte": "FT Markets",
+          "data": "2026-12-30",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1"
+        },
+        {
+          "id": "4a60916c4243",
+          "titulo": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "03:57",
+          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/"
+        },
+        {
+          "id": "5f320e875e86",
+          "titulo": "Is Oracle's $15.7 billion chip loan another case of AI's circular financing?",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "02:55",
+          "link": "https://investinglive.com/education/is-oracle-s-15-7-billion-chip-loan-another-case-of-ai-s-circular-financing/"
+        },
+        {
+          "id": "c1e7ceeda887",
+          "titulo": "10 stocks make up a third of the US market. Do their profits justify it?",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "00:53",
+          "link": "https://investinglive.com/stocks/10-stocks-make-up-a-third-of-the-us-market-do-their-profits-justify-it/"
+        },
+        {
+          "id": "e82a461e5166",
+          "titulo": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+          "fonte": "MarketWatch",
+          "data": "2026-12-29",
+          "hora": "19:41",
+          "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+        }
+      ],
+      "criado_em": "2026-12-30T18:04",
+      "atualizado_em": "2026-12-30T21:05"
+    },
+    {
+      "titulo": "Bitcoin caminha para o pior ano desde o colapso da FTX",
       "sinal": "neutro",
-      "resumo": "A criptomoeda subia cerca de 1% nesta quarta, depois de cair na terça com saídas de ETFs. O índice de medo e ganância do setor recuou de 12 para 10 pontos em 100, faixa de medo extremo. O Financial Times atribui parte da queda do ano ao receio de que IA e computação quântica fragilizem a criptografia das carteiras.",
+      "resumo": "O índice de medo e ganância do setor recuou de 12 para 10 pontos em 100, faixa de medo extremo. Na terça, a criptomoeda caiu com saídas de ETFs. O Financial Times atribui parte da queda do ano ao receio de que a criptografia das carteiras fique vulnerável.",
       "impacto": "Toca diretamente os tokens acompanhados no app: juro americano acima de 5% e dólar forte continuam a pesar, e o receio com segurança atinge a tese de reserva de valor.",
       "especulacao": "Um analista do Seeking Alpha lê o pessimismo extremo como possível sinal de fundo; é opinião.",
       "n_noticias": 8,
@@ -861,8 +1201,8 @@
     {
       "titulo": "Trump e Putin conversam, e Kremlin prevê nova rodada sobre a Ucrânia em Abu Dhabi já em janeiro",
       "sinal": "risk_on",
-      "resumo": "A ligação partiu da Rússia, segundo o Kremlin. Trump disse ter a impressão de que Putin quer encerrar a guerra. O Kremlin afirmou que busca um acordo amplo, não um cessar-fogo curto. Rússia e Ucrânia trocam mais 1.404 prisioneiros até quinta-feira. Um ataque russo interrompeu temporariamente o fluxo de gás pela Ucrânia.",
-      "impacto": "Menos tensão favorece emergentes e BOVA11. Para PETR4 e PRIO3 o efeito é inverso: um acordo que aliviasse as sanções traria mais petróleo russo ao mercado. Os pontos difíceis, território e garantias de segurança, seguem abertos.",
+      "resumo": "A ligação partiu da Rússia, segundo o Kremlin. Trump disse ter a impressão de que Putin quer encerrar a guerra. O Kremlin afirmou que busca um acordo amplo, não um cessar-fogo curto. Um ataque russo interrompeu temporariamente o fluxo de gás pela Ucrânia.",
+      "impacto": "Menos tensão favorece emergentes e BOVA11. Para PETR4 e PRIO3 o efeito é inverso: um acordo que aliviasse as sanções traria mais petróleo russo ao mercado.",
       "especulacao": "",
       "n_noticias": 7,
       "noticias": [
@@ -927,73 +1267,21 @@
       "atualizado_em": "2026-12-30T18:04"
     },
     {
-      "titulo": "Bolsas dos EUA caem com nova pressão sobre chips, enquanto a Europa fecha em alta",
-      "sinal": "risk_off",
-      "resumo": "O S&P 500 recuava 0,79% e o índice de semicondutores 1,49% por volta das 15h de Brasília; o Russell 2000, de empresas menores, liderava as perdas. Na Ásia, as fabricantes de chips já tinham derrubado a bolsa de Seul. O DAX subiu 0,35%, com investidores trocando tecnologia americana cara por ações europeias.",
-      "impacto": "Queda puxada por tecnologia costuma pesar em BOVA11 pelo humor externo, mas nesta tarde o ETF estava estável. Se a rotação para fora dos EUA continuar, bolsas mais baratas como a brasileira podem receber parte do fluxo. WEGE3 é o nome da carteira mais exposto ao investimento em energia e data centers.",
-      "especulacao": "O The Information relata que a Oracle pode tomar até US$ 15,7 bilhões de um fornecedor para equipar data centers; o investingLive questiona se é financiamento circular da IA.",
-      "n_noticias": 6,
-      "noticias": [
-        {
-          "id": "c5222a427eb3",
-          "titulo": "European stocks rise as US stocks slide",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "17:11",
-          "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/"
-        },
-        {
-          "id": "6a72c92706f5",
-          "titulo": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
-          "fonte": "FT Markets",
-          "data": "2026-12-30",
-          "hora": "05:00",
-          "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1"
-        },
-        {
-          "id": "4a60916c4243",
-          "titulo": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "03:57",
-          "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/"
-        },
-        {
-          "id": "5f320e875e86",
-          "titulo": "Is Oracle's $15.7 billion chip loan another case of AI's circular financing?",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "02:55",
-          "link": "https://investinglive.com/education/is-oracle-s-15-7-billion-chip-loan-another-case-of-ai-s-circular-financing/"
-        },
-        {
-          "id": "c1e7ceeda887",
-          "titulo": "10 stocks make up a third of the US market. Do their profits justify it?",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "00:53",
-          "link": "https://investinglive.com/stocks/10-stocks-make-up-a-third-of-the-us-market-do-their-profits-justify-it/"
-        },
-        {
-          "id": "e82a461e5166",
-          "titulo": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
-          "fonte": "MarketWatch",
-          "data": "2026-12-29",
-          "hora": "19:41",
-          "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
-        }
-      ],
-      "criado_em": "2026-12-30T18:04",
-      "atualizado_em": "2026-12-30T18:04"
-    },
-    {
-      "titulo": "Brasil fecha 12,7 mil vagas formais em novembro, e juros recuam",
+      "titulo": "Brasil fecha 12,7 mil vagas formais em novembro, e juros curtos recuam",
       "sinal": "neutro",
-      "resumo": "O saldo divulgado pelo Ministério do Trabalho é o pior para o mês desde 2020, segundo o G1. O dado contrasta com a taxa de desemprego do IBGE, que caiu a 5% no trimestre até novembro, a menor da série. O ministro Luiz Marinho atribuiu o resultado ao cenário externo, às tarifas dos EUA e aos juros. As taxas do Tesouro Direto ampliaram a queda após a divulgação.",
+      "resumo": "É o pior novembro desde 2020, segundo o G1; o InfoMoney aponta 2016. O dado contrasta com a taxa de desemprego do IBGE, que caiu a 5% no trimestre até novembro, a menor da série. O ministro Luiz Marinho atribuiu o resultado ao cenário externo e às tarifas dos EUA. Os DIs curtos fecharam em leve baixa.",
       "impacto": "Emprego formal mais fraco dá ao Copom um argumento a favor de juros menores, o que ajuda CYRE3, MRVE3 e as endividadas. O outro lado é menos renda e mais risco de crédito para ITUB4, BBDC4 e BBAS3. A Selic está em 13,75% e a próxima decisão sai em 27/01.",
-      "especulacao": "Economistas ouvidos pelo InfoMoney esperam um 2027 mais fraco para o emprego formal, com reflexo no desemprego nos próximos meses; é projeção.",
-      "n_noticias": 6,
+      "especulacao": "Economistas ouvidos pelo InfoMoney esperam um 2027 mais fraco para o emprego formal; é projeção.",
+      "n_noticias": 7,
       "noticias": [
+        {
+          "id": "84e739596622",
+          "titulo": "DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed",
+          "fonte": "InfoMoney",
+          "data": "2026-12-30",
+          "hora": "20:06",
+          "link": "https://www.infomoney.com.br/mercados/dis-fecham-ultima-sessao-do-ano-em-leve-baixa-apos-caged-fraco-e-ata-do-fed/"
+        },
         {
           "id": "22166eef4d8c",
           "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
@@ -1044,13 +1332,65 @@
         }
       ],
       "criado_em": "2026-12-30T17:51",
-      "atualizado_em": "2026-12-30T18:04"
+      "atualizado_em": "2026-12-30T21:05"
+    },
+    {
+      "titulo": "China libera 40 bilhões de yuans para trocas de bens de consumo e foca os subsídios de 2027 em carros elétricos",
+      "sinal": "risk_on",
+      "resumo": "O órgão de planejamento emitiu a primeira parcela dos títulos especiais de 2027 e vai distribuir mais 49 bilhões de yuans a quase 2.500 projetos de equipamentos. Geladeiras, celulares e carros a gasolina menores perdem o subsídio nacional. Os índices oficiais de atividade (PMI) de dezembro saem às 22h30 de Brasília; o consenso para a indústria é de 49,5, ante 49,4.",
+      "impacto": "Renovação de equipamentos dá apoio modesto aos metais industriais, o que toca VALE3, que fechou em queda de 0,89%, e as siderúrgicas GGBR4, CSNA3 e USIM5. O PMI abaixo de 50 indicaria a terceira contração mensal seguida da indústria.",
+      "especulacao": "",
+      "n_noticias": 5,
+      "noticias": [
+        {
+          "id": "a04c7dd4c50f",
+          "titulo": "Event calendar in Asia Thursday, Dec. 31, 2026: China PMIs after impactful FOMC minutes",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "20:54",
+          "link": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/"
+        },
+        {
+          "id": "b115df129fbd",
+          "titulo": "China state planner: first tranche of 40 billion yuan ultra-long-term special government bonds for 2027 issued to back replacement of consumer goods funds",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "02:46",
+          "link": "https://www.financialjuice.com/News/9911217/China-state-planner-first-tranche-of-40-billion-yuan-ultra-long-term-special-government-bonds-for-2027-issued-to-back-replacement-of-consumer-goods-funds.aspx?xy=rss"
+        },
+        {
+          "id": "ea95752f2c90",
+          "titulo": "China state planner: to distribute about 49 billion yuan for nearly 2,500 projects in old residential elevators, industry, transport, education, healthcare and more",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "02:46",
+          "link": "https://www.financialjuice.com/News/9911216/China-state-planner-to-distribute-about-49-billion-yuan-for-nearly-2500-projects-in-old-residential-elevators-industry-transport-education-healthcare-and-more.aspx?xy=rss"
+        },
+        {
+          "id": "6876ed2764e6",
+          "titulo": "China's 2027 subsidies favour EVs over fridges, phones and petrol cars",
+          "fonte": "ForexLive",
+          "data": "2026-12-30",
+          "hora": "01:31",
+          "link": "https://investinglive.com/stocks/china-s-2027-subsidies-favour-evs-over-fridges-phones-and-petrol-cars/"
+        },
+        {
+          "id": "7e5f23ef07c0",
+          "titulo": "China prorroga subsídios a empréstimos até 2027 para estimular economia",
+          "fonte": "InfoMoney",
+          "data": "2026-12-29",
+          "hora": "17:33",
+          "link": "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/"
+        }
+      ],
+      "criado_em": "2026-12-30T21:05",
+      "atualizado_em": "2026-12-30T21:05"
     },
     {
       "titulo": "Dívida pública sobe a 83,6% do PIB e estatais têm déficit recorde; Bráulio Borges desiste da Fazenda",
       "sinal": "risk_off",
       "resumo": "As contas do setor público tiveram déficit de R$ 12,4 bilhões em novembro, e a dívida chegou ao maior nível em quase seis anos. As estatais federais acumulam rombo de R$ 11,8 bilhões até novembro, mais que o dobro de todo o ano passado. Anunciado para a equipe da Fazenda, o economista Bráulio Borges desistiu do cargo.",
-      "impacto": "Dívida em alta sustenta o prêmio nos juros longos, que pesa sobre bancos (ITUB4, BBDC4, BBAS3), construtoras (CYRE3, MRVE3) e elétricas. Nesta quarta o efeito não apareceu: as taxas prefixadas caíam.",
+      "impacto": "Dívida em alta sustenta o prêmio nos juros longos, que pesa sobre bancos (ITUB4, BBDC4, BBAS3), construtoras (CYRE3, MRVE3) e elétricas. No fechamento, o DI de 2035 ficou estável enquanto os curtos caíam.",
       "especulacao": "",
       "n_noticias": 5,
       "noticias": [
@@ -1099,48 +1439,56 @@
       "atualizado_em": "2026-12-30T17:51"
     },
     {
-      "titulo": "Lei antidesmatamento da UE entra em vigor um dia após o Brasil acionar a Lei de Reciprocidade",
+      "titulo": "Trump convoca reunião de gabinete sobre o Irã para a noite desta quarta",
       "sinal": "neutro",
-      "resumo": "As novas regras europeias para produtos do agro começaram a valer nesta quarta-feira. Na terça, o governo brasileiro abriu o processo que pode levar a contramedidas contra a UE por barreiras ao frango e ao mel. Nenhuma contramedida foi adotada.",
-      "impacto": "A lei europeia alcança carne bovina, soja e madeira, o que exige rastreabilidade de BEEF3, JBSS32, SUZB3 e KLBN11. O frango toca JBSS32, dona da Seara. O feed não traz estimativa de impacto em resultados.",
-      "especulacao": "",
-      "n_noticias": 4,
+      "resumo": "Um funcionário dos EUA confirmou ao Axios a reunião em nível de gabinete, também noticiada pela CBS. Na terça, estava previsto que o vice-presidente Vance recebesse o conselheiro de segurança nacional de Israel para tratar da guerra. Nenhuma decisão foi anunciada até o fecho desta atualização.",
+      "impacto": "É o principal risco para a abertura do petróleo: uma escalada favoreceria PETR4 e PRIO3 e pesaria em BOVA11 pela aversão ao risco. A B3 já encerrou os pregões do ano, por isso a reação local só aparece em janeiro.",
+      "especulacao": "O Axios relatou na terça que Trump ainda avalia retomar operações de combate no Irã nas próximas semanas; não há decisão anunciada.",
+      "n_noticias": 5,
       "noticias": [
         {
-          "id": "1b41c6861a09",
-          "titulo": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
-          "fonte": "G1 Economia",
+          "id": "2f87b62d1875",
+          "titulo": "Trump's meeting on Iran expected Wednesday evening - Axios, citing two US officials",
+          "fonte": "FinancialJuice",
           "data": "2026-12-30",
-          "hora": "17:48",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml"
+          "hora": "21:01",
+          "link": "https://www.financialjuice.com/News/9912119/Trumps-meeting-on-Iran-expected-Wednesday-evening---Axios-citing-two-US-officials.aspx"
         },
         {
-          "id": "7f5adcb39d6a",
-          "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
-          "fonte": "G1 Economia",
-          "data": "2026-12-29",
-          "hora": "21:02",
-          "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml"
+          "id": "550ac952d08f",
+          "titulo": "US official confirms Trump cabinet-level meeting on Iran today - Axios",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "20:19",
+          "link": "https://www.financialjuice.com/News/9912106/US-official-confirms-Trump-cabinet-level-meeting-on-Iran-today---Axios.aspx"
         },
         {
-          "id": "4c2d30bcceea",
-          "titulo": "Brasil inicia procedimentos para acionar a Lei de Reciprocidade contra a UE",
-          "fonte": "InfoMoney",
-          "data": "2026-12-29",
-          "hora": "20:41",
-          "link": "https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/"
+          "id": "de9e4acb3105",
+          "titulo": "Trump cabinet-level meeting on Iran today - CBS",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-30",
+          "hora": "20:10",
+          "link": "https://www.financialjuice.com/News/9912090/Trump-cabinet-level-meeting-on-Iran-today---CBS.aspx"
         },
         {
-          "id": "c9907027ef2a",
-          "titulo": "Governo Lula inicia processo para retaliar União Europeia após veto ao frango e ao mel",
-          "fonte": "Exame",
+          "id": "4132292d1227",
+          "titulo": "Trump is still weighing combat ops in Iran in the next few weeks - Axios.",
+          "fonte": "FinancialJuice",
           "data": "2026-12-29",
-          "hora": "16:59",
-          "link": "https://exame.com/brasil/governo-lula-inicia-processo-para-retaliar-uniao-europeia-apos-veto-ao-frango-e-ao-mel/"
+          "hora": "15:54",
+          "link": "https://www.financialjuice.com/News/9910648/Trump-is-still-weighing-combat-ops-in-Iran-in-the-next-few-weeks---Axios.aspx?xy=rss"
+        },
+        {
+          "id": "bfe98fd4ad30",
+          "titulo": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
+          "fonte": "FinancialJuice",
+          "data": "2026-12-29",
+          "hora": "15:52",
+          "link": "https://www.financialjuice.com/News/9910647/US-VP-Vance-and-Israels-Alon-to-discuss-way-forward-in-Iran-war---Axios.aspx?xy=rss"
         }
       ],
-      "criado_em": "2026-12-29T21:03",
-      "atualizado_em": "2026-12-30T17:51"
+      "criado_em": "2026-12-30T21:05",
+      "atualizado_em": "2026-12-30T21:05"
     }
   ]
 }
