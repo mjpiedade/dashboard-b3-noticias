@@ -1,15 +1,39 @@
 {
-  "atualizado_em": "2027-01-01T17:32",
-  "total_feed": 353,
+  "atualizado_em": "2027-01-02T08:30",
+  "total_feed": 219,
   "temas": [
     {
-      "titulo": "Bolsas dos EUA têm o pior ano desde 2022 e encerram 2026 em queda",
+      "titulo": "Fundo britânico Blue Whale vai reduzir Nvidia após o pior ano das bolsas dos EUA desde 2022",
       "sinal": "risk_off",
-      "resumo": "O Financial Times atribui o ganho magro do ano à alta dos juros e às dúvidas sobre o gasto com IA. Os futuros do S&P 500 caíram 2,35% em três dias e fecharam a 7.306 pontos, com alta de pouco menos de 6% em 2026. O volume cresceu ao longo da queda. A Nvidia teve o pior ano desde 2022.",
-      "impacto": "O humor externo pesa em BOVA11 na reabertura de 04/01, mesmo dia em que Nova York volta a negociar. WEGE3 é o nome da carteira mais exposto ao investimento em energia e data centers ligado à IA.",
-      "especulacao": "O investingLive considera que os futuros precisam voltar acima de 7.400 pontos para melhorar o quadro. Analistas citados pelo MarketWatch apostam em recuperação da Nvidia em 2027; é projeção.",
-      "n_noticias": 18,
+      "resumo": "Segundo o Financial Times, a gestora reavalia a posição por incerteza sobre o desempenho futuro da fabricante de chips, que também teve em 2026 o pior ano desde 2022. Os futuros do S&P 500 caíram 2,35% no fim do ano e fecharam 2026 com alta de pouco menos de 6%.",
+      "impacto": "Menos apetite por IA lá fora pesa em BOVA11 pela correlação com Nova York, que também reabre em 04/01. WEGE3 é o nome da carteira mais exposto ao investimento em energia e data centers ligado à IA.",
+      "especulacao": "Colunas do Financial Times listam inflação, dívida, novas altas de juros e tropeços das gigantes de nuvem entre os riscos de 2027. Artigos do Seeking Alpha são mais otimistas com a Microsoft e com a demanda por memória. Tudo é opinião.",
+      "n_noticias": 11,
       "noticias": [
+        {
+          "id": "719afe8c146b",
+          "titulo": "The wall of worries ahead for markets in 2027",
+          "fonte": "FT Markets",
+          "data": "2027-01-02",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf?syn-25a6b1a6=1"
+        },
+        {
+          "id": "69925dd8dcf7",
+          "titulo": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+          "fonte": "FT Markets",
+          "data": "2027-01-02",
+          "hora": "05:00",
+          "link": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7?syn-25a6b1a6=1"
+        },
+        {
+          "id": "03e93acbc1d9",
+          "titulo": "Memory Demand Still Points To A Strong 2027 For Chips",
+          "fonte": "Seeking Alpha",
+          "data": "2027-01-01",
+          "hora": "16:41",
+          "link": "https://seekingalpha.com/article/4981447-memory-demand-still-points-to-a-strong-2027-for-chips?source=feed_all_articles"
+        },
         {
           "id": "01e6723cdaf3",
           "titulo": "The 2027 Market: Sector Winners And Losers",
@@ -43,20 +67,20 @@
           "link": "https://investinglive.com/stocks/s-p-500-futures-are-up-just-under-6-for-the-year-and-enter-2027-after-a-2-35-decline-will-support-hold/"
         },
         {
-          "id": "b6ad08a2e65a",
-          "titulo": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
-          "fonte": "ForexLive",
-          "data": "2026-12-31",
-          "hora": "22:02",
-          "link": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
-        },
-        {
           "id": "949965205859",
           "titulo": "US stocks post slim gains in worst year since 2022",
           "fonte": "FT Markets",
           "data": "2026-12-31",
           "hora": "21:03",
           "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1"
+        },
+        {
+          "id": "6b7aa78220df",
+          "titulo": "Brace yourselves for 2027",
+          "fonte": "FT Markets",
+          "data": "2026-12-31",
+          "hora": "21:00",
+          "link": "https://www.ft.com/content/2640a3dd-d918-4b18-9059-da87e562dea7?syn-25a6b1a6=1"
         },
         {
           "id": "cc63a4c3774d",
@@ -67,509 +91,41 @@
           "link": "https://seekingalpha.com/article/4981369-wheres-santa-why-stocks-stumbled-to-end-2026-and-whats-next-in-2027?source=feed_all_articles"
         },
         {
-          "id": "b5655a2b74c0",
-          "titulo": "MOC Imbalance",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "20:50",
-          "link": "https://www.financialjuice.com/News/9913283/MOC-Imbalance.aspx?xy=rss"
-        },
-        {
           "id": "92477db15a50",
           "titulo": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
           "fonte": "MarketWatch",
           "data": "2026-12-31",
           "hora": "20:35",
           "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
-        },
-        {
-          "id": "8e98ee711d05",
-          "titulo": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade)",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "19:41",
-          "link": "https://seekingalpha.com/article/4981372-the-market-got-carried-away-with-alphabet-but-fair-value-has-returned-upgrade?source=feed_all_articles"
-        },
-        {
-          "id": "9ee904d753fd",
-          "titulo": "Meta: Too Much CapEx, Too Little Monetization (Downgrade)",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "19:20",
-          "link": "https://seekingalpha.com/article/4981371-meta-too-much-capex-too-little-monetization-downgrade?source=feed_all_articles"
-        },
-        {
-          "id": "ef0137e9c80b",
-          "titulo": "3 Market Predictions For January",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "18:29",
-          "link": "https://seekingalpha.com/article/4981358-3-market-predictions-for-january?source=feed_all_articles"
-        },
-        {
-          "id": "212e9522c49f",
-          "titulo": "I Don't See A Tech Bubble Going Into 2027",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "18:19",
-          "link": "https://seekingalpha.com/article/4981356-i-dont-see-a-tech-bubble-going-into-2027?source=feed_all_articles"
-        },
-        {
-          "id": "01fe6d721604",
-          "titulo": "4 Down Months And 4 Down Days To End The Year",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "17:45",
-          "link": "https://seekingalpha.com/article/4981362-4-down-months-4-down-days-to-end-the-year?source=feed_all_articles"
-        },
-        {
-          "id": "02ca7d8fbe70",
-          "titulo": "Ações de bancos encerram sequência recorde de quedas — a história aponta próximo passo inesperado",
-          "fonte": "Exame",
-          "data": "2026-12-31",
-          "hora": "16:05",
-          "link": "https://exame.com/carreira/acoes-de-bancos-encerram-sequencia-recorde-de-quedas-a-historia-aponta-proximo-passo-inesperado/"
-        },
-        {
-          "id": "52b6e4d1f9fd",
-          "titulo": "Fear and Greed Index: 43/100 = Fear",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "15:20",
-          "link": "https://www.financialjuice.com/News/9913061/Fear-and-Greed-Index-43100--Fear.aspx?xy=rss"
-        },
-        {
-          "id": "389f2e6d12f8",
-          "titulo": "Bolsas dos EUA ampliam perdas no último pregão de 2026 com disparada do petróleo",
-          "fonte": "Exame",
-          "data": "2026-12-31",
-          "hora": "11:44",
-          "link": "https://exame.com/invest/mercados/bolsas-eua-hoje-31-12-2026/"
-        },
-        {
-          "id": "2c4da5ff0f2b",
-          "titulo": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-          "fonte": "FT Markets",
-          "data": "2026-12-31",
-          "hora": "05:00",
-          "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1"
         }
       ],
       "criado_em": "2026-12-31T12:04",
-      "atualizado_em": "2027-01-01T17:32"
+      "atualizado_em": "2027-01-02T08:30"
     },
     {
-      "titulo": "UE vê risco à navegação em movimentos da China a leste de Taiwan",
-      "sinal": "neutro",
-      "resumo": "A porta-voz de relações exteriores do bloco pediu garantia à liberdade de navegação e disse se opor a mudança unilateral no estreito. No discurso de Ano Novo, o presidente taiwanês, Lai Ching-te, defendeu diálogo com Pequim com base em reciprocidade e pediu aprovação rápida da venda de armas americanas.",
-      "impacto": "Taiwan concentra a produção de chips avançados da TSMC, e uma crise ali atingiria as ações de tecnologia e o apetite por emergentes. Para a carteira, o canal principal é VALE3, pela dependência da demanda e das rotas marítimas da China.",
-      "especulacao": "",
-      "n_noticias": 18,
-      "noticias": [
-        {
-          "id": "663df6311fff",
-          "titulo": "EU foreign affairs spokesperson: China’s recent moves in waters east of Taiwan pose risks to regional stability and international shipping safety",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "10:34",
-          "link": "https://www.financialjuice.com/News/9913654/EU-foreign-affairs-spokesperson-Chinas-recent-moves-in-waters-east-of-Taiwan-pose-risks-to-regional-stability-and-international-shipping-safety.aspx?xy=rss"
-        },
-        {
-          "id": "7d26fc0dc964",
-          "titulo": "EU foreign affairs spokesperson: EU committed to one China policy, opposes unilateral change to status quo across Taiwan Strait",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "10:34",
-          "link": "https://www.financialjuice.com/News/9913655/EU-foreign-affairs-spokesperson-EU-committed-to-one-China-policy-opposes-unilateral-change-to-status-quo-across-Taiwan-Strait.aspx?xy=rss"
-        },
-        {
-          "id": "85e8af09487b",
-          "titulo": "EU foreign affairs spokesperson: peace and stability across Taiwan Strait crucial for global security and prosperity",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "10:34",
-          "link": "https://www.financialjuice.com/News/9913653/EU-foreign-affairs-spokesperson-peace-and-stability-across-Taiwan-Strait-crucial-for-global-security-and-prosperity.aspx?xy=rss"
-        },
-        {
-          "id": "28cd73614c26",
-          "titulo": "EU foreign affairs spokesperson: freedom of navigation, overflight and maritime traffic safety must be guaranteed",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "10:34",
-          "link": "https://www.financialjuice.com/News/9913652/EU-foreign-affairs-spokesperson-freedom-of-navigation-overflight-and-maritime-traffic-safety-must-be-guaranteed.aspx?xy=rss"
-        },
-        {
-          "id": "bdf32b7c7713",
-          "titulo": "Taiwan President Lai: TSMC’s US investment confirms Taiwan and China are distinct",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:52",
-          "link": "https://www.financialjuice.com/News/9913459/Taiwan-President-Lai-TSMCs-US-investment-confirms-Taiwan-and-China-are-distinct.aspx?xy=rss"
-        },
-        {
-          "id": "4ed1f2fd7130",
-          "titulo": "Taiwan President Lai: TSMC’s investment in US proves Taiwan is Taiwan and China is China",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:52",
-          "link": "https://www.financialjuice.com/News/9913458/Taiwan-President-Lai-TSMCs-investment-in-US-proves-Taiwan-is-Taiwan-and-China-is-China.aspx?xy=rss"
-        },
-        {
-          "id": "bfeb712edd53",
-          "titulo": "Taiwan president Lai: Trump's portrayal of Taiwan is inaccurate, Taiwan is Taiwan and China is China",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:52",
-          "link": "https://www.financialjuice.com/News/9913457/Taiwan-president-Lai-Trumps-portrayal-of-Taiwan-is-inaccurate-Taiwan-is-Taiwan-and-China-is-China.aspx?xy=rss"
-        },
-        {
-          "id": "d79795c7d224",
-          "titulo": "Taiwan President Lai: hoping for swift approval of US arms sales to Taiwan",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:51",
-          "link": "https://www.financialjuice.com/News/9913456/Taiwan-President-Lai-hoping-for-swift-approval-of-US-arms-sales-to-Taiwan.aspx?xy=rss"
-        },
-        {
-          "id": "dc4e72ba14ec",
-          "titulo": "Taiwan president Lai: Taiwan-US ties remain rock solid",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:50",
-          "link": "https://www.financialjuice.com/News/9913455/Taiwan-president-Lai-Taiwan-US-ties-remain-rock-solid.aspx?xy=rss"
-        },
-        {
-          "id": "e9c472ac0d1b",
-          "titulo": "Taiwan president lai: we hope to narrow gaps through dialogue and boost understanding through exchanges",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:38",
-          "link": "https://www.financialjuice.com/News/9913454/Taiwan-president-lai-we-hope-to-narrow-gaps-through-dialogue-and-boost-understanding-through-exchanges.aspx?xy=rss"
-        },
-        {
-          "id": "7b7fd2774189",
-          "titulo": "Taiwan President Lai: Both sides must prioritize people's welfare and jointly preserve peaceful status quo",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:37",
-          "link": "https://www.financialjuice.com/News/9913453/Taiwan-President-Lai-Both-sides-must-prioritize-peoples-welfare-and-jointly-preserve-peaceful-status-quo.aspx?xy=rss"
-        },
-        {
-          "id": "9e0e85134e50",
-          "titulo": "Taiwan president Lai: peace is shared hope of people on both sides of the strait",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:37",
-          "link": "https://www.financialjuice.com/News/9913452/Taiwan-president-Lai-peace-is-shared-hope-of-people-on-both-sides-of-the-strait.aspx?xy=rss"
-        },
-        {
-          "id": "b24e2d671fb2",
-          "titulo": "Taiwan President Lai: Republic of China and People's Republic of China are not subordinate to each other",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:37",
-          "link": "https://www.financialjuice.com/News/9913451/Taiwan-President-Lai-Republic-of-China-and-Peoples-Republic-of-China-are-not-subordinate-to-each-other.aspx?xy=rss"
-        },
-        {
-          "id": "308a20c4875e",
-          "titulo": "Taiwan president Lai: willing to hold healthy, orderly exchanges with China based on reciprocity, dignity and respect for Taiwan people's will",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:36",
-          "link": "https://www.financialjuice.com/News/9913450/Taiwan-president-Lai-willing-to-hold-healthy-orderly-exchanges-with-China-based-on-reciprocity-dignity-and-respect-for-Taiwan-peoples-will.aspx?xy=rss"
-        },
-        {
-          "id": "05a2cc2b82c4",
-          "titulo": "Taiwan President Lai: peace must depend on power and be upheld jointly",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:35",
-          "link": "https://www.financialjuice.com/News/9913449/Taiwan-President-Lai-peace-must-depend-on-power-and-be-upheld-jointly.aspx?xy=rss"
-        },
-        {
-          "id": "bec36120f9fe",
-          "titulo": "Taiwan President Lai: Hong Kong’s experience shows peace can’t rely just on documents or promises from powerful nations",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:35",
-          "link": "https://www.financialjuice.com/News/9913448/Taiwan-President-Lai-Hong-Kongs-experience-shows-peace-cant-rely-just-on-documents-or-promises-from-powerful-nations.aspx?xy=rss"
-        },
-        {
-          "id": "d0003164588a",
-          "titulo": "Taiwan President Lai: international community closely watching peace and stability in Taiwan Strait and Indo-Pacific, won’t allow force or coercion to alter status quo",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:34",
-          "link": "https://www.financialjuice.com/News/9913447/Taiwan-President-Lai-international-community-closely-watching-peace-and-stability-in-Taiwan-Strait-and-Indo-Pacific-wont-allow-force-or-coercion-to-alter-status-quo.aspx?xy=rss"
-        },
-        {
-          "id": "b2aecc5a8bd4",
-          "titulo": "In New Year speech, Taiwan President Lai: Taiwan-made products and China-made goods are completely distinct and must never be conflated",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:23",
-          "link": "https://www.financialjuice.com/News/9913444/In-New-Year-speech-Taiwan-President-Lai-Taiwan-made-products-and-China-made-goods-are-completely-distinct-and-must-never-be-conflated.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
-    },
-    {
-      "titulo": "Cuba reconhece que fabricava drones em local bombardeado pelos EUA",
+      "titulo": "Trump ameaça destruir a energia do Irã se o país atacar instalações da região",
       "sinal": "risk_off",
-      "resumo": "Uma autoridade cubana confirmou que ao menos um prédio atingido era usado na montagem e disse que o uso é apenas defensivo. Um relatório de inteligência dos EUA enviado ao Congresso afirma que o programa depende da China e possivelmente da Rússia para peças e treinamento. O Irã negou ter fornecido armas a Havana.",
-      "impacto": "Sem efeito direto na carteira. É um segundo foco militar dos EUA, além do Irã, e desta vez na América Latina: pode aumentar o prêmio exigido de ativos da região, com reflexo no câmbio e em BOVA11.",
-      "especulacao": "O relatório americano avalia que Cuba provavelmente testa embarcações não tripuladas há mais de um ano; é avaliação de inteligência, não fato comprovado.",
-      "n_noticias": 15,
+      "resumo": "O aviso veio com os novos ataques, feitos depois do último pregão do petróleo. Na quinta, o Brent havia fechado 2026 a US$ 90,33, com alta de 7,13% no dia e de cerca de 48% no ano, já com o receio de uma ofensiva. No Brasil, a Petrobras cortou em 20,9% o preço médio do querosene de aviação a partir de 01/01.",
+      "impacto": "Barril mais alto favorece a exportação de PETR4 e, sobretudo, PRIO3, que não tem refino. Para o resto da bolsa, pressiona a inflação e os juros. PRIO3 fica ex-dividendo de R$ 1,46 por ação em 04/01: esse ajuste não é queda do ativo.",
+      "especulacao": "O investingLive lê no aviso um sinal de que os EUA estão poupando, por ora, a infraestrutura de petróleo iraniana, mas duvida da contenção de Teerã. É interpretação do site.",
+      "n_noticias": 7,
       "noticias": [
         {
-          "id": "f3c46e27cd80",
-          "titulo": "US assessment: intelligence shows Cuba has probably been trialing unmanned surface and underwater vessels for over a year",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "15:30",
-          "link": "https://www.financialjuice.com/News/9913731/US-assessment-intelligence-shows-Cuba-has-probably-been-trialing-unmanned-surface-and-underwater-vessels-for-over-a-year.aspx?xy=rss"
-        },
-        {
-          "id": "5a28c99eaa7f",
-          "titulo": "Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "15:30",
-          "link": "https://www.financialjuice.com/News/9913730/Declassified-US-intelligence-assessment-on-drones-Cuba-and-Nicaragua-developing-uncrewed-systems-rely-heavily-on-China-and-possibly-Russia-for-components-and-training.aspx?xy=rss"
-        },
-        {
-          "id": "a2fc8e61b0db",
-          "titulo": "US intelligence evaluation, provided by a White House official to source, sent to Capitol Hill for review",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "15:30",
-          "link": "https://www.financialjuice.com/News/9913728/US-intelligence-evaluation-provided-by-a-White-House-official-to-source-sent-to-Capitol-Hill-for-review.aspx?xy=rss"
-        },
-        {
-          "id": "77ed2e5bc2f0",
-          "titulo": "Cuban official confirms at least one building destroyed by US bombs was used for drone construction",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "15:26",
-          "link": "https://www.financialjuice.com/News/9913727/Cuban-official-confirms-at-least-one-building-destroyed-by-US-bombs-was-used-for-drone-construction.aspx?xy=rss"
-        },
-        {
-          "id": "2732f7aecb4b",
-          "titulo": "Cuban official says drones are solely for defensive use",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "15:26",
-          "link": "https://www.financialjuice.com/News/9913726/Cuban-official-says-drones-are-solely-for-defensive-use.aspx?xy=rss"
-        },
-        {
-          "id": "c25504b0e3b6",
-          "titulo": "Cuban official confirms authenticity of drone photos circulated by US government, source reporter says",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "15:26",
-          "link": "https://www.financialjuice.com/News/9913725/Cuban-official-confirms-authenticity-of-drone-photos-circulated-by-US-government-source-reporter-says.aspx?xy=rss"
-        },
-        {
-          "id": "6f9c62a8065e",
-          "titulo": "Cuba reconhece que fabricava drones 'defensivos' em local bombardeado pelos EUA",
-          "fonte": "Exame",
-          "data": "2027-01-01",
-          "hora": "13:18",
-          "link": "https://exame.com/mundo/cuba-reconhece-que-fabricava-drones-defensivos-em-local-bombardeado-pelos-eua/"
-        },
-        {
-          "id": "74b9b5399cf0",
-          "titulo": "Irã nega envio de drones e armas a Cuba e chama acusação dos EUA de 'mentira deslavada'",
-          "fonte": "Exame",
-          "data": "2027-01-01",
-          "hora": "12:34",
-          "link": "https://exame.com/mundo/ira-nega-envio-de-drones-e-armas-a-cuba-e-chama-acusacao-dos-eua-de-mentira-deslavada/"
-        },
-        {
-          "id": "a82becf748ae",
-          "titulo": "Entenda a lei anticomunista de 1954 resgatada por Trump após ataque a Cuba",
-          "fonte": "Exame",
-          "data": "2027-01-01",
-          "hora": "10:22",
-          "link": "https://exame.com/mundo/entenda-a-lei-anticomunista-de-1954-resgatada-por-trump-apos-ataque-a-cuba/"
-        },
-        {
-          "id": "844811db9d84",
-          "titulo": "Raúl Castro diz que Cuba vencerá 'todos os obstáculos' em primeira fala após ataque dos EUA",
-          "fonte": "Exame",
-          "data": "2027-01-01",
-          "hora": "09:41",
-          "link": "https://exame.com/mundo/raul-castro-diz-que-cuba-vencera-todos-os-obstaculos-em-primeira-fala-apos-ataque-dos-eua/"
-        },
-        {
-          "id": "d11f0af088a4",
-          "titulo": "North Korean leader Kim's message: Cuba urged to deliver firm response to U.S. attack, Yonhap citing North Korean radio",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "22:09",
-          "link": "https://www.financialjuice.com/News/9913351/North-Korean-leader-Kims-message-Cuba-urged-to-deliver-firm-response-to-US-attack-Yonhap-citing-North-Korean-radio.aspx?xy=rss"
-        },
-        {
-          "id": "f7ce7352b75d",
-          "titulo": "Cuba: Veículos militares e soldados ocupam ruas da capital dias após ataque dos EUA",
-          "fonte": "InfoMoney",
-          "data": "2026-12-31",
-          "hora": "19:44",
-          "link": "https://www.infomoney.com.br/mundo/cuba-veiculos-militares-e-soldados-ocupam-ruas-da-capital-dias-apos-ataque-dos-eua/"
-        },
-        {
-          "id": "836be8e96bbd",
-          "titulo": "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "19:35",
-          "link": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx?xy=rss"
-        },
-        {
-          "id": "886f05c57df8",
-          "titulo": "Trump: Cuban drones aren't dangerous if known to us - NBC",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "18:45",
-          "link": "https://www.financialjuice.com/News/9913213/Trump-Cuban-drones-arent-dangerous-if-known-to-us---NBC.aspx?xy=rss"
-        },
-        {
-          "id": "9db4c11b2a20",
-          "titulo": "Armed military vehicles seen at Havana's Plaza de la Revolucion, western suburbs of Havana - witness",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "14:52",
-          "link": "https://www.financialjuice.com/News/9913031/Armed-military-vehicles-seen-at-Havanas-Plaza-de-la-Revolucion-western-suburbs-of-Havana---witness.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
-    },
-    {
-      "titulo": "Juro de 10 anos dos EUA passa de 5,20%, e crédito de empresas termina o ano tenso",
-      "sinal": "risk_off",
-      "resumo": "O rendimento de 2 anos se aproximou de 5% na quinta, após a ata do Fed, a alta do petróleo e dados firmes de emprego. O Fed encerrou 2026 com a taxa entre 4,00% e 4,25%. O prêmio de risco do high yield (o juro a mais que empresas de nota baixa pagam acima do Tesouro) estava em 3,51 p.p. em 29/12, alta de 0,70 p.p. no ano. No grupo de pior nota, chegava a 13,35 p.p.",
-      "impacto": "Juro americano alto reduz a atratividade do Brasil para o estrangeiro e encarece a dívida de empresas alavancadas, como CSNA3 e BEEF3. O índice de risco de crédito do app está em 71,70 (tenso), mas recuou 1,50 ponto em 7 dias: o nível é ruim, sem piora recente.",
-      "especulacao": "Um economista ouvido pelo MarketWatch acredita que o juro nesse nível acabará por quebrar algo na economia. Artigos do Seeking Alpha já veem pechinchas no high yield; é opinião dos autores.",
-      "n_noticias": 13,
-      "noticias": [
-        {
-          "id": "e7eab2961051",
-          "titulo": "The Fed Minutes Buried The Real Warning For High-Yield Investors",
-          "fonte": "Seeking Alpha",
-          "data": "2027-01-01",
-          "hora": "14:15",
-          "link": "https://seekingalpha.com/article/4981353-fed-minutes-buried-real-warning-for-high-yield-investors?source=feed_all_articles"
-        },
-        {
-          "id": "52cf3f2fc13a",
-          "titulo": "The High-Yield Bloodbath Is Creating Some Bargains",
-          "fonte": "Seeking Alpha",
-          "data": "2027-01-01",
-          "hora": "13:44",
-          "link": "https://seekingalpha.com/article/4981436-high-yield-bloodbath-creating-some-bargains?source=feed_all_articles"
-        },
-        {
-          "id": "4eebc96452de",
-          "titulo": "Ares Capital Yields 10.7% And This Sell-Off Reminds Me Of 2022",
-          "fonte": "Seeking Alpha",
-          "data": "2027-01-01",
-          "hora": "13:30",
-          "link": "https://seekingalpha.com/article/4981431-ares-capital-yields-10_7-percent-this-sell-off-reminds-me-of-2022?source=feed_all_articles"
-        },
-        {
-          "id": "5bb1d59608a3",
-          "titulo": "Buy Preferreds/Fixed Income Now Or Wait? The Answer: Depends",
-          "fonte": "Seeking Alpha",
-          "data": "2027-01-01",
-          "hora": "13:00",
-          "link": "https://seekingalpha.com/article/4980681-buy-preferreds-fixed-income-now-or-wait-the-answer-depends?source=feed_all_articles"
-        },
-        {
-          "id": "b6ad08a2e65a",
-          "titulo": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+          "id": "71eac5afe8a7",
+          "titulo": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
           "fonte": "ForexLive",
-          "data": "2026-12-31",
-          "hora": "22:02",
-          "link": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
+          "data": "2027-01-02",
+          "hora": "00:17",
+          "link": "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/"
         },
         {
-          "id": "3a3582f73509",
-          "titulo": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-          "fonte": "MarketWatch",
-          "data": "2026-12-31",
-          "hora": "19:21",
-          "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
-        },
-        {
-          "id": "d48ee6f2e6c5",
-          "titulo": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+          "id": "848f76edf781",
+          "titulo": "Trump expected to authorize more strikes on Iran - report",
           "fonte": "ForexLive",
-          "data": "2026-12-31",
-          "hora": "19:10",
-          "link": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/"
+          "data": "2027-01-01",
+          "hora": "22:36",
+          "link": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/"
         },
-        {
-          "id": "7fdf06113b73",
-          "titulo": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-          "fonte": "MarketWatch",
-          "data": "2026-12-31",
-          "hora": "18:43",
-          "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
-        },
-        {
-          "id": "7969d0736de9",
-          "titulo": "Why More Fed Rate Hikes Don't Derail My Bullish 2027 Outlook",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "18:40",
-          "link": "https://seekingalpha.com/article/4981363-why-more-fed-rate-hikes-dont-derail-my-bullish-2027-outlook?source=feed_all_articles"
-        },
-        {
-          "id": "dac043910c5d",
-          "titulo": "US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "17:00",
-          "link": "https://www.financialjuice.com/News/9913139/US-30-yr-fixed-rate-mortgage-averages-725-in-Dec-31-week-vs-721-prior-week---Freddie-Mac.aspx?xy=rss"
-        },
-        {
-          "id": "7440a5a70bda",
-          "titulo": "US initial jobless claims 188K vs 190K estimate",
-          "fonte": "ForexLive",
-          "data": "2026-12-31",
-          "hora": "13:30",
-          "link": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/"
-        },
-        {
-          "id": "5a5b5209d1cc",
-          "titulo": "Maioria do Fed considerou que novas altas de juros seriam apropriadas, diz ata",
-          "fonte": "InfoMoney",
-          "data": "2026-12-30",
-          "hora": "19:20",
-          "link": "https://www.infomoney.com.br/mercados/maioria-do-fed-considerou-que-novas-altas-de-juros-seriam-apropriadas-diz-ata/"
-        },
-        {
-          "id": "9476b35b86f6",
-          "titulo": "Fed minutes: Almost all participants see further rate hikes as appropriate",
-          "fonte": "ForexLive",
-          "data": "2026-12-30",
-          "hora": "19:05",
-          "link": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
-        }
-      ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
-    },
-    {
-      "titulo": "Petrobras corta querosene de aviação em 20,9%, um dia após o Brent fechar 2026 a US$ 90,33",
-      "sinal": "neutro",
-      "resumo": "A redução no preço médio vale a partir de hoje e segue a fórmula prevista em contrato. Na quinta, o Brent encerrou com alta de 7,13% no dia e de cerca de 48% no ano, e o WTI fechou a US$ 80,87. A alta diária do Brent foi calculada sobre US$ 84,32, e não sobre os US$ 87,03 do fechamento anterior, o que indica troca do contrato de referência. A Índia zerou hoje o imposto extraordinário sobre a exportação de diesel.",
-      "impacto": "Para PETR4, o corte reduz a receita com querosene, enquanto o barril mais alto ajuda a exportação de óleo. PRIO3 se beneficia do barril sem ter refino, mas fica ex-dividendo de R$ 1,46 por ação em 04/01: esse ajuste não é queda do ativo.",
-      "especulacao": "",
-      "n_noticias": 12,
-      "noticias": [
         {
           "id": "af813e286593",
           "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
@@ -609,82 +165,42 @@
           "data": "2026-12-31",
           "hora": "19:39",
           "link": "https://www.financialjuice.com/News/9913245/Brent-crude-futures-settle-at-9033bbl-up-601-713.aspx?xy=rss"
-        },
-        {
-          "id": "86dd15d5efc5",
-          "titulo": "US crude futures rise about 41% in 2026, the most since 2021",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "19:36",
-          "link": "https://www.financialjuice.com/News/9913244/US-crude-futures-rise-about-41-in-2026-the-most-since-2021.aspx?xy=rss"
-        },
-        {
-          "id": "f1764f26a94d",
-          "titulo": "NYMEX Diesel Jan. futures settle at $3.1286 a gallon",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "19:31",
-          "link": "https://www.financialjuice.com/News/9913225/NYMEX-Diesel-Jan-futures-settle-at-31286-a-gallon.aspx?xy=rss"
-        },
-        {
-          "id": "8fe647a088e0",
-          "titulo": "NYMEX Gasoline Jan. futures settle at $2.4996 a gallon",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "19:31",
-          "link": "https://www.financialjuice.com/News/9913226/NYMEX-Gasoline-Jan-futures-settle-at-24996-a-gallon.aspx?xy=rss"
-        },
-        {
-          "id": "b0fb947ddaf2",
-          "titulo": "NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "19:30",
-          "link": "https://www.financialjuice.com/News/9913224/NYMEX-WTI-crude-futures-settle-at-8087-a-barrel-up-451-591.aspx?xy=rss"
-        },
-        {
-          "id": "1aaf566dbdd0",
-          "titulo": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
-          "fonte": "ForexLive",
-          "data": "2026-12-31",
-          "hora": "12:33",
-          "link": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/"
-        },
-        {
-          "id": "0923ca4266c0",
-          "titulo": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
-          "fonte": "InfoMoney",
-          "data": "2026-12-30",
-          "hora": "20:15",
-          "link": "https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/"
-        },
-        {
-          "id": "36770aad752b",
-          "titulo": "Brent crude futures settle at $87.03/bbl, down $2.34, 2.62%",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-30",
-          "hora": "19:43",
-          "link": "https://www.financialjuice.com/News/9912055/Brent-crude-futures-settle-at-8703bbl-down-234-262.aspx"
         }
       ],
       "criado_em": "2026-12-31T12:04",
-      "atualizado_em": "2027-01-01T17:32"
+      "atualizado_em": "2027-01-02T08:30"
     },
     {
-      "titulo": "Trump diz que não há nada iminente contra o Irã, e petroleiro relata explosão perto de Omã",
+      "titulo": "EUA e Israel retomam ataques em larga escala ao Irã, que revida com mísseis",
       "sinal": "risk_off",
-      "resumo": "A declaração, noticiada pelo Financial Times, veio depois de Trump dizer ao Axios que ainda não decidiu sobre novos ataques. Ele também conversou com o emir do Catar sobre como conter o conflito, e o Irã planeja reunir países da região nos próximos dias. Na madrugada, a agência britânica UKMTO informou que um petroleiro relatou explosão causada por um projétil não identificado, em alerta sobre incidente a 9 milhas náuticas de Sohar, em Omã.",
-      "impacto": "O tom de Trump alivia, mas o risco para navios no Golfo continua. Uma escalada favorece PETR4 e PRIO3 pelo barril e pesa em BOVA11 pela aversão ao risco. A B3 só reabre em 04/01 e vai absorver de uma vez o que acontecer até lá.",
-      "especulacao": "A TV Al Masirah, controlada pelos Houthis, afirma que um ataque saudita matou 11 pessoas ao norte de Sanaa; a Arábia Saudita não comentou e não há confirmação independente.",
-      "n_noticias": 11,
+      "resumo": "Trump confirmou o uso de mísseis, aviões e drones, menos de 24 horas depois de dizer que não havia nada iminente. Israel diz ter mirado comandantes, lançadores de mísseis e defesas aéreas, e confirmou disparos do Irã contra o seu território. Israel e Iraque fecharam o espaço aéreo.",
+      "impacto": "A aversão ao risco pesa em BOVA11 e no real, enquanto PETR4 e PRIO3 tendem a ser amparadas pelo barril. Os ataques começaram com os mercados fechados: a B3 só reabre em 04/01 e vai absorver de uma vez o que acontecer até lá.",
+      "especulacao": "O Axios, citando três fontes, relata que Israel tentou matar o líder supremo Mojtaba Khamenei em Mashhad; não há confirmação oficial. A Reuters, citando uma pessoa a par dos planos, diz que a operação pode durar dias. Os democratas, que assumem o Congresso no domingo, prometem votar o fim da guerra.",
+      "n_noticias": 5,
       "noticias": [
         {
-          "id": "532a150333bd",
-          "titulo": "Yemen’s Houthi-run Al Masirah: 11 killed, 17 wounded in Saudi strike on housing near cement factory north of Sanaa; Saudi Arabia silent",
-          "fonte": "FinancialJuice",
+          "id": "71eac5afe8a7",
+          "titulo": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+          "fonte": "ForexLive",
+          "data": "2027-01-02",
+          "hora": "00:17",
+          "link": "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/"
+        },
+        {
+          "id": "848f76edf781",
+          "titulo": "Trump expected to authorize more strikes on Iran - report",
+          "fonte": "ForexLive",
           "data": "2027-01-01",
-          "hora": "08:48",
-          "link": "https://www.financialjuice.com/News/9913629/Yemens-Houthi-run-Al-Masirah-11-killed-17-wounded-in-Saudi-strike-on-housing-near-cement-factory-north-of-Sanaa-Saudi-Arabia-silent.aspx?xy=rss"
+          "hora": "22:36",
+          "link": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/"
+        },
+        {
+          "id": "74b9b5399cf0",
+          "titulo": "Irã nega envio de drones e armas a Cuba e chama acusação dos EUA de 'mentira deslavada'",
+          "fonte": "Exame",
+          "data": "2027-01-01",
+          "hora": "12:34",
+          "link": "https://exame.com/mundo/ira-nega-envio-de-drones-e-armas-a-cuba-e-chama-acusacao-dos-eua-de-mentira-deslavada/"
         },
         {
           "id": "a2a7bccd052a",
@@ -701,374 +217,10 @@
           "data": "2027-01-01",
           "hora": "00:11",
           "link": "https://www.financialjuice.com/News/9913437/Ukmto-tanker-reports-explosion-from-unidentified-projectile-on-port-side.aspx?xy=rss"
-        },
-        {
-          "id": "47704a9aed4f",
-          "titulo": "Ukmto: Report of incident 9 nm north of Sohar, Oman",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:10",
-          "link": "https://www.financialjuice.com/News/9913436/Ukmto-Report-of-incident-9-nm-north-of-Sohar-Oman.aspx?xy=rss"
-        },
-        {
-          "id": "8000e2c57280",
-          "titulo": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-          "fonte": "FT Markets",
-          "data": "2026-12-31",
-          "hora": "23:03",
-          "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
-        },
-        {
-          "id": "8c9b64cfb656",
-          "titulo": "Iran's Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "20:30",
-          "link": "https://www.financialjuice.com/News/9913270/Irans-Foreign-Ministry-Spokesperson-Planning-to-hold-a-meeting-in-the-coming-days-in-Iran-with-the-participation-of-regional-countries.aspx?xy=rss"
-        },
-        {
-          "id": "1d4505ee6ac8",
-          "titulo": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "20:24",
-          "link": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss"
-        },
-        {
-          "id": "a0f6f4d88e11",
-          "titulo": "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "17:57",
-          "link": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss"
-        },
-        {
-          "id": "488b75cb163d",
-          "titulo": "Oil rises as Trump considers new strikes on Iran",
-          "fonte": "FT Markets",
-          "data": "2026-12-31",
-          "hora": "11:46",
-          "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
-        },
-        {
-          "id": "9fe80de41cfa",
-          "titulo": "Iran's Foreign Minister: Iran is ready for war more than anytime before",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "07:52",
-          "link": "https://www.financialjuice.com/News/9912668/Irans-Foreign-Minister-Iran-is-ready-for-war-more-than-anytime-before.aspx?xy=rss"
-        },
-        {
-          "id": "6d6b115c9b77",
-          "titulo": "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz",
-          "fonte": "ForexLive",
-          "data": "2026-12-31",
-          "hora": "06:41",
-          "link": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/"
         }
       ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
-    },
-    {
-      "titulo": "China anuncia que reagirá ao veto dos EUA a seus carros, e Trump eleva tarifa sobre autos do Canadá",
-      "sinal": "risk_off",
-      "resumo": "Pequim afirmou que tomará medidas contra a lei que proíbe carros chineses nos EUA até 2042. O primeiro-ministro canadense, Mark Carney, disse que as novas tarifas são injustificadas e violam o acordo comercial da América do Norte. Trump declarou que um acordo com o Canadá é provável.",
-      "impacto": "Com os EUA fechados, as montadoras chinesas dependem mais de mercados como o Brasil, o que pressiona a indústria local que compra aço de USIM5, CSNA3 e GGBR4. Uma nova rodada de atrito entre EUA e China pesaria em VALE3.",
-      "especulacao": "",
-      "n_noticias": 8,
-      "noticias": [
-        {
-          "id": "02eda8ed6a8b",
-          "titulo": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
-          "fonte": "G1 Economia",
-          "data": "2027-01-01",
-          "hora": "17:29",
-          "link": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml"
-        },
-        {
-          "id": "783df0564736",
-          "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "fonte": "BBC Business",
-          "data": "2027-01-01",
-          "hora": "04:10",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "802a74b9dcbe",
-          "titulo": "Trump: likely to strike a deal with Canada",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "01:55",
-          "link": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx?xy=rss"
-        },
-        {
-          "id": "2c288548db7a",
-          "titulo": "Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "23:01",
-          "link": "https://www.financialjuice.com/News/9913382/Canadas-PM-Carney-Canada-is-closely-examining-new-US-tariffs-and-will-act-to-protect-Canadian-workers-and-businesses-if-imposed.aspx?xy=rss"
-        },
-        {
-          "id": "a60d06b7d5bb",
-          "titulo": "Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "23:00",
-          "link": "https://www.financialjuice.com/News/9913379/Canadas-PM-Carney-tariff-measures-are-completely-unjustified-and-breach-US-commitments-under-Canada-US-Mexico-pact.aspx?xy=rss"
-        },
-        {
-          "id": "bbf51cbff90a",
-          "titulo": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
-          "fonte": "G1 Economia",
-          "data": "2026-12-31",
-          "hora": "12:02",
-          "link": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml"
-        },
-        {
-          "id": "e563271a1d56",
-          "titulo": "Trump signs legislation to ban Chinese cars from US market",
-          "fonte": "BBC Business",
-          "data": "2026-12-31",
-          "hora": "07:20",
-          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "c57698007b3f",
-          "titulo": "China foreign ministry: Beijing will firmly protect its own auto sector amid US ban",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "07:06",
-          "link": "https://www.financialjuice.com/News/9912630/China-foreign-ministry-Beijing-will-firmly-protect-its-own-auto-sector-amid-US-ban.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
-    },
-    {
-      "titulo": "Exportações da Coreia do Sul saltam 103,3% em dezembro e superam as estimativas",
-      "sinal": "risk_on",
-      "resumo": "O mercado esperava alta de 87,9% na comparação anual. As importações subiram 39,0%, ante 35,0% previstos, e o superávit comercial provisório chegou a US$ 61,58 bilhões, contra US$ 48,65 bilhões em novembro.",
-      "impacto": "A Coreia é um termômetro do comércio global e da demanda por chips de memória, e o dado contrasta com a fraqueza das ações de IA. O efeito na carteira é indireto: melhora o humor externo para BOVA11 e apoia a tese de investimento em energia e data centers de WEGE3.",
-      "especulacao": "Artigos do Seeking Alpha projetam demanda forte por memória em 2027, mas outro alerta que a recuperação da Sandisk não deve ser tranquila; são opiniões dos autores.",
-      "n_noticias": 7,
-      "noticias": [
-        {
-          "id": "03e93acbc1d9",
-          "titulo": "Memory Demand Still Points To A Strong 2027 For Chips",
-          "fonte": "Seeking Alpha",
-          "data": "2027-01-01",
-          "hora": "16:41",
-          "link": "https://seekingalpha.com/article/4981447-memory-demand-still-points-to-a-strong-2027-for-chips?source=feed_all_articles"
-        },
-        {
-          "id": "e1644f5abcac",
-          "titulo": "S. Korea December imports jump 39.0% y/y, above poll estimate of 35.0%",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:00",
-          "link": "https://www.financialjuice.com/News/9913420/S-Korea-December-imports-jump-390-yy-above-poll-estimate-of-350.aspx?xy=rss"
-        },
-        {
-          "id": "303fdee63a5f",
-          "titulo": "Korea Dec trade surplus at provisional $61.58 billion vs $48.65 billion in Nov",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:00",
-          "link": "https://www.financialjuice.com/News/9913419/Korea-Dec-trade-surplus-at-provisional-6158-billion-vs-4865-billion-in-Nov.aspx?xy=rss"
-        },
-        {
-          "id": "212d58c71004",
-          "titulo": "Korea's December exports surge 103.3% y/y, outperforming poll estimate of 87.9%",
-          "fonte": "FinancialJuice",
-          "data": "2027-01-01",
-          "hora": "00:00",
-          "link": "https://www.financialjuice.com/News/9913418/Koreas-December-exports-surge-1033-yy-outperforming-poll-estimate-of-879.aspx?xy=rss"
-        },
-        {
-          "id": "4b2bc5d123a6",
-          "titulo": "Seagate: Now That The Mania Is Over, Dive In (Upgrade)",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "18:36",
-          "link": "https://seekingalpha.com/article/4981361-seagate-now-that-the-mania-is-over-dive-in-upgrade?source=feed_all_articles"
-        },
-        {
-          "id": "68435e7fcf11",
-          "titulo": "Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "18:10",
-          "link": "https://seekingalpha.com/article/4981354-wall-street-fears-the-memory-cycle-but-micron-just-locked-in-172-billion?source=feed_all_articles"
-        },
-        {
-          "id": "8617d9c9e6c7",
-          "titulo": "Sandisk: Don't Expect A Smooth Rebound In 2027",
-          "fonte": "Seeking Alpha",
-          "data": "2026-12-31",
-          "hora": "18:01",
-          "link": "https://seekingalpha.com/article/4981352-sandisk-dont-expect-a-smooth-rebound-in-2027?source=feed_all_articles"
-        }
-      ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
-    },
-    {
-      "titulo": "Ouro fecha o pior ano desde 2013, e fundos ficam vendidos em prata pela primeira vez desde 2024",
-      "sinal": "neutro",
-      "resumo": "O ouro caiu mais de 16% em 2026, apesar da alta no último pregão. Em 30/12, ouro e prata tiveram o menor fechamento em 300 sessões; no dia seguinte, a prata recuperou 87,50% da perda das três sessões anteriores, e o ouro, 45,30%.",
-      "impacto": "Sem efeito direto na carteira. A queda do ouro em um ano de guerra mostra a força do juro americano e do dólar, os mesmos fatores que pesam sobre o real e BOVA11.",
-      "especulacao": "O World Gold Council avalia que o ouro deve oscilar em torno dos níveis atuais em 2027.",
-      "n_noticias": 6,
-      "noticias": [
-        {
-          "id": "268c32e7f50c",
-          "titulo": "CFTC CoTs: Managed Money Is Short Silver For The First Time Since February 2024",
-          "fonte": "Seeking Alpha",
-          "data": "2027-01-01",
-          "hora": "17:20",
-          "link": "https://seekingalpha.com/article/4981448-cftc-cots-managed-money-short-silver-for-first-time-since-february-2024?source=feed_all_articles"
-        },
-        {
-          "id": "c2140b211001",
-          "titulo": "Silver, Gold And The Impermanence Of Things",
-          "fonte": "Seeking Alpha",
-          "data": "2027-01-01",
-          "hora": "14:30",
-          "link": "https://seekingalpha.com/article/4981444-silver-gold-impermanence-of-things?source=feed_all_articles"
-        },
-        {
-          "id": "93f5ef6b820d",
-          "titulo": "Silver is gaining ground on gold. Is it time to consider a pair trade?",
-          "fonte": "ForexLive",
-          "data": "2027-01-01",
-          "hora": "13:47",
-          "link": "https://investinglive.com/commodities/silver-is-gaining-ground-on-gold-is-it-time-to-consider-a-pair-trade/"
-        },
-        {
-          "id": "cde5650f848e",
-          "titulo": "Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013",
-          "fonte": "InfoMoney",
-          "data": "2026-12-31",
-          "hora": "20:37",
-          "link": "https://www.infomoney.com.br/mercados/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013/"
-        },
-        {
-          "id": "7a22d74c8a53",
-          "titulo": "Spot Gold is set to fall more than 16% in 2026, its worst year since 2013",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "18:34",
-          "link": "https://www.financialjuice.com/News/9913209/Spot-Gold-is-set-to-fall-more-than-16-in-2026-its-worst-year-since-2013.aspx?xy=rss"
-        },
-        {
-          "id": "928c65f4064c",
-          "titulo": "Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026",
-          "fonte": "InfoMoney",
-          "data": "2026-12-31",
-          "hora": "08:00",
-          "link": "https://www.infomoney.com.br/onde-investir/ouro-de-campeao-a-vice-lanterna-veja-o-ranking-dos-investimentos-em-2026/"
-        }
-      ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
-    },
-    {
-      "titulo": "Dólar tem o maior ganho anual desde 2015, e euro termina 2026 a US$ 1,0540",
-      "sinal": "risk_off",
-      "resumo": "O índice do dólar fechou o ano a 107 pontos, com alta de 8,9%. O euro perdeu 10,3% em 2026 e teve só duas semanas de ganho nas últimas 16. O Fed e o BCE subiram os juros em 0,25 ponto em dezembro.",
-      "impacto": "Dólar forte pressiona o real, que fechou o ano a R$ 5,72, e a inflação brasileira, o que dificulta cortes da Selic, hoje em 13,75%. Em compensação, favorece a receita em moeda forte de SUZB3, KLBN11 e JBSS32.",
-      "especulacao": "O investingLive aponta US$ 1,0530 como próximo alvo dos vendedores de euro, mas outra análise do site recomenda cautela com novas vendas tão perto de US$ 1,0500.",
-      "n_noticias": 5,
-      "noticias": [
-        {
-          "id": "df1db1955958",
-          "titulo": "The US dollar was the runaway winner in the FX market in 2026",
-          "fonte": "ForexLive",
-          "data": "2027-01-01",
-          "hora": "14:10",
-          "link": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/"
-        },
-        {
-          "id": "a1aee886ef1c",
-          "titulo": "This chart shows Europe is (still) in trouble",
-          "fonte": "ForexLive",
-          "data": "2027-01-01",
-          "hora": "10:25",
-          "link": "https://investinglive.com/forex/this-chart-shows-europe-is-still-in-trouble/"
-        },
-        {
-          "id": "b6ad08a2e65a",
-          "titulo": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
-          "fonte": "ForexLive",
-          "data": "2026-12-31",
-          "hora": "22:02",
-          "link": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/"
-        },
-        {
-          "id": "45aaba1a3f13",
-          "titulo": "EURUSD extends the break lower. Sellers target levels from 2024 and 2025",
-          "fonte": "ForexLive",
-          "data": "2026-12-31",
-          "hora": "16:41",
-          "link": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/"
-        },
-        {
-          "id": "88cc3346315b",
-          "titulo": "Traders boost ECB rate bets, favour two more 25bps hikes in 2027",
-          "fonte": "FinancialJuice",
-          "data": "2026-12-31",
-          "hora": "11:09",
-          "link": "https://www.financialjuice.com/News/9912824/Traders-boost-ECB-rate-bets-favour-two-more-25bps-hikes-in-2027.aspx?xy=rss"
-        }
-      ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
-    },
-    {
-      "titulo": "Salário mínimo sobe 7,52%, para R$ 1.743, e Simples Nacional muda de regras em 2027",
-      "sinal": "neutro",
-      "resumo": "O novo piso vale a partir desta sexta e fica R$ 122 acima dos R$ 1.621 anteriores. Ele também altera valores do INSS, do PIS/Pasep e de outros benefícios. Na tributação, a Exame relata migração de empresas para o Lucro Real após a revisão de incentivos.",
-      "impacto": "O reajuste sustenta a renda das famílias de menor faixa, o que ajuda o consumo e MRVE3, mas aumenta a despesa da Previdência e a pressão sobre a inflação de serviços. Isso pesa no juro longo, sensível para CYRE3 e MRVE3.",
-      "especulacao": "",
-      "n_noticias": 4,
-      "noticias": [
-        {
-          "id": "913969e7a27b",
-          "titulo": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
-          "fonte": "G1 Economia",
-          "data": "2027-01-01",
-          "hora": "17:29",
-          "link": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml"
-        },
-        {
-          "id": "649f53240926",
-          "titulo": "Simples Nacional muda em 2027: veja as novas regras para empresas",
-          "fonte": "G1 Economia",
-          "data": "2027-01-01",
-          "hora": "17:29",
-          "link": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml"
-        },
-        {
-          "id": "2ddc772c5931",
-          "titulo": "Salário mínimo será de R$ 1.743 a partir desta sexta (1º), com alta de 7,52%",
-          "fonte": "InfoMoney",
-          "data": "2027-01-01",
-          "hora": "16:49",
-          "link": "https://www.infomoney.com.br/brasil/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro-com-alta-de-752/"
-        },
-        {
-          "id": "0118ecea6d5d",
-          "titulo": "O fim dos incentivos e a migração em massa para o Lucro Real em 2026",
-          "fonte": "Exame",
-          "data": "2027-01-01",
-          "hora": "13:00",
-          "link": "https://exame.com/bussola/o-fim-dos-incentivos-e-a-migracao-em-massa-para-o-lucro-real-em-2026/"
-        }
-      ],
-      "criado_em": "2027-01-01T17:32",
-      "atualizado_em": "2027-01-01T17:32"
+      "criado_em": "2027-01-02T08:30",
+      "atualizado_em": "2027-01-02T08:30"
     }
   ]
 }
